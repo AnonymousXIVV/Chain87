@@ -1,0 +1,1107 @@
+Applied migrations: (none)
+Current schema version: 23
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+  - 0019_staff_plain_password.sql
+  - 0020_sent_notifications_log.sql
+  - 0021_notifications_log_id.sql
+  - 0022_transaction_fee.sql
+  - 0023_appointments.sql
+[Wed May 20 16:09:25 2026] PHP 8.2.23 Development Server (http://0.0.0.0:8000) started
+[Wed May 20 16:09:25 2026] 127.0.0.1:40548 Accepted
+[Wed May 20 16:09:25 2026] 127.0.0.1:40548 [404]: GET /
+[Wed May 20 16:09:25 2026] 127.0.0.1:40548 Closing
+[Wed May 20 16:09:25 2026] 127.0.0.1:40552 Accepted
+[Wed May 20 16:09:25 2026] 127.0.0.1:40552 [404]: GET /favicon.ico - No such file or directory
+[Wed May 20 16:09:25 2026] 127.0.0.1:40552 Closing
+[Wed May 20 16:09:27 2026] 127.0.0.1:40554 Accepted
+[Wed May 20 16:09:27 2026] 127.0.0.1:40554 [200]: GET /api/client/notifications
+[Wed May 20 16:09:27 2026] 127.0.0.1:40554 Closing
+[Wed May 20 16:09:28 2026] 127.0.0.1:40560 Accepted
+[Wed May 20 16:09:28 2026] 127.0.0.1:40560 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:28 2026] 127.0.0.1:40560 Closing
+[Wed May 20 16:09:28 2026] 127.0.0.1:40562 Accepted
+[Wed May 20 16:09:28 2026] 127.0.0.1:40578 Accepted
+[Wed May 20 16:09:28 2026] 127.0.0.1:40562 [200]: GET /api/platform/settings
+[Wed May 20 16:09:28 2026] 127.0.0.1:40562 Closing
+[Wed May 20 16:09:28 2026] 127.0.0.1:40582 Accepted
+[Wed May 20 16:09:28 2026] 127.0.0.1:40578 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:28 2026] 127.0.0.1:40578 Closing
+[Wed May 20 16:09:28 2026] 127.0.0.1:40582 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CATOM%2CTRX%2CSHIB%2CTON%2CBCH
+[Wed May 20 16:09:28 2026] 127.0.0.1:40582 Closing
+[Wed May 20 16:09:29 2026] 127.0.0.1:40590 Accepted
+[Wed May 20 16:09:29 2026] 127.0.0.1:40590 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:29 2026] 127.0.0.1:40590 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48566 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48568 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48574 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48588 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48592 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48566 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:09:33 2026] 127.0.0.1:48566 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48568 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:09:33 2026] 127.0.0.1:48568 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48574 [200]: GET /api/client/cards
+[Wed May 20 16:09:33 2026] 127.0.0.1:48574 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48588 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:33 2026] 127.0.0.1:48588 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48592 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:09:33 2026] 127.0.0.1:48592 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48598 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48608 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48598 [200]: GET /api/platform/settings
+[Wed May 20 16:09:33 2026] 127.0.0.1:48598 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48608 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:33 2026] 127.0.0.1:48608 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48612 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48622 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48612 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CATOM%2CTRX%2CSHIB%2CTON%2CBCH
+[Wed May 20 16:09:33 2026] 127.0.0.1:48612 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48636 Accepted
+[Wed May 20 16:09:33 2026] 127.0.0.1:48622 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:33 2026] 127.0.0.1:48622 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48636 [200]: GET /api/client/cards
+[Wed May 20 16:09:33 2026] 127.0.0.1:48636 Closing
+[Wed May 20 16:09:33 2026] 127.0.0.1:48650 Accepted
+[Wed May 20 16:09:34 2026] 127.0.0.1:48650 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:34 2026] 127.0.0.1:48650 Closing
+[Wed May 20 16:09:34 2026] 127.0.0.1:48662 Accepted
+[Wed May 20 16:09:34 2026] 127.0.0.1:48662 [200]: GET /api/platform/settings
+[Wed May 20 16:09:34 2026] 127.0.0.1:48662 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48670 Accepted
+[Wed May 20 16:09:35 2026] 127.0.0.1:48670 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:35 2026] 127.0.0.1:48670 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48676 Accepted
+[Wed May 20 16:09:35 2026] 127.0.0.1:48680 Accepted
+[Wed May 20 16:09:35 2026] 127.0.0.1:48676 [200]: GET /api/platform/settings
+[Wed May 20 16:09:35 2026] 127.0.0.1:48676 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48680 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CATOM%2CTRX%2CSHIB%2CTON%2CBCH
+[Wed May 20 16:09:35 2026] 127.0.0.1:48680 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48694 Accepted
+[Wed May 20 16:09:35 2026] 127.0.0.1:48694 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:35 2026] 127.0.0.1:48694 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48704 Accepted
+[Wed May 20 16:09:35 2026] 127.0.0.1:48704 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:35 2026] 127.0.0.1:48704 Closing
+[Wed May 20 16:09:35 2026] 127.0.0.1:48720 Accepted
+[Wed May 20 16:09:36 2026] 127.0.0.1:48720 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:36 2026] 127.0.0.1:48720 Closing
+[Wed May 20 16:09:37 2026] 127.0.0.1:48724 Accepted
+[Wed May 20 16:09:37 2026] 127.0.0.1:48724 [200]: GET /api/client/notifications
+[Wed May 20 16:09:37 2026] 127.0.0.1:48724 Closing
+[Wed May 20 16:09:42 2026] 127.0.0.1:34904 Accepted
+[Wed May 20 16:09:42 2026] 127.0.0.1:34904 [200]: GET /api/platform/settings
+[Wed May 20 16:09:42 2026] 127.0.0.1:34904 Closing
+[Wed May 20 16:09:42 2026] 127.0.0.1:34906 Accepted
+[Wed May 20 16:09:42 2026] 127.0.0.1:34914 Accepted
+[Wed May 20 16:09:42 2026] 127.0.0.1:34906 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:42 2026] 127.0.0.1:34906 Closing
+[Wed May 20 16:09:42 2026] 127.0.0.1:34930 Accepted
+[Wed May 20 16:09:42 2026] 127.0.0.1:34914 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CATOM%2CTRX%2CSHIB%2CTON%2CBCH
+[Wed May 20 16:09:42 2026] 127.0.0.1:34914 Closing
+[Wed May 20 16:09:42 2026] 127.0.0.1:34936 Accepted
+[Wed May 20 16:09:42 2026] 127.0.0.1:34930 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:42 2026] 127.0.0.1:34930 Closing
+[Wed May 20 16:09:42 2026] 127.0.0.1:34936 [200]: GET /api/platform/settings
+[Wed May 20 16:09:42 2026] 127.0.0.1:34936 Closing
+[Wed May 20 16:09:43 2026] 127.0.0.1:34950 Accepted
+[Wed May 20 16:09:43 2026] 127.0.0.1:34950 [200]: GET /api/market/fx-rates
+[Wed May 20 16:09:43 2026] 127.0.0.1:34950 Closing
+[Wed May 20 16:09:46 2026] 127.0.0.1:34960 Accepted
+[Wed May 20 16:09:46 2026] 127.0.0.1:34960 [200]: GET /api/client/cards
+[Wed May 20 16:09:46 2026] 127.0.0.1:34960 Closing
+[Wed May 20 16:09:51 2026] 127.0.0.1:49112 Accepted
+[Wed May 20 16:09:51 2026] 127.0.0.1:49112 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:09:51 2026] 127.0.0.1:49112 Closing
+[Wed May 20 16:09:51 2026] 127.0.0.1:49118 Accepted
+[Wed May 20 16:09:51 2026] 127.0.0.1:49118 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:51 2026] 127.0.0.1:49118 Closing
+[Wed May 20 16:09:52 2026] 127.0.0.1:49122 Accepted
+[Wed May 20 16:09:52 2026] 127.0.0.1:49122 [200]: GET /api/market/tradfi
+[Wed May 20 16:09:52 2026] 127.0.0.1:49122 Closing
+[Wed May 20 16:09:54 2026] 127.0.0.1:49130 Accepted
+[Wed May 20 16:09:56 2026] 127.0.0.1:49130 [200]: GET /api/market/crypto-sparklines?tickers=BTC,ETH,SOL
+[Wed May 20 16:09:56 2026] 127.0.0.1:49130 Closing
+[Wed May 20 16:09:56 2026] 127.0.0.1:49138 Accepted
+[Wed May 20 16:09:56 2026] 127.0.0.1:49138 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:09:56 2026] 127.0.0.1:49138 Closing
+[Wed May 20 16:10:00 2026] 127.0.0.1:49152 Accepted
+[Wed May 20 16:10:00 2026] 127.0.0.1:49152 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:00 2026] 127.0.0.1:49152 Closing
+[Wed May 20 16:10:00 2026] 127.0.0.1:49154 Accepted
+[Wed May 20 16:10:00 2026] 127.0.0.1:49154 [200]: GET /api/client/notifications
+[Wed May 20 16:10:00 2026] 127.0.0.1:49154 Closing
+[Wed May 20 16:10:00 2026] 127.0.0.1:49158 Accepted
+[Wed May 20 16:10:00 2026] 127.0.0.1:49158 [200]: GET /api/client/cards
+[Wed May 20 16:10:00 2026] 127.0.0.1:49158 Closing
+[Wed May 20 16:10:00 2026] 127.0.0.1:49172 Accepted
+[Wed May 20 16:10:00 2026] 127.0.0.1:49172 [200]: GET /api/market/tradfi
+[Wed May 20 16:10:00 2026] 127.0.0.1:49172 Closing
+[Wed May 20 16:10:00 2026] 127.0.0.1:60872 Accepted
+[Wed May 20 16:10:00 2026] 127.0.0.1:60872 [200]: GET /api/client/notifications
+[Wed May 20 16:10:00 2026] 127.0.0.1:60872 Closing
+[Wed May 20 16:10:01 2026] 127.0.0.1:60876 Accepted
+[Wed May 20 16:10:01 2026] 127.0.0.1:60876 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:10:01 2026] 127.0.0.1:60876 Closing
+[Wed May 20 16:10:01 2026] 127.0.0.1:60880 Accepted
+[Wed May 20 16:10:01 2026] 127.0.0.1:60880 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:10:01 2026] 127.0.0.1:60880 Closing
+[Wed May 20 16:10:11 2026] 127.0.0.1:35514 Accepted
+[Wed May 20 16:10:11 2026] 127.0.0.1:35514 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:10:11 2026] 127.0.0.1:35514 Closing
+[Wed May 20 16:10:11 2026] 127.0.0.1:35520 Accepted
+[Wed May 20 16:10:11 2026] 127.0.0.1:35520 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:11 2026] 127.0.0.1:35520 Closing
+[Wed May 20 16:10:15 2026] 127.0.0.1:35534 Accepted
+[Wed May 20 16:10:15 2026] 127.0.0.1:35534 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:15 2026] 127.0.0.1:35534 Closing
+[Wed May 20 16:10:31 2026] 127.0.0.1:58932 Accepted
+[Wed May 20 16:10:31 2026] 127.0.0.1:58932 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:10:31 2026] 127.0.0.1:58932 Closing
+[Wed May 20 16:10:31 2026] 127.0.0.1:58940 Accepted
+[Wed May 20 16:10:31 2026] 127.0.0.1:58944 Accepted
+[Wed May 20 16:10:31 2026] 127.0.0.1:58940 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:10:31 2026] 127.0.0.1:58940 Closing
+[Wed May 20 16:10:31 2026] 127.0.0.1:58954 Accepted
+[Wed May 20 16:10:31 2026] 127.0.0.1:58944 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:10:31 2026] 127.0.0.1:58944 Closing
+[Wed May 20 16:10:31 2026] 127.0.0.1:58954 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:31 2026] 127.0.0.1:58954 Closing
+[Wed May 20 16:10:35 2026] 127.0.0.1:58956 Accepted
+[Wed May 20 16:10:35 2026] 127.0.0.1:58956 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:35 2026] 127.0.0.1:58956 Closing
+[Wed May 20 16:10:55 2026] 127.0.0.1:41328 Accepted
+[Wed May 20 16:10:55 2026] 127.0.0.1:41328 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:10:55 2026] 127.0.0.1:41328 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:41332 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:41332 [200]: GET /api/client/cards
+[Wed May 20 16:11:00 2026] 127.0.0.1:41332 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:41344 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:41344 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:11:00 2026] 127.0.0.1:41344 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:41350 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:41350 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:11:00 2026] 127.0.0.1:41350 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:41354 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:41354 [200]: GET /api/client/notifications
+[Wed May 20 16:11:00 2026] 127.0.0.1:41354 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:41356 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:41356 [200]: GET /api/market/tradfi
+[Wed May 20 16:11:00 2026] 127.0.0.1:41356 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:58438 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:58450 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:58438 [200]: GET /api/client/cards
+[Wed May 20 16:11:00 2026] 127.0.0.1:58438 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:58464 Accepted
+[Wed May 20 16:11:00 2026] 127.0.0.1:58450 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:11:00 2026] 127.0.0.1:58450 Closing
+[Wed May 20 16:11:00 2026] 127.0.0.1:58464 [200]: GET /api/client/notifications
+[Wed May 20 16:11:00 2026] 127.0.0.1:58464 Closing
+[Wed May 20 16:11:01 2026] 127.0.0.1:58468 Accepted
+[Wed May 20 16:11:01 2026] 127.0.0.1:58468 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:11:01 2026] 127.0.0.1:58468 Closing
+[Wed May 20 16:11:01 2026] 127.0.0.1:58470 Accepted
+[Wed May 20 16:11:01 2026] 127.0.0.1:58470 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:11:01 2026] 127.0.0.1:58470 Closing
+[Wed May 20 16:11:15 2026] 127.0.0.1:57052 Accepted
+[Wed May 20 16:11:15 2026] 127.0.0.1:57052 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:11:15 2026] 127.0.0.1:57052 Closing
+[Wed May 20 16:11:31 2026] 127.0.0.1:45846 Accepted
+[Wed May 20 16:11:31 2026] 127.0.0.1:45846 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:11:31 2026] 127.0.0.1:45846 Closing
+[Wed May 20 16:11:31 2026] 127.0.0.1:45850 Accepted
+[Wed May 20 16:11:31 2026] 127.0.0.1:45850 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:11:31 2026] 127.0.0.1:45850 Closing
+[Wed May 20 16:11:35 2026] 127.0.0.1:45864 Accepted
+[Wed May 20 16:11:35 2026] 127.0.0.1:45864 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:11:35 2026] 127.0.0.1:45864 Closing
+[Wed May 20 16:11:55 2026] 127.0.0.1:56990 Accepted
+[Wed May 20 16:11:55 2026] 127.0.0.1:56990 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:11:55 2026] 127.0.0.1:56990 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:56996 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:56996 [200]: GET /api/client/notifications
+[Wed May 20 16:12:00 2026] 127.0.0.1:56996 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:57008 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:57008 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:12:00 2026] 127.0.0.1:57008 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:57016 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:57020 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:57016 [200]: GET /api/client/cards
+[Wed May 20 16:12:00 2026] 127.0.0.1:57016 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:57034 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:57020 [200]: GET /api/market/tradfi
+[Wed May 20 16:12:00 2026] 127.0.0.1:57020 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:41124 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:57034 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:12:00 2026] 127.0.0.1:57034 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:41140 Accepted
+[Wed May 20 16:12:00 2026] 127.0.0.1:41124 [200]: GET /api/client/notifications
+[Wed May 20 16:12:00 2026] 127.0.0.1:41124 Closing
+[Wed May 20 16:12:00 2026] 127.0.0.1:41140 [200]: GET /api/client/cards
+[Wed May 20 16:12:00 2026] 127.0.0.1:41140 Closing
+[Wed May 20 16:12:01 2026] 127.0.0.1:41150 Accepted
+[Wed May 20 16:12:01 2026] 127.0.0.1:41150 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:12:01 2026] 127.0.0.1:41150 Closing
+[Wed May 20 16:12:15 2026] 127.0.0.1:57922 Accepted
+[Wed May 20 16:12:15 2026] 127.0.0.1:57922 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:12:15 2026] 127.0.0.1:57922 Closing
+[Wed May 20 16:12:35 2026] 127.0.0.1:37502 Accepted
+[Wed May 20 16:12:35 2026] 127.0.0.1:37502 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:12:35 2026] 127.0.0.1:37502 Closing
+[Wed May 20 16:12:55 2026] 127.0.0.1:52750 Accepted
+[Wed May 20 16:12:55 2026] 127.0.0.1:52750 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:12:55 2026] 127.0.0.1:52750 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:52766 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:52766 [200]: GET /api/client/notifications
+[Wed May 20 16:13:00 2026] 127.0.0.1:52766 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36318 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36318 [200]: GET /api/client/cards
+[Wed May 20 16:13:00 2026] 127.0.0.1:36318 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36320 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36320 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:13:00 2026] 127.0.0.1:36320 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36322 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36322 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:13:00 2026] 127.0.0.1:36322 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36332 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36332 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:13:00 2026] 127.0.0.1:36332 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36336 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36348 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36336 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:13:00 2026] 127.0.0.1:36336 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36348 [200]: GET /api/client/notifications
+[Wed May 20 16:13:00 2026] 127.0.0.1:36348 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36360 Accepted
+[Wed May 20 16:13:00 2026] 127.0.0.1:36360 [200]: GET /api/client/cards
+[Wed May 20 16:13:00 2026] 127.0.0.1:36360 Closing
+[Wed May 20 16:13:00 2026] 127.0.0.1:36368 Accepted
+[Wed May 20 16:13:01 2026] 127.0.0.1:36368 [200]: GET /api/market/tradfi
+[Wed May 20 16:13:01 2026] 127.0.0.1:36368 Closing
+[Wed May 20 16:13:01 2026] 127.0.0.1:36376 Accepted
+[Wed May 20 16:13:01 2026] 127.0.0.1:36376 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:13:01 2026] 127.0.0.1:36376 Closing
+[Wed May 20 16:13:15 2026] 127.0.0.1:35472 Accepted
+[Wed May 20 16:13:15 2026] 127.0.0.1:35472 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:13:15 2026] 127.0.0.1:35472 Closing
+[Wed May 20 16:13:35 2026] 127.0.0.1:49964 Accepted
+[Wed May 20 16:13:35 2026] 127.0.0.1:49964 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:13:35 2026] 127.0.0.1:49964 Closing
+[Wed May 20 16:13:55 2026] 127.0.0.1:39452 Accepted
+[Wed May 20 16:13:55 2026] 127.0.0.1:39452 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:13:55 2026] 127.0.0.1:39452 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:39454 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:39454 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:14:00 2026] 127.0.0.1:39454 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:39460 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51950 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:39460 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:14:00 2026] 127.0.0.1:39460 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51952 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51950 [200]: GET /api/client/cards
+[Wed May 20 16:14:00 2026] 127.0.0.1:51950 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51954 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51952 [200]: GET /api/client/notifications
+[Wed May 20 16:14:00 2026] 127.0.0.1:51952 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51968 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51954 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:14:00 2026] 127.0.0.1:51954 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51968 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:14:00 2026] 127.0.0.1:51968 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51970 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51970 [200]: GET /api/client/notifications
+[Wed May 20 16:14:00 2026] 127.0.0.1:51970 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51982 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51982 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:14:00 2026] 127.0.0.1:51982 Closing
+[Wed May 20 16:14:00 2026] 127.0.0.1:51988 Accepted
+[Wed May 20 16:14:00 2026] 127.0.0.1:51988 [200]: GET /api/client/cards
+[Wed May 20 16:14:00 2026] 127.0.0.1:51988 Closing
+[Wed May 20 16:14:01 2026] 127.0.0.1:52004 Accepted
+[Wed May 20 16:14:01 2026] 127.0.0.1:52004 [200]: GET /api/market/tradfi
+[Wed May 20 16:14:01 2026] 127.0.0.1:52004 Closing
+[Wed May 20 16:14:15 2026] 127.0.0.1:56748 Accepted
+[Wed May 20 16:14:15 2026] 127.0.0.1:56748 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:14:15 2026] 127.0.0.1:56748 Closing
+[Wed May 20 16:14:35 2026] 127.0.0.1:34358 Accepted
+[Wed May 20 16:14:36 2026] 127.0.0.1:34358 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:14:36 2026] 127.0.0.1:34358 Closing
+[Wed May 20 16:14:55 2026] 127.0.0.1:43004 Accepted
+[Wed May 20 16:14:55 2026] 127.0.0.1:43004 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:14:55 2026] 127.0.0.1:43004 Closing
+[Wed May 20 16:15:00 2026] 127.0.0.1:43010 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:43010 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:15:01 2026] 127.0.0.1:43010 Closing
+[Wed May 20 16:15:01 2026] 127.0.0.1:43014 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:42128 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:43014 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:15:01 2026] 127.0.0.1:43014 Closing
+[Wed May 20 16:15:01 2026] 127.0.0.1:42140 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:42128 [200]: GET /api/client/notifications
+[Wed May 20 16:15:01 2026] 127.0.0.1:42128 Closing
+[Wed May 20 16:15:01 2026] 127.0.0.1:42148 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:42140 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:15:01 2026] 127.0.0.1:42140 Closing
+[Wed May 20 16:15:01 2026] 127.0.0.1:42154 Accepted
+[Wed May 20 16:15:01 2026] 127.0.0.1:42148 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:01 2026] 127.0.0.1:42148 Closing
+[Wed May 20 16:15:01 2026] 127.0.0.1:42154 [200]: GET /api/client/cards
+[Wed May 20 16:15:01 2026] 127.0.0.1:42154 Closing
+[Wed May 20 16:15:02 2026] 127.0.0.1:42170 Accepted
+[Wed May 20 16:15:02 2026] 127.0.0.1:42170 [200]: GET /api/market/tradfi
+[Wed May 20 16:15:02 2026] 127.0.0.1:42170 Closing
+[Wed May 20 16:15:02 2026] 127.0.0.1:42186 Accepted
+[Wed May 20 16:15:02 2026] 127.0.0.1:42194 Accepted
+[Wed May 20 16:15:02 2026] 127.0.0.1:42186 [200]: GET /api/client/cards
+[Wed May 20 16:15:02 2026] 127.0.0.1:42186 Closing
+[Wed May 20 16:15:02 2026] 127.0.0.1:42204 Accepted
+[Wed May 20 16:15:02 2026] 127.0.0.1:42194 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:02 2026] 127.0.0.1:42194 Closing
+[Wed May 20 16:15:02 2026] 127.0.0.1:42204 [200]: GET /api/client/notifications
+[Wed May 20 16:15:02 2026] 127.0.0.1:42204 Closing
+[Wed May 20 16:15:15 2026] 127.0.0.1:52106 Accepted
+[Wed May 20 16:15:15 2026] 127.0.0.1:52106 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:15 2026] 127.0.0.1:52106 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45786 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45786 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:35 2026] 127.0.0.1:45786 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45796 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45796 [200]: GET /api/client/notifications
+[Wed May 20 16:15:35 2026] 127.0.0.1:45796 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45808 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45808 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:15:35 2026] 127.0.0.1:45808 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45820 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45820 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:15:35 2026] 127.0.0.1:45820 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45824 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45828 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45824 [200]: GET /api/client/cards
+[Wed May 20 16:15:35 2026] 127.0.0.1:45824 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45840 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45828 [200]: GET /api/client/me
+[Wed May 20 16:15:35 2026] 127.0.0.1:45828 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45856 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45840 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:35 2026] 127.0.0.1:45840 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45872 Accepted
+[Wed May 20 16:15:35 2026] 127.0.0.1:45856 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:35 2026] 127.0.0.1:45856 Closing
+[Wed May 20 16:15:35 2026] 127.0.0.1:45872 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:15:35 2026] 127.0.0.1:45872 Closing
+[Wed May 20 16:15:36 2026] 127.0.0.1:45880 Accepted
+[Wed May 20 16:15:36 2026] 127.0.0.1:45880 [200]: GET /api/client/me
+[Wed May 20 16:15:36 2026] 127.0.0.1:45880 Closing
+[Wed May 20 16:15:36 2026] 127.0.0.1:45896 Accepted
+[Wed May 20 16:15:36 2026] 127.0.0.1:45896 [200]: GET /api/client/me
+[Wed May 20 16:15:36 2026] 127.0.0.1:45896 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45910 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45910 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:37 2026] 127.0.0.1:45910 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45924 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45924 [200]: GET /api/client/cards
+[Wed May 20 16:15:37 2026] 127.0.0.1:45924 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45940 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45940 [200]: GET /api/client/notifications
+[Wed May 20 16:15:37 2026] 127.0.0.1:45940 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45956 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45956 [200]: GET /api/client/me
+[Wed May 20 16:15:37 2026] 127.0.0.1:45956 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45968 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45968 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:37 2026] 127.0.0.1:45968 Closing
+[Wed May 20 16:15:37 2026] 127.0.0.1:45970 Accepted
+[Wed May 20 16:15:37 2026] 127.0.0.1:45970 [200]: GET /api/client/me
+[Wed May 20 16:15:37 2026] 127.0.0.1:45970 Closing
+[Wed May 20 16:15:41 2026] 127.0.0.1:45144 Accepted
+[Wed May 20 16:15:41 2026] 127.0.0.1:45144 [200]: GET /api/client/me
+[Wed May 20 16:15:41 2026] 127.0.0.1:45144 Closing
+[Wed May 20 16:15:41 2026] 127.0.0.1:45146 Accepted
+[Wed May 20 16:15:41 2026] 127.0.0.1:45146 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:41 2026] 127.0.0.1:45146 Closing
+[Wed May 20 16:15:41 2026] 127.0.0.1:45156 Accepted
+[Wed May 20 16:15:41 2026] 127.0.0.1:45156 [200]: GET /api/client/notifications
+[Wed May 20 16:15:41 2026] 127.0.0.1:45156 Closing
+[Wed May 20 16:15:42 2026] 127.0.0.1:45170 Accepted
+[Wed May 20 16:15:42 2026] 127.0.0.1:45170 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:42 2026] 127.0.0.1:45170 Closing
+[Wed May 20 16:15:46 2026] 127.0.0.1:45178 Accepted
+[Wed May 20 16:15:46 2026] 127.0.0.1:45178 [200]: GET /api/client/cards
+[Wed May 20 16:15:46 2026] 127.0.0.1:45178 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45180 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45194 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45180 [200]: GET /api/client/me
+[Wed May 20 16:15:47 2026] 127.0.0.1:45180 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45194 [200]: GET /api/platform/settings
+[Wed May 20 16:15:47 2026] 127.0.0.1:45194 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45210 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45210 [200]: GET /api/client/transactions?limit=100
+[Wed May 20 16:15:47 2026] 127.0.0.1:45210 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45214 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45214 [200]: GET /api/market/fx-rates
+[Wed May 20 16:15:47 2026] 127.0.0.1:45214 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45216 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45220 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45216 [200]: GET /api/client/preferences
+[Wed May 20 16:15:47 2026] 127.0.0.1:45216 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45234 Accepted
+[Wed May 20 16:15:47 2026] 127.0.0.1:45220 [200]: GET /api/client/notifications
+[Wed May 20 16:15:47 2026] 127.0.0.1:45220 Closing
+[Wed May 20 16:15:47 2026] 127.0.0.1:45234 [200]: GET /api/client/cards
+[Wed May 20 16:15:47 2026] 127.0.0.1:45234 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45242 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45242 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:48 2026] 127.0.0.1:45242 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45248 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45248 [200]: GET /api/market/fx-rates
+[Wed May 20 16:15:48 2026] 127.0.0.1:45248 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45254 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45262 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45254 [200]: GET /api/client/me
+[Wed May 20 16:15:48 2026] 127.0.0.1:45254 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45278 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45262 [200]: GET /api/platform/settings
+[Wed May 20 16:15:48 2026] 127.0.0.1:45262 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45288 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45278 [200]: GET /api/client/transactions?limit=100
+[Wed May 20 16:15:48 2026] 127.0.0.1:45278 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45288 [200]: GET /api/client/notifications
+[Wed May 20 16:15:48 2026] 127.0.0.1:45288 Closing
+[Wed May 20 16:15:48 2026] 127.0.0.1:45298 Accepted
+[Wed May 20 16:15:48 2026] 127.0.0.1:45298 [200]: GET /api/client/cards
+[Wed May 20 16:15:48 2026] 127.0.0.1:45298 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45302 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45302 [200]: GET /api/market/crypto-sparklines?tickers=BTC%2CETH%2CBNB%2CSOL%2CXRP%2CADA%2CDOGE%2CAVAX%2CDOT%2CLINK%2CMATIC%2CLTC%2CUSDT%2CUSDC%2CUNI%2CATOM%2CTRX%2CSHIB%2CTON%2CBCH
+[Wed May 20 16:15:49 2026] 127.0.0.1:45302 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45318 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45318 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:49 2026] 127.0.0.1:45318 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45320 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45334 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45320 [200]: GET /api/client/transactions?limit=100
+[Wed May 20 16:15:49 2026] 127.0.0.1:45320 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45338 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45334 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:49 2026] 127.0.0.1:45334 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45348 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45338 [200]: GET /api/client/notifications
+[Wed May 20 16:15:49 2026] 127.0.0.1:45338 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45348 [200]: GET /api/market/tradfi
+[Wed May 20 16:15:49 2026] 127.0.0.1:45348 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45354 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45354 [200]: GET /api/client/me
+[Wed May 20 16:15:49 2026] 127.0.0.1:45354 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45368 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45368 [200]: GET /api/client/cards
+[Wed May 20 16:15:49 2026] 127.0.0.1:45368 Closing
+[Wed May 20 16:15:49 2026] 127.0.0.1:45370 Accepted
+[Wed May 20 16:15:49 2026] 127.0.0.1:45370 [200]: GET /api/client/notifications
+[Wed May 20 16:15:49 2026] 127.0.0.1:45370 Closing
+[Wed May 20 16:15:50 2026] 127.0.0.1:45374 Accepted
+[Wed May 20 16:15:50 2026] 127.0.0.1:45374 [200]: GET /api/client/transactions?limit=100
+[Wed May 20 16:15:50 2026] 127.0.0.1:45374 Closing
+[Wed May 20 16:15:50 2026] 127.0.0.1:45388 Accepted
+[Wed May 20 16:15:50 2026] 127.0.0.1:45388 [200]: GET /api/market/tradfi
+[Wed May 20 16:15:50 2026] 127.0.0.1:45388 Closing
+[Wed May 20 16:15:50 2026] 127.0.0.1:45394 Accepted
+[Wed May 20 16:15:50 2026] 127.0.0.1:45394 [200]: GET /api/client/me
+[Wed May 20 16:15:50 2026] 127.0.0.1:45394 Closing
+[Wed May 20 16:15:50 2026] 127.0.0.1:45398 Accepted
+[Wed May 20 16:15:50 2026] 127.0.0.1:45398 [200]: GET /api/client/cards
+[Wed May 20 16:15:50 2026] 127.0.0.1:45398 Closing
+[Wed May 20 16:15:51 2026] 127.0.0.1:38462 Accepted
+[Wed May 20 16:15:51 2026] 127.0.0.1:38462 [200]: GET /api/client/notifications
+[Wed May 20 16:15:51 2026] 127.0.0.1:38462 Closing
+[Wed May 20 16:15:51 2026] 127.0.0.1:38470 Accepted
+[Wed May 20 16:15:51 2026] 127.0.0.1:38470 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:15:51 2026] 127.0.0.1:38470 Closing
+[Wed May 20 16:15:51 2026] 127.0.0.1:38482 Accepted
+[Wed May 20 16:15:51 2026] 127.0.0.1:38482 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:51 2026] 127.0.0.1:38482 Closing
+[Wed May 20 16:15:52 2026] 127.0.0.1:38494 Accepted
+[Wed May 20 16:15:52 2026] 127.0.0.1:38494 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:52 2026] 127.0.0.1:38494 Closing
+[Wed May 20 16:15:55 2026] 127.0.0.1:38500 Accepted
+[Wed May 20 16:15:55 2026] 127.0.0.1:38500 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:15:55 2026] 127.0.0.1:38500 Closing
+[Wed May 20 16:15:57 2026] 127.0.0.1:38504 Accepted
+[Wed May 20 16:15:57 2026] 127.0.0.1:38504 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:15:57 2026] 127.0.0.1:38504 Closing
+[Wed May 20 16:15:57 2026] 127.0.0.1:38514 Accepted
+[Wed May 20 16:15:57 2026] 127.0.0.1:38514 [200]: GET /api/client/me
+[Wed May 20 16:15:57 2026] 127.0.0.1:38514 Closing
+[Wed May 20 16:15:57 2026] 127.0.0.1:38530 Accepted
+[Wed May 20 16:15:57 2026] 127.0.0.1:38530 [200]: GET /api/client/notifications
+[Wed May 20 16:15:57 2026] 127.0.0.1:38530 Closing
+[Wed May 20 16:16:01 2026] 127.0.0.1:46888 Accepted
+[Wed May 20 16:16:01 2026] 127.0.0.1:46888 [200]: GET /api/client/notifications
+[Wed May 20 16:16:01 2026] 127.0.0.1:46888 Closing
+[Wed May 20 16:16:01 2026] 127.0.0.1:46896 Accepted
+[Wed May 20 16:16:01 2026] 127.0.0.1:46896 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:16:01 2026] 127.0.0.1:46896 Closing
+[Wed May 20 16:16:01 2026] 127.0.0.1:46902 Accepted
+[Wed May 20 16:16:01 2026] 127.0.0.1:46902 [200]: GET /api/client/cards
+[Wed May 20 16:16:01 2026] 127.0.0.1:46902 Closing
+[Wed May 20 16:16:01 2026] 127.0.0.1:46914 Accepted
+[Wed May 20 16:16:01 2026] 127.0.0.1:46914 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:16:01 2026] 127.0.0.1:46914 Closing
+[Wed May 20 16:16:02 2026] 127.0.0.1:46930 Accepted
+[Wed May 20 16:16:02 2026] 127.0.0.1:46930 [200]: GET /api/client/cards
+[Wed May 20 16:16:02 2026] 127.0.0.1:46930 Closing
+[Wed May 20 16:16:02 2026] 127.0.0.1:46944 Accepted
+[Wed May 20 16:16:02 2026] 127.0.0.1:46944 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:02 2026] 127.0.0.1:46944 Closing
+[Wed May 20 16:16:07 2026] 127.0.0.1:46954 Accepted
+[Wed May 20 16:16:07 2026] 127.0.0.1:46954 [200]: GET /api/client/notifications
+[Wed May 20 16:16:07 2026] 127.0.0.1:46954 Closing
+[Wed May 20 16:16:07 2026] 127.0.0.1:46970 Accepted
+[Wed May 20 16:16:07 2026] 127.0.0.1:46970 [200]: GET /api/client/me
+[Wed May 20 16:16:07 2026] 127.0.0.1:46970 Closing
+[Wed May 20 16:16:07 2026] 127.0.0.1:46972 Accepted
+[Wed May 20 16:16:07 2026] 127.0.0.1:46972 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:07 2026] 127.0.0.1:46972 Closing
+[Wed May 20 16:16:08 2026] 127.0.0.1:46976 Accepted
+[Wed May 20 16:16:08 2026] 127.0.0.1:46976 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:08 2026] 127.0.0.1:46976 Closing
+[Wed May 20 16:16:11 2026] 127.0.0.1:42920 Accepted
+[Wed May 20 16:16:11 2026] 127.0.0.1:42920 [200]: GET /api/client/notifications
+[Wed May 20 16:16:11 2026] 127.0.0.1:42920 Closing
+[Wed May 20 16:16:11 2026] 127.0.0.1:42932 Accepted
+[Wed May 20 16:16:11 2026] 127.0.0.1:42932 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:16:11 2026] 127.0.0.1:42932 Closing
+[Wed May 20 16:16:11 2026] 127.0.0.1:42936 Accepted
+[Wed May 20 16:16:11 2026] 127.0.0.1:42936 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:11 2026] 127.0.0.1:42936 Closing
+[Wed May 20 16:16:12 2026] 127.0.0.1:42942 Accepted
+[Wed May 20 16:16:12 2026] 127.0.0.1:42942 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:12 2026] 127.0.0.1:42942 Closing
+[Wed May 20 16:16:15 2026] 127.0.0.1:42956 Accepted
+[Wed May 20 16:16:15 2026] 127.0.0.1:42956 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:15 2026] 127.0.0.1:42956 Closing
+[Wed May 20 16:16:16 2026] 127.0.0.1:42970 Accepted
+[Wed May 20 16:16:16 2026] 127.0.0.1:42970 [200]: GET /api/client/cards
+[Wed May 20 16:16:16 2026] 127.0.0.1:42970 Closing
+[Wed May 20 16:16:17 2026] 127.0.0.1:42986 Accepted
+[Wed May 20 16:16:17 2026] 127.0.0.1:42986 [200]: GET /api/client/cards
+[Wed May 20 16:16:17 2026] 127.0.0.1:42986 Closing
+[Wed May 20 16:16:17 2026] 127.0.0.1:42990 Accepted
+[Wed May 20 16:16:17 2026] 127.0.0.1:42990 [200]: GET /api/client/me
+[Wed May 20 16:16:17 2026] 127.0.0.1:42990 Closing
+[Wed May 20 16:16:17 2026] 127.0.0.1:43004 Accepted
+[Wed May 20 16:16:17 2026] 127.0.0.1:43004 [200]: GET /api/client/notifications
+[Wed May 20 16:16:17 2026] 127.0.0.1:43004 Closing
+[Wed May 20 16:16:17 2026] 127.0.0.1:43010 Accepted
+[Wed May 20 16:16:17 2026] 127.0.0.1:43010 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:17 2026] 127.0.0.1:43010 Closing
+[Wed May 20 16:16:21 2026] 127.0.0.1:52130 Accepted
+[Wed May 20 16:16:21 2026] 127.0.0.1:52130 [200]: GET /api/client/notifications
+[Wed May 20 16:16:21 2026] 127.0.0.1:52130 Closing
+[Wed May 20 16:16:22 2026] 127.0.0.1:52146 Accepted
+[Wed May 20 16:16:22 2026] 127.0.0.1:52146 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:22 2026] 127.0.0.1:52146 Closing
+[Wed May 20 16:16:27 2026] 127.0.0.1:52162 Accepted
+[Wed May 20 16:16:27 2026] 127.0.0.1:52162 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:27 2026] 127.0.0.1:52162 Closing
+[Wed May 20 16:16:27 2026] 127.0.0.1:52178 Accepted
+[Wed May 20 16:16:27 2026] 127.0.0.1:52178 [200]: GET /api/client/notifications
+[Wed May 20 16:16:27 2026] 127.0.0.1:52178 Closing
+[Wed May 20 16:16:27 2026] 127.0.0.1:52180 Accepted
+[Wed May 20 16:16:27 2026] 127.0.0.1:52180 [200]: GET /api/client/me
+[Wed May 20 16:16:27 2026] 127.0.0.1:52180 Closing
+[Wed May 20 16:16:28 2026] 127.0.0.1:52188 Accepted
+[Wed May 20 16:16:28 2026] 127.0.0.1:52188 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:28 2026] 127.0.0.1:52188 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54504 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54504 [200]: GET /api/client/notifications
+[Wed May 20 16:16:31 2026] 127.0.0.1:54504 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54506 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54516 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54506 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:31 2026] 127.0.0.1:54506 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54516 [200]: GET /api/client/cards
+[Wed May 20 16:16:31 2026] 127.0.0.1:54516 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54532 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54532 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:16:31 2026] 127.0.0.1:54532 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54544 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54544 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:16:31 2026] 127.0.0.1:54544 Closing
+[Wed May 20 16:16:31 2026] 127.0.0.1:54546 Accepted
+[Wed May 20 16:16:31 2026] 127.0.0.1:54546 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:16:31 2026] 127.0.0.1:54546 Closing
+[Wed May 20 16:16:32 2026] 127.0.0.1:54556 Accepted
+[Wed May 20 16:16:32 2026] 127.0.0.1:54556 [200]: GET /api/client/cards
+[Wed May 20 16:16:32 2026] 127.0.0.1:54556 Closing
+[Wed May 20 16:16:32 2026] 127.0.0.1:54566 Accepted
+[Wed May 20 16:16:32 2026] 127.0.0.1:54566 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:32 2026] 127.0.0.1:54566 Closing
+[Wed May 20 16:16:34 2026] 127.0.0.1:54574 Accepted
+[Wed May 20 16:16:34 2026] 127.0.0.1:54574 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:34 2026] 127.0.0.1:54574 Closing
+[Wed May 20 16:16:37 2026] 127.0.0.1:54584 Accepted
+[Wed May 20 16:16:37 2026] 127.0.0.1:54584 [200]: GET /api/client/me
+[Wed May 20 16:16:37 2026] 127.0.0.1:54584 Closing
+[Wed May 20 16:16:37 2026] 127.0.0.1:54598 Accepted
+[Wed May 20 16:16:37 2026] 127.0.0.1:54598 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:37 2026] 127.0.0.1:54598 Closing
+[Wed May 20 16:16:37 2026] 127.0.0.1:54612 Accepted
+[Wed May 20 16:16:37 2026] 127.0.0.1:54612 [200]: GET /api/client/notifications
+[Wed May 20 16:16:37 2026] 127.0.0.1:54612 Closing
+[Wed May 20 16:16:42 2026] 127.0.0.1:33562 Accepted
+[Wed May 20 16:16:42 2026] 127.0.0.1:33562 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:42 2026] 127.0.0.1:33562 Closing
+[Wed May 20 16:16:47 2026] 127.0.0.1:33564 Accepted
+[Wed May 20 16:16:47 2026] 127.0.0.1:33564 [200]: GET /api/client/me
+[Wed May 20 16:16:47 2026] 127.0.0.1:33564 Closing
+[Wed May 20 16:16:47 2026] 127.0.0.1:33566 Accepted
+[Wed May 20 16:16:47 2026] 127.0.0.1:33566 [200]: GET /api/client/notifications
+[Wed May 20 16:16:47 2026] 127.0.0.1:33566 Closing
+[Wed May 20 16:16:47 2026] 127.0.0.1:33574 Accepted
+[Wed May 20 16:16:47 2026] 127.0.0.1:33574 [200]: GET /api/client/cards
+[Wed May 20 16:16:47 2026] 127.0.0.1:33574 Closing
+[Wed May 20 16:16:47 2026] 127.0.0.1:33578 Accepted
+[Wed May 20 16:16:47 2026] 127.0.0.1:33578 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:47 2026] 127.0.0.1:33578 Closing
+[Wed May 20 16:16:48 2026] 127.0.0.1:33588 Accepted
+[Wed May 20 16:16:49 2026] 127.0.0.1:33588 [200]: GET /api/market/tradfi
+[Wed May 20 16:16:49 2026] 127.0.0.1:33588 Closing
+[Wed May 20 16:16:49 2026] 127.0.0.1:33594 Accepted
+[Wed May 20 16:16:49 2026] 127.0.0.1:33594 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:49 2026] 127.0.0.1:33594 Closing
+[Wed May 20 16:16:52 2026] 127.0.0.1:33910 Accepted
+[Wed May 20 16:16:52 2026] 127.0.0.1:33910 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:52 2026] 127.0.0.1:33910 Closing
+[Wed May 20 16:16:55 2026] 127.0.0.1:33924 Accepted
+[Wed May 20 16:16:55 2026] 127.0.0.1:33924 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:16:55 2026] 127.0.0.1:33924 Closing
+[Wed May 20 16:16:57 2026] 127.0.0.1:33938 Accepted
+[Wed May 20 16:16:57 2026] 127.0.0.1:33938 [200]: GET /api/client/me
+[Wed May 20 16:16:57 2026] 127.0.0.1:33938 Closing
+[Wed May 20 16:16:57 2026] 127.0.0.1:33952 Accepted
+[Wed May 20 16:16:57 2026] 127.0.0.1:33952 [200]: GET /api/client/notifications
+[Wed May 20 16:16:57 2026] 127.0.0.1:33952 Closing
+[Wed May 20 16:16:57 2026] 127.0.0.1:33960 Accepted
+[Wed May 20 16:16:57 2026] 127.0.0.1:33960 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:16:57 2026] 127.0.0.1:33960 Closing
+[Wed May 20 16:17:00 2026] 127.0.0.1:33976 Accepted
+[Wed May 20 16:17:00 2026] 127.0.0.1:33976 [200]: GET /api/client/notifications
+[Wed May 20 16:17:00 2026] 127.0.0.1:33976 Closing
+[Wed May 20 16:17:00 2026] 127.0.0.1:33978 Accepted
+[Wed May 20 16:17:00 2026] 127.0.0.1:33978 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:17:00 2026] 127.0.0.1:33978 Closing
+[Wed May 20 16:17:00 2026] 127.0.0.1:41374 Accepted
+[Wed May 20 16:17:00 2026] 127.0.0.1:41374 [200]: GET /api/client/cards
+[Wed May 20 16:17:00 2026] 127.0.0.1:41374 Closing
+[Wed May 20 16:17:00 2026] 127.0.0.1:41380 Accepted
+[Wed May 20 16:17:00 2026] 127.0.0.1:41380 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:00 2026] 127.0.0.1:41380 Closing
+[Wed May 20 16:17:02 2026] 127.0.0.1:41384 Accepted
+[Wed May 20 16:17:02 2026] 127.0.0.1:41384 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:02 2026] 127.0.0.1:41384 Closing
+[Wed May 20 16:17:02 2026] 127.0.0.1:41390 Accepted
+[Wed May 20 16:17:02 2026] 127.0.0.1:41390 [200]: GET /api/client/cards
+[Wed May 20 16:17:02 2026] 127.0.0.1:41390 Closing
+[Wed May 20 16:17:07 2026] 127.0.0.1:41394 Accepted
+[Wed May 20 16:17:07 2026] 127.0.0.1:41394 [200]: GET /api/client/notifications
+[Wed May 20 16:17:07 2026] 127.0.0.1:41394 Closing
+[Wed May 20 16:17:07 2026] 127.0.0.1:41406 Accepted
+[Wed May 20 16:17:07 2026] 127.0.0.1:41406 [200]: GET /api/client/me
+[Wed May 20 16:17:07 2026] 127.0.0.1:41406 Closing
+[Wed May 20 16:17:07 2026] 127.0.0.1:41412 Accepted
+[Wed May 20 16:17:07 2026] 127.0.0.1:41412 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:07 2026] 127.0.0.1:41412 Closing
+[Wed May 20 16:17:08 2026] 127.0.0.1:41418 Accepted
+[Wed May 20 16:17:08 2026] 127.0.0.1:41418 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:08 2026] 127.0.0.1:41418 Closing
+[Wed May 20 16:17:12 2026] 127.0.0.1:54912 Accepted
+[Wed May 20 16:17:12 2026] 127.0.0.1:54912 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:12 2026] 127.0.0.1:54912 Closing
+[Wed May 20 16:17:15 2026] 127.0.0.1:54914 Accepted
+[Wed May 20 16:17:15 2026] 127.0.0.1:54914 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:15 2026] 127.0.0.1:54914 Closing
+[Wed May 20 16:17:16 2026] 127.0.0.1:54930 Accepted
+[Wed May 20 16:17:16 2026] 127.0.0.1:54930 [200]: GET /api/client/notifications
+[Wed May 20 16:17:16 2026] 127.0.0.1:54930 Closing
+[Wed May 20 16:17:16 2026] 127.0.0.1:54944 Accepted
+[Wed May 20 16:17:16 2026] 127.0.0.1:54944 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:16 2026] 127.0.0.1:54944 Closing
+[Wed May 20 16:17:17 2026] 127.0.0.1:54956 Accepted
+[Wed May 20 16:17:17 2026] 127.0.0.1:54956 [200]: GET /api/client/me
+[Wed May 20 16:17:17 2026] 127.0.0.1:54956 Closing
+[Wed May 20 16:17:17 2026] 127.0.0.1:54966 Accepted
+[Wed May 20 16:17:17 2026] 127.0.0.1:54966 [200]: GET /api/client/cards
+[Wed May 20 16:17:17 2026] 127.0.0.1:54966 Closing
+[Wed May 20 16:17:22 2026] 127.0.0.1:33578 Accepted
+[Wed May 20 16:17:22 2026] 127.0.0.1:33578 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:22 2026] 127.0.0.1:33578 Closing
+[Wed May 20 16:17:26 2026] 127.0.0.1:33586 Accepted
+[Wed May 20 16:17:26 2026] 127.0.0.1:33586 [200]: GET /api/client/notifications
+[Wed May 20 16:17:26 2026] 127.0.0.1:33586 Closing
+[Wed May 20 16:17:26 2026] 127.0.0.1:33600 Accepted
+[Wed May 20 16:17:26 2026] 127.0.0.1:33600 [200]: GET /api/client/me
+[Wed May 20 16:17:26 2026] 127.0.0.1:33600 Closing
+[Wed May 20 16:17:26 2026] 127.0.0.1:33602 Accepted
+[Wed May 20 16:17:26 2026] 127.0.0.1:33602 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:26 2026] 127.0.0.1:33602 Closing
+[Wed May 20 16:17:28 2026] 127.0.0.1:33606 Accepted
+[Wed May 20 16:17:28 2026] 127.0.0.1:33606 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:28 2026] 127.0.0.1:33606 Closing
+[Wed May 20 16:17:32 2026] 127.0.0.1:40954 Accepted
+[Wed May 20 16:17:32 2026] 127.0.0.1:40954 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:32 2026] 127.0.0.1:40954 Closing
+[Wed May 20 16:17:32 2026] 127.0.0.1:40970 Accepted
+[Wed May 20 16:17:32 2026] 127.0.0.1:40970 [200]: GET /api/client/cards
+[Wed May 20 16:17:32 2026] 127.0.0.1:40970 Closing
+[Wed May 20 16:17:35 2026] 127.0.0.1:40986 Accepted
+[Wed May 20 16:17:35 2026] 127.0.0.1:40986 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:35 2026] 127.0.0.1:40986 Closing
+[Wed May 20 16:17:37 2026] 127.0.0.1:40996 Accepted
+[Wed May 20 16:17:37 2026] 127.0.0.1:40996 [200]: GET /api/client/me
+[Wed May 20 16:17:37 2026] 127.0.0.1:40996 Closing
+[Wed May 20 16:17:37 2026] 127.0.0.1:41000 Accepted
+[Wed May 20 16:17:37 2026] 127.0.0.1:41000 [200]: GET /api/client/notifications
+[Wed May 20 16:17:37 2026] 127.0.0.1:41000 Closing
+[Wed May 20 16:17:37 2026] 127.0.0.1:41012 Accepted
+[Wed May 20 16:17:37 2026] 127.0.0.1:41012 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:37 2026] 127.0.0.1:41012 Closing
+[Wed May 20 16:17:42 2026] 127.0.0.1:45524 Accepted
+[Wed May 20 16:17:42 2026] 127.0.0.1:45524 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:42 2026] 127.0.0.1:45524 Closing
+[Wed May 20 16:17:47 2026] 127.0.0.1:45528 Accepted
+[Wed May 20 16:17:47 2026] 127.0.0.1:45528 [200]: GET /api/client/cards
+[Wed May 20 16:17:47 2026] 127.0.0.1:45528 Closing
+[Wed May 20 16:17:47 2026] 127.0.0.1:45534 Accepted
+[Wed May 20 16:17:47 2026] 127.0.0.1:45534 [200]: GET /api/client/me
+[Wed May 20 16:17:47 2026] 127.0.0.1:45534 Closing
+[Wed May 20 16:17:47 2026] 127.0.0.1:45542 Accepted
+[Wed May 20 16:17:47 2026] 127.0.0.1:45542 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:47 2026] 127.0.0.1:45542 Closing
+[Wed May 20 16:17:47 2026] 127.0.0.1:45548 Accepted
+[Wed May 20 16:17:47 2026] 127.0.0.1:45548 [200]: GET /api/client/notifications
+[Wed May 20 16:17:47 2026] 127.0.0.1:45548 Closing
+[Wed May 20 16:17:48 2026] 127.0.0.1:45552 Accepted
+[Wed May 20 16:17:48 2026] 127.0.0.1:45552 [200]: GET /api/market/tradfi
+[Wed May 20 16:17:48 2026] 127.0.0.1:45552 Closing
+[Wed May 20 16:17:48 2026] 127.0.0.1:45568 Accepted
+[Wed May 20 16:17:48 2026] 127.0.0.1:45568 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:48 2026] 127.0.0.1:45568 Closing
+[Wed May 20 16:17:52 2026] 127.0.0.1:58262 Accepted
+[Wed May 20 16:17:52 2026] 127.0.0.1:58262 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:52 2026] 127.0.0.1:58262 Closing
+[Wed May 20 16:17:55 2026] 127.0.0.1:58278 Accepted
+[Wed May 20 16:17:55 2026] 127.0.0.1:58278 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:17:55 2026] 127.0.0.1:58278 Closing
+[Wed May 20 16:17:56 2026] 127.0.0.1:58294 Accepted
+[Wed May 20 16:17:56 2026] 127.0.0.1:58294 [200]: GET /api/client/notifications
+[Wed May 20 16:17:56 2026] 127.0.0.1:58294 Closing
+[Wed May 20 16:17:56 2026] 127.0.0.1:58304 Accepted
+[Wed May 20 16:17:56 2026] 127.0.0.1:58304 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:17:56 2026] 127.0.0.1:58304 Closing
+[Wed May 20 16:17:56 2026] 127.0.0.1:58312 Accepted
+[Wed May 20 16:17:56 2026] 127.0.0.1:58312 [200]: GET /api/client/me
+[Wed May 20 16:17:56 2026] 127.0.0.1:58312 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:58318 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:58318 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:18:00 2026] 127.0.0.1:58318 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:58332 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:58332 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:18:00 2026] 127.0.0.1:58332 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:50768 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:50768 [200]: GET /api/client/notifications
+[Wed May 20 16:18:00 2026] 127.0.0.1:50768 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:50778 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:50778 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:18:00 2026] 127.0.0.1:50778 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:50792 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:50792 [200]: GET /api/client/cards
+[Wed May 20 16:18:00 2026] 127.0.0.1:50792 Closing
+[Wed May 20 16:18:00 2026] 127.0.0.1:50804 Accepted
+[Wed May 20 16:18:00 2026] 127.0.0.1:50804 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:00 2026] 127.0.0.1:50804 Closing
+[Wed May 20 16:18:02 2026] 127.0.0.1:50810 Accepted
+[Wed May 20 16:18:02 2026] 127.0.0.1:50810 [200]: GET /api/client/cards
+[Wed May 20 16:18:02 2026] 127.0.0.1:50810 Closing
+[Wed May 20 16:18:02 2026] 127.0.0.1:50826 Accepted
+[Wed May 20 16:18:02 2026] 127.0.0.1:50826 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:02 2026] 127.0.0.1:50826 Closing
+[Wed May 20 16:18:06 2026] 127.0.0.1:50830 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50830 [200]: GET /api/client/me
+[Wed May 20 16:18:07 2026] 127.0.0.1:50830 Closing
+[Wed May 20 16:18:07 2026] 127.0.0.1:50832 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50832 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:07 2026] 127.0.0.1:50832 Closing
+[Wed May 20 16:18:07 2026] 127.0.0.1:50844 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50844 [200]: GET /api/client/notifications
+[Wed May 20 16:18:07 2026] 127.0.0.1:50844 Closing
+[Wed May 20 16:18:07 2026] 127.0.0.1:50848 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50848 [200]: GET /api/client/transactions?limit=5&offset=0&asset=CARD
+[Wed May 20 16:18:07 2026] 127.0.0.1:50848 Closing
+[Wed May 20 16:18:07 2026] 127.0.0.1:50852 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50852 [200]: GET /api/platform/settings
+[Wed May 20 16:18:07 2026] 127.0.0.1:50852 Closing
+[Wed May 20 16:18:07 2026] 127.0.0.1:50864 Accepted
+[Wed May 20 16:18:07 2026] 127.0.0.1:50864 [200]: GET /api/client/transactions?limit=5&offset=0&asset=CARD
+[Wed May 20 16:18:07 2026] 127.0.0.1:50864 Closing
+[Wed May 20 16:18:08 2026] 127.0.0.1:50870 Accepted
+[Wed May 20 16:18:08 2026] 127.0.0.1:50870 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:08 2026] 127.0.0.1:50870 Closing
+[Wed May 20 16:18:11 2026] 127.0.0.1:52714 Accepted
+[Wed May 20 16:18:11 2026] 127.0.0.1:52714 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:11 2026] 127.0.0.1:52714 Closing
+[Wed May 20 16:18:15 2026] 127.0.0.1:52724 Accepted
+[Wed May 20 16:18:15 2026] 127.0.0.1:52724 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:15 2026] 127.0.0.1:52724 Closing
+[Wed May 20 16:18:17 2026] 127.0.0.1:52728 Accepted
+[Wed May 20 16:18:17 2026] 127.0.0.1:52728 [200]: GET /api/client/me
+[Wed May 20 16:18:17 2026] 127.0.0.1:52728 Closing
+[Wed May 20 16:18:17 2026] 127.0.0.1:52740 Accepted
+[Wed May 20 16:18:17 2026] 127.0.0.1:52740 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:17 2026] 127.0.0.1:52740 Closing
+[Wed May 20 16:18:17 2026] 127.0.0.1:52756 Accepted
+[Wed May 20 16:18:17 2026] 127.0.0.1:52756 [200]: GET /api/client/notifications
+[Wed May 20 16:18:17 2026] 127.0.0.1:52756 Closing
+[Wed May 20 16:18:17 2026] 127.0.0.1:52770 Accepted
+[Wed May 20 16:18:17 2026] 127.0.0.1:52770 [200]: GET /api/client/cards
+[Wed May 20 16:18:17 2026] 127.0.0.1:52770 Closing
+[Wed May 20 16:18:22 2026] 127.0.0.1:48346 Accepted
+[Wed May 20 16:18:22 2026] 127.0.0.1:48346 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:22 2026] 127.0.0.1:48346 Closing
+[Wed May 20 16:18:23 2026] 127.0.0.1:48352 Accepted
+[Wed May 20 16:18:23 2026] 127.0.0.1:48352 [200]: GET /api/client/transactions?limit=20&offset=0
+[Wed May 20 16:18:23 2026] 127.0.0.1:48352 Closing
+[Wed May 20 16:18:23 2026] 127.0.0.1:48356 Accepted
+[Wed May 20 16:18:23 2026] 127.0.0.1:48356 [200]: GET /api/client/transactions?limit=20&offset=0
+[Wed May 20 16:18:23 2026] 127.0.0.1:48356 Closing
+[Wed May 20 16:18:27 2026] 127.0.0.1:48364 Accepted
+[Wed May 20 16:18:27 2026] 127.0.0.1:48364 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:27 2026] 127.0.0.1:48364 Closing
+[Wed May 20 16:18:27 2026] 127.0.0.1:48372 Accepted
+[Wed May 20 16:18:27 2026] 127.0.0.1:48372 [200]: GET /api/client/notifications
+[Wed May 20 16:18:27 2026] 127.0.0.1:48372 Closing
+[Wed May 20 16:18:27 2026] 127.0.0.1:48382 Accepted
+[Wed May 20 16:18:27 2026] 127.0.0.1:48382 [200]: GET /api/client/me
+[Wed May 20 16:18:27 2026] 127.0.0.1:48382 Closing
+[Wed May 20 16:18:27 2026] 127.0.0.1:48390 Accepted
+[Wed May 20 16:18:27 2026] 127.0.0.1:48390 [200]: GET /api/client/me
+[Wed May 20 16:18:27 2026] 127.0.0.1:48390 Closing
+[Wed May 20 16:18:27 2026] 127.0.0.1:48398 Accepted
+[Wed May 20 16:18:27 2026] 127.0.0.1:48398 [200]: GET /api/client/me
+[Wed May 20 16:18:27 2026] 127.0.0.1:48398 Closing
+[Wed May 20 16:18:28 2026] 127.0.0.1:48404 Accepted
+[Wed May 20 16:18:28 2026] 127.0.0.1:48404 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:28 2026] 127.0.0.1:48404 Closing
+[Wed May 20 16:18:32 2026] 127.0.0.1:60936 Accepted
+[Wed May 20 16:18:32 2026] 127.0.0.1:60936 [200]: GET /api/client/cards
+[Wed May 20 16:18:32 2026] 127.0.0.1:60936 Closing
+[Wed May 20 16:18:32 2026] 127.0.0.1:60944 Accepted
+[Wed May 20 16:18:32 2026] 127.0.0.1:60944 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:32 2026] 127.0.0.1:60944 Closing
+[Wed May 20 16:18:35 2026] 127.0.0.1:60950 Accepted
+[Wed May 20 16:18:35 2026] 127.0.0.1:60950 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:35 2026] 127.0.0.1:60950 Closing
+[Wed May 20 16:18:36 2026] 127.0.0.1:60956 Accepted
+[Wed May 20 16:18:36 2026] 127.0.0.1:60956 [200]: GET /api/client/me
+[Wed May 20 16:18:36 2026] 127.0.0.1:60956 Closing
+[Wed May 20 16:18:36 2026] 127.0.0.1:60962 Accepted
+[Wed May 20 16:18:36 2026] 127.0.0.1:60962 [200]: GET /api/client/notifications
+[Wed May 20 16:18:36 2026] 127.0.0.1:60962 Closing
+[Wed May 20 16:18:36 2026] 127.0.0.1:60974 Accepted
+[Wed May 20 16:18:36 2026] 127.0.0.1:60974 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:36 2026] 127.0.0.1:60974 Closing
+[Wed May 20 16:18:37 2026] 127.0.0.1:60988 Accepted
+[Wed May 20 16:18:37 2026] 127.0.0.1:60998 Accepted
+[Wed May 20 16:18:37 2026] 127.0.0.1:32774 Accepted
+[Wed May 20 16:18:37 2026] 127.0.0.1:60998 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:37 2026] 127.0.0.1:60998 Closing
+[Wed May 20 16:18:37 2026] 127.0.0.1:32774 [200]: GET /api/client/me
+[Wed May 20 16:18:37 2026] 127.0.0.1:32774 Closing
+[Wed May 20 16:18:37 2026] 127.0.0.1:60988 [200]: POST /api/client/profile/avatar
+[Wed May 20 16:18:37 2026] 127.0.0.1:60988 Closing
+[Wed May 20 16:18:38 2026] 127.0.0.1:32788 Accepted
+[Wed May 20 16:18:38 2026] 127.0.0.1:32788 [200]: GET /api/client/profile/avatar/01KQ835WCSW3C0QCXPYQWXHYH3?t=1779293919367
+[Wed May 20 16:18:38 2026] 127.0.0.1:32788 Closing
+[Wed May 20 16:18:41 2026] 127.0.0.1:34584 Accepted
+[Wed May 20 16:18:41 2026] 127.0.0.1:34584 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:41 2026] 127.0.0.1:34584 Closing
+[Wed May 20 16:18:43 2026] 127.0.0.1:34590 Accepted
+[Wed May 20 16:18:43 2026] 127.0.0.1:34590 [200]: GET /api/client/me
+[Wed May 20 16:18:43 2026] 127.0.0.1:34590 Closing
+[Wed May 20 16:18:43 2026] 127.0.0.1:34592 Accepted
+[Wed May 20 16:18:43 2026] 127.0.0.1:34592 [200]: GET /api/client/me
+[Wed May 20 16:18:43 2026] 127.0.0.1:34592 Closing
+[Wed May 20 16:18:43 2026] 127.0.0.1:34598 Accepted
+[Wed May 20 16:18:43 2026] 127.0.0.1:34598 [200]: GET /api/client/profile/avatar/01KQ835WCSW3C0QCXPYQWXHYH3
+[Wed May 20 16:18:43 2026] 127.0.0.1:34598 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34600 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34600 [200]: GET /api/client/messages?limit=200
+[Wed May 20 16:18:46 2026] 127.0.0.1:34600 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34606 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34606 [200]: GET /api/platform/settings
+[Wed May 20 16:18:46 2026] 127.0.0.1:34606 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34614 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34614 [200]: GET /api/client/cards
+[Wed May 20 16:18:46 2026] 127.0.0.1:34614 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34618 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34618 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:46 2026] 127.0.0.1:34618 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34632 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34632 [200]: GET /api/client/notifications
+[Wed May 20 16:18:46 2026] 127.0.0.1:34632 Closing
+[Wed May 20 16:18:46 2026] 127.0.0.1:34644 Accepted
+[Wed May 20 16:18:46 2026] 127.0.0.1:34644 [200]: GET /api/client/me
+[Wed May 20 16:18:46 2026] 127.0.0.1:34644 Closing
+[Wed May 20 16:18:48 2026] 127.0.0.1:34646 Accepted
+[Wed May 20 16:18:49 2026] 127.0.0.1:34646 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:49 2026] 127.0.0.1:34646 Closing
+[Wed May 20 16:18:52 2026] 127.0.0.1:60380 Accepted
+[Wed May 20 16:18:52 2026] 127.0.0.1:60380 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:52 2026] 127.0.0.1:60380 Closing
+[Wed May 20 16:18:54 2026] 127.0.0.1:60392 Accepted
+[Wed May 20 16:18:54 2026] 127.0.0.1:60392 [200]: GET /api/market/tradfi
+[Wed May 20 16:18:54 2026] 127.0.0.1:60392 Closing
+[Wed May 20 16:18:54 2026] 127.0.0.1:60408 Accepted
+[Wed May 20 16:18:54 2026] 127.0.0.1:60408 [200]: GET /api/platform/settings
+[Wed May 20 16:18:54 2026] 127.0.0.1:60408 Closing
+[Wed May 20 16:18:54 2026] 127.0.0.1:60418 Accepted
+[Wed May 20 16:18:54 2026] 127.0.0.1:60418 [200]: GET /api/market/tradfi
+[Wed May 20 16:18:54 2026] 127.0.0.1:60418 Closing
+[Wed May 20 16:18:54 2026] 127.0.0.1:60430 Accepted
+[Wed May 20 16:18:54 2026] 127.0.0.1:60430 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:18:54 2026] 127.0.0.1:60430 Closing
+[Wed May 20 16:18:56 2026] 127.0.0.1:60436 Accepted
+[Wed May 20 16:18:56 2026] 127.0.0.1:60436 [200]: GET /api/client/me
+[Wed May 20 16:18:56 2026] 127.0.0.1:60436 Closing
+[Wed May 20 16:18:56 2026] 127.0.0.1:60442 Accepted
+[Wed May 20 16:18:56 2026] 127.0.0.1:60442 [200]: GET /api/client/notifications
+[Wed May 20 16:18:56 2026] 127.0.0.1:60442 Closing
+[Wed May 20 16:18:56 2026] 127.0.0.1:60452 Accepted
+[Wed May 20 16:18:56 2026] 127.0.0.1:60452 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:18:56 2026] 127.0.0.1:60452 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60462 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60462 [200]: GET /api/client/notifications
+[Wed May 20 16:19:00 2026] 127.0.0.1:60462 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60474 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60474 [200]: GET /api/client/cards
+[Wed May 20 16:19:00 2026] 127.0.0.1:60474 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60478 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60478 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:19:00 2026] 127.0.0.1:60478 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60484 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60484 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,tether,binancecoin,usd-coin,solana,ripple,cardano,dogecoin,matic-network,polkadot,avalanche-2,shiba-inu,chainlink,uniswap,litecoin,bitcoin-cash,stellar,filecoin,near
+[Wed May 20 16:19:00 2026] 127.0.0.1:60484 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60492 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60500 Accepted
+[Wed May 20 16:19:00 2026] 127.0.0.1:60492 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Wed May 20 16:19:00 2026] 127.0.0.1:60492 Closing
+[Wed May 20 16:19:00 2026] 127.0.0.1:60500 [200]: GET /api/admin/messages/unread_counts
+[Wed May 20 16:19:00 2026] 127.0.0.1:60500 Closing
+[Wed May 20 16:19:02 2026] 127.0.0.1:52110 Accepted
+[Wed May 20 16:19:02 2026] 127.0.0.1:52110 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:02 2026] 127.0.0.1:52110 Closing
+[Wed May 20 16:19:02 2026] 127.0.0.1:52116 Accepted
+[Wed May 20 16:19:02 2026] 127.0.0.1:52116 [200]: GET /api/client/cards
+[Wed May 20 16:19:02 2026] 127.0.0.1:52116 Closing
+[Wed May 20 16:19:07 2026] 127.0.0.1:52124 Accepted
+[Wed May 20 16:19:07 2026] 127.0.0.1:52124 [200]: GET /api/client/me
+[Wed May 20 16:19:07 2026] 127.0.0.1:52124 Closing
+[Wed May 20 16:19:07 2026] 127.0.0.1:52138 Accepted
+[Wed May 20 16:19:07 2026] 127.0.0.1:52138 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:07 2026] 127.0.0.1:52138 Closing
+[Wed May 20 16:19:07 2026] 127.0.0.1:52150 Accepted
+[Wed May 20 16:19:07 2026] 127.0.0.1:52150 [200]: GET /api/client/notifications
+[Wed May 20 16:19:07 2026] 127.0.0.1:52150 Closing
+[Wed May 20 16:19:08 2026] 127.0.0.1:52154 Accepted
+[Wed May 20 16:19:08 2026] 127.0.0.1:52154 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:19:08 2026] 127.0.0.1:52154 Closing
+[Wed May 20 16:19:12 2026] 127.0.0.1:41268 Accepted
+[Wed May 20 16:19:12 2026] 127.0.0.1:41268 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:12 2026] 127.0.0.1:41268 Closing
+[Wed May 20 16:19:15 2026] 127.0.0.1:41284 Accepted
+[Wed May 20 16:19:15 2026] 127.0.0.1:41284 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:19:15 2026] 127.0.0.1:41284 Closing
+[Wed May 20 16:19:16 2026] 127.0.0.1:41290 Accepted
+[Wed May 20 16:19:16 2026] 127.0.0.1:41290 [200]: GET /api/platform/settings
+[Wed May 20 16:19:16 2026] 127.0.0.1:41290 Closing
+[Wed May 20 16:19:16 2026] 127.0.0.1:41294 Accepted
+[Wed May 20 16:19:16 2026] 127.0.0.1:41294 [200]: GET /api/client/transactions?limit=5&offset=0&asset=CARD
+[Wed May 20 16:19:16 2026] 127.0.0.1:41294 Closing
+[Wed May 20 16:19:16 2026] 127.0.0.1:41300 Accepted
+[Wed May 20 16:19:16 2026] 127.0.0.1:41300 [200]: GET /api/client/transactions?limit=5&offset=0&asset=CARD
+[Wed May 20 16:19:16 2026] 127.0.0.1:41300 Closing
+[Wed May 20 16:19:17 2026] 127.0.0.1:41310 Accepted
+[Wed May 20 16:19:17 2026] 127.0.0.1:41310 [200]: GET /api/client/notifications
+[Wed May 20 16:19:17 2026] 127.0.0.1:41310 Closing
+[Wed May 20 16:19:17 2026] 127.0.0.1:41318 Accepted
+[Wed May 20 16:19:17 2026] 127.0.0.1:41318 [200]: GET /api/client/me
+[Wed May 20 16:19:17 2026] 127.0.0.1:41318 Closing
+[Wed May 20 16:19:17 2026] 127.0.0.1:41324 Accepted
+[Wed May 20 16:19:17 2026] 127.0.0.1:41324 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:17 2026] 127.0.0.1:41324 Closing
+[Wed May 20 16:19:17 2026] 127.0.0.1:41332 Accepted
+[Wed May 20 16:19:17 2026] 127.0.0.1:41332 [200]: GET /api/client/cards
+[Wed May 20 16:19:17 2026] 127.0.0.1:41332 Closing
+[Wed May 20 16:19:18 2026] 127.0.0.1:41340 Accepted
+[Wed May 20 16:19:18 2026] 127.0.0.1:41340 [200]: GET /api/client/transactions?limit=20&offset=0
+[Wed May 20 16:19:18 2026] 127.0.0.1:41340 Closing
+[Wed May 20 16:19:18 2026] 127.0.0.1:41356 Accepted
+[Wed May 20 16:19:18 2026] 127.0.0.1:41356 [200]: GET /api/client/transactions?limit=20&offset=0
+[Wed May 20 16:19:18 2026] 127.0.0.1:41356 Closing
+[Wed May 20 16:19:22 2026] 127.0.0.1:38832 Accepted
+[Wed May 20 16:19:22 2026] 127.0.0.1:38832 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:22 2026] 127.0.0.1:38832 Closing
+[Wed May 20 16:19:25 2026] 127.0.0.1:38848 Accepted
+[Wed May 20 16:19:25 2026] 127.0.0.1:38848 [200]: GET /api/market/tradfi
+[Wed May 20 16:19:25 2026] 127.0.0.1:38848 Closing
+[Wed May 20 16:19:25 2026] 127.0.0.1:38856 Accepted
+[Wed May 20 16:19:25 2026] 127.0.0.1:38856 [200]: GET /api/platform/settings
+[Wed May 20 16:19:25 2026] 127.0.0.1:38856 Closing
+[Wed May 20 16:19:25 2026] 127.0.0.1:38864 Accepted
+[Wed May 20 16:19:25 2026] 127.0.0.1:38864 [200]: GET /api/market/tradfi
+[Wed May 20 16:19:25 2026] 127.0.0.1:38864 Closing
+[Wed May 20 16:19:27 2026] 127.0.0.1:38870 Accepted
+[Wed May 20 16:19:27 2026] 127.0.0.1:38870 [200]: GET /api/client/notifications
+[Wed May 20 16:19:27 2026] 127.0.0.1:38870 Closing
+[Wed May 20 16:19:27 2026] 127.0.0.1:38876 Accepted
+[Wed May 20 16:19:27 2026] 127.0.0.1:38876 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:27 2026] 127.0.0.1:38876 Closing
+[Wed May 20 16:19:27 2026] 127.0.0.1:38884 Accepted
+[Wed May 20 16:19:27 2026] 127.0.0.1:38884 [200]: GET /api/client/me
+[Wed May 20 16:19:27 2026] 127.0.0.1:38884 Closing
+[Wed May 20 16:19:28 2026] 127.0.0.1:38898 Accepted
+[Wed May 20 16:19:28 2026] 127.0.0.1:38898 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:19:28 2026] 127.0.0.1:38898 Closing
+[Wed May 20 16:19:31 2026] 127.0.0.1:40132 Accepted
+[Wed May 20 16:19:31 2026] 127.0.0.1:40132 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:31 2026] 127.0.0.1:40132 Closing
+[Wed May 20 16:19:32 2026] 127.0.0.1:40138 Accepted
+[Wed May 20 16:19:32 2026] 127.0.0.1:40138 [200]: GET /api/client/cards
+[Wed May 20 16:19:32 2026] 127.0.0.1:40138 Closing
+[Wed May 20 16:19:35 2026] 127.0.0.1:40144 Accepted
+[Wed May 20 16:19:35 2026] 127.0.0.1:40144 [200]: GET /api/market/crypto?ids=bitcoin,ethereum,binancecoin,solana,ripple,cardano,dogecoin,avalanche-2,polkadot,chainlink,matic-network,litecoin,tether,usd-coin,uniswap,cosmos,tron,shiba-inu,the-open-network,bitcoin-cash
+[Wed May 20 16:19:35 2026] 127.0.0.1:40144 Closing
+[Wed May 20 16:19:37 2026] 127.0.0.1:40146 Accepted
+[Wed May 20 16:19:37 2026] 127.0.0.1:40146 [200]: GET /api/client/notifications
+[Wed May 20 16:19:37 2026] 127.0.0.1:40146 Closing
+[Wed May 20 16:19:37 2026] 127.0.0.1:40148 Accepted
+[Wed May 20 16:19:37 2026] 127.0.0.1:40148 [200]: GET /api/client/messages?limit=1
+[Wed May 20 16:19:37 2026] 127.0.0.1:40148 Closing
+[Wed May 20 16:19:37 2026] 127.0.0.1:40162 Accepted
+[Wed May 20 16:19:37 2026] 127.0.0.1:40162 [200]: GET /api/client/me
+[Wed May 20 16:19:37 2026] 127.0.0.1:40162 Closing

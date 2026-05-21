@@ -1,0 +1,7 @@
+{"error":"internal_error","message":"Migration 23 failed: SQLSTATE[HY000]: General error: 1 duplicate column name: appointments"}[Tue May 19 08:48:47 2026] PHP 8.2.23 Development Server (http://0.0.0.0:8000) started
+[Tue May 19 08:48:49 2026] 127.0.0.1:54326 Accepted
+[Tue May 19 08:48:49 2026] 127.0.0.1:54326 [404]: GET /
+[Tue May 19 08:48:49 2026] 127.0.0.1:54326 Closing
+[Tue May 19 08:48:49 2026] 127.0.0.1:54342 Accepted
+[Tue May 19 08:48:49 2026] 127.0.0.1:54342 [404]: GET /favicon.ico - No such file or directory
+[Tue May 19 08:48:49 2026] 127.0.0.1:54342 Closing

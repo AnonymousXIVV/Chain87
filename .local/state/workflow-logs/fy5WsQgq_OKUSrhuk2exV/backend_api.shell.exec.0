@@ -1,0 +1,2441 @@
+Applied migrations: (none)
+Current schema version: 22
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+  - 0019_staff_plain_password.sql
+  - 0020_sent_notifications_log.sql
+  - 0021_notifications_log_id.sql
+  - 0022_transaction_fee.sql
+[Thu May  7 21:49:39 2026] PHP 8.4.16 Development Server (http://0.0.0.0:8000) started
+[Thu May  7 21:49:51 2026] 127.0.0.1:56610 Accepted
+[Thu May  7 21:49:52 2026] 127.0.0.1:56610 [200]: GET /api/market/fx-rates
+[Thu May  7 21:49:52 2026] 127.0.0.1:56610 Closing
+[Thu May  7 21:49:52 2026] 127.0.0.1:56624 Accepted
+[Thu May  7 21:49:52 2026] 127.0.0.1:56624 [200]: GET /api/platform/settings
+[Thu May  7 21:49:52 2026] 127.0.0.1:56624 Closing
+[Thu May  7 21:49:52 2026] 127.0.0.1:56638 Accepted
+[Thu May  7 21:49:52 2026] 127.0.0.1:56638 [200]: GET /api/market/fx-rates
+[Thu May  7 21:49:52 2026] 127.0.0.1:56638 Closing
+[Thu May  7 21:49:58 2026] 127.0.0.1:50368 Accepted
+[Thu May  7 21:49:58 2026] 127.0.0.1:50368 [404]: GET /main.c968035bed648192f27d.hot-update.json
+[Thu May  7 21:49:58 2026] 127.0.0.1:50368 Closing
+[Thu May  7 21:49:59 2026] 127.0.0.1:50374 Accepted
+[Thu May  7 21:49:59 2026] 127.0.0.1:50380 Accepted
+[Thu May  7 21:49:59 2026] 127.0.0.1:50374 [200]: GET /api/platform/settings
+[Thu May  7 21:49:59 2026] 127.0.0.1:50374 Closing
+[Thu May  7 21:49:59 2026] 127.0.0.1:50380 [200]: GET /api/client/me
+[Thu May  7 21:49:59 2026] 127.0.0.1:50380 Closing
+[Thu May  7 21:49:59 2026] 127.0.0.1:50386 Accepted
+[Thu May  7 21:49:59 2026] 127.0.0.1:50386 [200]: GET /api/client/preferences
+[Thu May  7 21:49:59 2026] 127.0.0.1:50386 Closing
+[Thu May  7 21:49:59 2026] 127.0.0.1:50392 Accepted
+[Thu May  7 21:49:59 2026] 127.0.0.1:50392 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:49:59 2026] 127.0.0.1:50392 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50394 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50410 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50394 [200]: GET /api/client/notifications
+[Thu May  7 21:50:00 2026] 127.0.0.1:50394 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50410 [200]: GET /api/market/fx-rates
+[Thu May  7 21:50:00 2026] 127.0.0.1:50410 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50420 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50422 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50420 [200]: GET /api/client/cards
+[Thu May  7 21:50:00 2026] 127.0.0.1:50420 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50436 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50422 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:00 2026] 127.0.0.1:50422 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50450 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50436 [404]: GET /main.c968035bed648192f27d.hot-update.json
+[Thu May  7 21:50:00 2026] 127.0.0.1:50436 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50460 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50450 [200]: GET /api/admin/me
+[Thu May  7 21:50:00 2026] 127.0.0.1:50450 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50460 [200]: GET /api/admin/offices
+[Thu May  7 21:50:00 2026] 127.0.0.1:50460 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50468 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50470 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50468 [200]: GET /api/admin/leads?limit=500&offset=0
+[Thu May  7 21:50:00 2026] 127.0.0.1:50468 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50474 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50470 [200]: GET /api/admin/teams
+[Thu May  7 21:50:00 2026] 127.0.0.1:50470 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50490 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50474 [200]: GET /api/admin/staff
+[Thu May  7 21:50:00 2026] 127.0.0.1:50474 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50494 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50490 [200]: GET /api/client/me
+[Thu May  7 21:50:00 2026] 127.0.0.1:50490 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50494 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Thu May  7 21:50:00 2026] 127.0.0.1:50494 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50502 Accepted
+[Thu May  7 21:50:00 2026] 127.0.0.1:50502 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:00 2026] 127.0.0.1:50502 Closing
+[Thu May  7 21:50:00 2026] 127.0.0.1:50514 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50514 [200]: GET /api/market/fx-rates
+[Thu May  7 21:50:01 2026] 127.0.0.1:50514 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50526 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50538 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50526 [200]: GET /api/client/notifications
+[Thu May  7 21:50:01 2026] 127.0.0.1:50526 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50544 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50538 [200]: GET /api/admin/me
+[Thu May  7 21:50:01 2026] 127.0.0.1:50538 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50560 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50544 [200]: GET /api/client/cards
+[Thu May  7 21:50:01 2026] 127.0.0.1:50544 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50576 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50560 [200]: GET /api/admin/offices
+[Thu May  7 21:50:01 2026] 127.0.0.1:50560 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50576 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:01 2026] 127.0.0.1:50576 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50586 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50586 [200]: GET /api/admin/leads?limit=500&offset=0
+[Thu May  7 21:50:01 2026] 127.0.0.1:50586 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50590 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50594 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50590 [200]: GET /api/admin/staff
+[Thu May  7 21:50:01 2026] 127.0.0.1:50590 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50596 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50594 [200]: GET /api/platform/settings
+[Thu May  7 21:50:01 2026] 127.0.0.1:50594 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50598 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50596 [200]: GET /api/admin/teams
+[Thu May  7 21:50:01 2026] 127.0.0.1:50596 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50608 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50598 [200]: GET /api/admin/leads?limit=500&offset=0&include_deleted=only
+[Thu May  7 21:50:01 2026] 127.0.0.1:50598 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50608 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:01 2026] 127.0.0.1:50608 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50614 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50614 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:50:01 2026] 127.0.0.1:50614 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50616 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50616 [200]: GET /api/client/cards
+[Thu May  7 21:50:01 2026] 127.0.0.1:50616 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50628 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50628 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:01 2026] 127.0.0.1:50628 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50644 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50652 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50644 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:50:01 2026] 127.0.0.1:50644 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50652 [200]: GET /api/client/notifications
+[Thu May  7 21:50:01 2026] 127.0.0.1:50652 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50658 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50658 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:50:01 2026] 127.0.0.1:50658 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50670 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50670 [200]: GET /api/client/cards
+[Thu May  7 21:50:01 2026] 127.0.0.1:50670 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50682 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50682 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:50:01 2026] 127.0.0.1:50682 Closing
+[Thu May  7 21:50:01 2026] 127.0.0.1:50690 Accepted
+[Thu May  7 21:50:01 2026] 127.0.0.1:50690 [200]: GET /api/client/notifications
+[Thu May  7 21:50:01 2026] 127.0.0.1:50690 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50694 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50694 [200]: GET /api/platform/settings
+[Thu May  7 21:50:02 2026] 127.0.0.1:50694 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50702 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50702 [200]: GET /api/market/fx-rates
+[Thu May  7 21:50:02 2026] 127.0.0.1:50702 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50704 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50710 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50704 [200]: GET /api/client/me
+[Thu May  7 21:50:02 2026] 127.0.0.1:50704 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50718 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50710 [200]: GET /api/client/preferences
+[Thu May  7 21:50:02 2026] 127.0.0.1:50710 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50722 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50718 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:02 2026] 127.0.0.1:50718 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50730 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50722 [200]: GET /api/client/cards
+[Thu May  7 21:50:02 2026] 127.0.0.1:50722 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50730 [200]: GET /api/client/notifications
+[Thu May  7 21:50:02 2026] 127.0.0.1:50730 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50742 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50742 [200]: GET /api/market/fx-rates
+[Thu May  7 21:50:02 2026] 127.0.0.1:50742 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50748 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50762 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50748 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:02 2026] 127.0.0.1:50748 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50764 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50762 [200]: GET /api/client/me
+[Thu May  7 21:50:02 2026] 127.0.0.1:50762 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50768 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50764 [200]: GET /api/client/notifications
+[Thu May  7 21:50:02 2026] 127.0.0.1:50764 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50768 [200]: GET /api/client/cards
+[Thu May  7 21:50:02 2026] 127.0.0.1:50768 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50784 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50784 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:02 2026] 127.0.0.1:50784 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50792 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50792 [200]: GET /api/client/notifications
+[Thu May  7 21:50:02 2026] 127.0.0.1:50792 Closing
+[Thu May  7 21:50:02 2026] 127.0.0.1:50796 Accepted
+[Thu May  7 21:50:02 2026] 127.0.0.1:50796 [200]: GET /api/client/cards
+[Thu May  7 21:50:02 2026] 127.0.0.1:50796 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50808 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50808 [200]: GET /api/client/transactions?limit=100
+[Thu May  7 21:50:03 2026] 127.0.0.1:50808 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50812 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50812 [200]: GET /api/client/notifications
+[Thu May  7 21:50:03 2026] 127.0.0.1:50812 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50822 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50822 [200]: GET /api/client/cards
+[Thu May  7 21:50:03 2026] 127.0.0.1:50822 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50826 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50830 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50826 [200]: GET /api/platform/settings
+[Thu May  7 21:50:03 2026] 127.0.0.1:50826 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50830 [200]: GET /api/client/messages?limit=200
+[Thu May  7 21:50:03 2026] 127.0.0.1:50830 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50840 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50840 [200]: GET /api/client/me
+[Thu May  7 21:50:03 2026] 127.0.0.1:50840 Closing
+[Thu May  7 21:50:03 2026] 127.0.0.1:50850 Accepted
+[Thu May  7 21:50:03 2026] 127.0.0.1:50850 [200]: GET /api/client/me
+[Thu May  7 21:50:03 2026] 127.0.0.1:50850 Closing
+[Thu May  7 21:50:04 2026] 127.0.0.1:50862 Accepted
+[Thu May  7 21:50:04 2026] 127.0.0.1:50862 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:04 2026] 127.0.0.1:50862 Closing
+[Thu May  7 21:50:09 2026] 127.0.0.1:41092 Accepted
+[Thu May  7 21:50:09 2026] 127.0.0.1:41092 [200]: GET /api/client/notifications
+[Thu May  7 21:50:09 2026] 127.0.0.1:41092 Closing
+[Thu May  7 21:50:09 2026] 127.0.0.1:41098 Accepted
+[Thu May  7 21:50:09 2026] 127.0.0.1:41104 Accepted
+[Thu May  7 21:50:09 2026] 127.0.0.1:41098 [200]: GET /api/client/me
+[Thu May  7 21:50:09 2026] 127.0.0.1:41098 Closing
+[Thu May  7 21:50:09 2026] 127.0.0.1:41104 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:09 2026] 127.0.0.1:41104 Closing
+[Thu May  7 21:50:12 2026] 127.0.0.1:41110 Accepted
+[Thu May  7 21:50:12 2026] 127.0.0.1:41110 [200]: GET /api/client/notifications
+[Thu May  7 21:50:12 2026] 127.0.0.1:41110 Closing
+[Thu May  7 21:50:14 2026] 127.0.0.1:41120 Accepted
+[Thu May  7 21:50:14 2026] 127.0.0.1:41120 [200]: GET /api/client/cards
+[Thu May  7 21:50:14 2026] 127.0.0.1:41120 Closing
+[Thu May  7 21:50:14 2026] 127.0.0.1:41124 Accepted
+[Thu May  7 21:50:14 2026] 127.0.0.1:41124 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:14 2026] 127.0.0.1:41124 Closing
+[Thu May  7 21:50:17 2026] 127.0.0.1:56090 Accepted
+[Thu May  7 21:50:17 2026] 127.0.0.1:56090 [200]: GET /api/client/cards
+[Thu May  7 21:50:17 2026] 127.0.0.1:56090 Closing
+[Thu May  7 21:50:19 2026] 127.0.0.1:56092 Accepted
+[Thu May  7 21:50:19 2026] 127.0.0.1:56092 [200]: GET /api/client/notifications
+[Thu May  7 21:50:19 2026] 127.0.0.1:56092 Closing
+[Thu May  7 21:50:19 2026] 127.0.0.1:56096 Accepted
+[Thu May  7 21:50:19 2026] 127.0.0.1:56096 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:19 2026] 127.0.0.1:56096 Closing
+[Thu May  7 21:50:19 2026] 127.0.0.1:56110 Accepted
+[Thu May  7 21:50:19 2026] 127.0.0.1:56110 [200]: GET /api/client/me
+[Thu May  7 21:50:19 2026] 127.0.0.1:56110 Closing
+[Thu May  7 21:50:22 2026] 127.0.0.1:56124 Accepted
+[Thu May  7 21:50:22 2026] 127.0.0.1:56124 [200]: GET /api/client/notifications
+[Thu May  7 21:50:22 2026] 127.0.0.1:56124 Closing
+[Thu May  7 21:50:24 2026] 127.0.0.1:56126 Accepted
+[Thu May  7 21:50:24 2026] 127.0.0.1:56126 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:24 2026] 127.0.0.1:56126 Closing
+[Thu May  7 21:50:29 2026] 127.0.0.1:53068 Accepted
+[Thu May  7 21:50:29 2026] 127.0.0.1:53068 [200]: GET /api/client/notifications
+[Thu May  7 21:50:29 2026] 127.0.0.1:53068 Closing
+[Thu May  7 21:50:29 2026] 127.0.0.1:53080 Accepted
+[Thu May  7 21:50:29 2026] 127.0.0.1:53080 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:29 2026] 127.0.0.1:53080 Closing
+[Thu May  7 21:50:29 2026] 127.0.0.1:53086 Accepted
+[Thu May  7 21:50:29 2026] 127.0.0.1:53094 Accepted
+[Thu May  7 21:50:29 2026] 127.0.0.1:53086 [200]: GET /api/client/me
+[Thu May  7 21:50:29 2026] 127.0.0.1:53086 Closing
+[Thu May  7 21:50:29 2026] 127.0.0.1:53094 [200]: GET /api/client/cards
+[Thu May  7 21:50:29 2026] 127.0.0.1:53094 Closing
+[Thu May  7 21:50:31 2026] 127.0.0.1:53100 Accepted
+[Thu May  7 21:50:31 2026] 127.0.0.1:53100 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:50:31 2026] 127.0.0.1:53100 Closing
+[Thu May  7 21:50:31 2026] 127.0.0.1:53104 Accepted
+[Thu May  7 21:50:31 2026] 127.0.0.1:53104 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:50:31 2026] 127.0.0.1:53104 Closing
+[Thu May  7 21:50:32 2026] 127.0.0.1:53108 Accepted
+[Thu May  7 21:50:32 2026] 127.0.0.1:53122 Accepted
+[Thu May  7 21:50:32 2026] 127.0.0.1:53108 [200]: GET /api/client/cards
+[Thu May  7 21:50:32 2026] 127.0.0.1:53108 Closing
+[Thu May  7 21:50:32 2026] 127.0.0.1:53122 [200]: GET /api/client/notifications
+[Thu May  7 21:50:32 2026] 127.0.0.1:53122 Closing
+[Thu May  7 21:50:34 2026] 127.0.0.1:53128 Accepted
+[Thu May  7 21:50:34 2026] 127.0.0.1:53128 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:34 2026] 127.0.0.1:53128 Closing
+[Thu May  7 21:50:39 2026] 127.0.0.1:46228 Accepted
+[Thu May  7 21:50:39 2026] 127.0.0.1:46228 [200]: GET /api/client/me
+[Thu May  7 21:50:39 2026] 127.0.0.1:46228 Closing
+[Thu May  7 21:50:39 2026] 127.0.0.1:46242 Accepted
+[Thu May  7 21:50:39 2026] 127.0.0.1:46242 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:39 2026] 127.0.0.1:46242 Closing
+[Thu May  7 21:50:39 2026] 127.0.0.1:46252 Accepted
+[Thu May  7 21:50:39 2026] 127.0.0.1:46252 [200]: GET /api/client/notifications
+[Thu May  7 21:50:39 2026] 127.0.0.1:46252 Closing
+[Thu May  7 21:50:42 2026] 127.0.0.1:46254 Accepted
+[Thu May  7 21:50:42 2026] 127.0.0.1:46254 [200]: GET /api/client/notifications
+[Thu May  7 21:50:42 2026] 127.0.0.1:46254 Closing
+[Thu May  7 21:50:44 2026] 127.0.0.1:46266 Accepted
+[Thu May  7 21:50:44 2026] 127.0.0.1:46266 [200]: GET /api/client/cards
+[Thu May  7 21:50:44 2026] 127.0.0.1:46266 Closing
+[Thu May  7 21:50:44 2026] 127.0.0.1:46270 Accepted
+[Thu May  7 21:50:44 2026] 127.0.0.1:46270 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:44 2026] 127.0.0.1:46270 Closing
+[Thu May  7 21:50:47 2026] 127.0.0.1:50434 Accepted
+[Thu May  7 21:50:47 2026] 127.0.0.1:50434 [200]: GET /api/client/cards
+[Thu May  7 21:50:47 2026] 127.0.0.1:50434 Closing
+[Thu May  7 21:50:49 2026] 127.0.0.1:50448 Accepted
+[Thu May  7 21:50:49 2026] 127.0.0.1:50448 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:49 2026] 127.0.0.1:50448 Closing
+[Thu May  7 21:50:49 2026] 127.0.0.1:50458 Accepted
+[Thu May  7 21:50:49 2026] 127.0.0.1:50466 Accepted
+[Thu May  7 21:50:49 2026] 127.0.0.1:50458 [200]: GET /api/client/notifications
+[Thu May  7 21:50:49 2026] 127.0.0.1:50458 Closing
+[Thu May  7 21:50:49 2026] 127.0.0.1:50466 [200]: GET /api/client/me
+[Thu May  7 21:50:49 2026] 127.0.0.1:50466 Closing
+[Thu May  7 21:50:52 2026] 127.0.0.1:50480 Accepted
+[Thu May  7 21:50:52 2026] 127.0.0.1:50480 [200]: GET /api/client/notifications
+[Thu May  7 21:50:52 2026] 127.0.0.1:50480 Closing
+[Thu May  7 21:50:54 2026] 127.0.0.1:50482 Accepted
+[Thu May  7 21:50:54 2026] 127.0.0.1:50482 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:54 2026] 127.0.0.1:50482 Closing
+[Thu May  7 21:50:59 2026] 127.0.0.1:44532 Accepted
+[Thu May  7 21:50:59 2026] 127.0.0.1:44532 [200]: GET /api/client/notifications
+[Thu May  7 21:50:59 2026] 127.0.0.1:44532 Closing
+[Thu May  7 21:50:59 2026] 127.0.0.1:44542 Accepted
+[Thu May  7 21:50:59 2026] 127.0.0.1:44552 Accepted
+[Thu May  7 21:50:59 2026] 127.0.0.1:44556 Accepted
+[Thu May  7 21:50:59 2026] 127.0.0.1:44542 [200]: GET /api/client/cards
+[Thu May  7 21:50:59 2026] 127.0.0.1:44542 Closing
+[Thu May  7 21:50:59 2026] 127.0.0.1:44552 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:50:59 2026] 127.0.0.1:44552 Closing
+[Thu May  7 21:50:59 2026] 127.0.0.1:44556 [200]: GET /api/client/me
+[Thu May  7 21:50:59 2026] 127.0.0.1:44556 Closing
+[Thu May  7 21:51:01 2026] 127.0.0.1:44570 Accepted
+[Thu May  7 21:51:01 2026] 127.0.0.1:44570 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:51:01 2026] 127.0.0.1:44570 Closing
+[Thu May  7 21:51:01 2026] 127.0.0.1:44586 Accepted
+[Thu May  7 21:51:01 2026] 127.0.0.1:44586 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:51:01 2026] 127.0.0.1:44586 Closing
+[Thu May  7 21:51:02 2026] 127.0.0.1:44588 Accepted
+[Thu May  7 21:51:02 2026] 127.0.0.1:44588 [200]: GET /api/client/notifications
+[Thu May  7 21:51:02 2026] 127.0.0.1:44588 Closing
+[Thu May  7 21:51:02 2026] 127.0.0.1:44602 Accepted
+[Thu May  7 21:51:02 2026] 127.0.0.1:44602 [200]: GET /api/client/cards
+[Thu May  7 21:51:02 2026] 127.0.0.1:44602 Closing
+[Thu May  7 21:51:04 2026] 127.0.0.1:44610 Accepted
+[Thu May  7 21:51:04 2026] 127.0.0.1:44610 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:04 2026] 127.0.0.1:44610 Closing
+[Thu May  7 21:51:09 2026] 127.0.0.1:49880 Accepted
+[Thu May  7 21:51:09 2026] 127.0.0.1:49896 Accepted
+[Thu May  7 21:51:09 2026] 127.0.0.1:49880 [200]: GET /api/client/me
+[Thu May  7 21:51:09 2026] 127.0.0.1:49880 Closing
+[Thu May  7 21:51:09 2026] 127.0.0.1:49910 Accepted
+[Thu May  7 21:51:09 2026] 127.0.0.1:49896 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:09 2026] 127.0.0.1:49896 Closing
+[Thu May  7 21:51:09 2026] 127.0.0.1:49910 [200]: GET /api/client/notifications
+[Thu May  7 21:51:09 2026] 127.0.0.1:49910 Closing
+[Thu May  7 21:51:14 2026] 127.0.0.1:49912 Accepted
+[Thu May  7 21:51:14 2026] 127.0.0.1:49912 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:14 2026] 127.0.0.1:49912 Closing
+[Thu May  7 21:51:14 2026] 127.0.0.1:49922 Accepted
+[Thu May  7 21:51:14 2026] 127.0.0.1:49922 [200]: GET /api/client/cards
+[Thu May  7 21:51:14 2026] 127.0.0.1:49922 Closing
+[Thu May  7 21:51:17 2026] 127.0.0.1:37878 Accepted
+[Thu May  7 21:51:17 2026] 127.0.0.1:37878 [200]: GET /api/client/cards
+[Thu May  7 21:51:17 2026] 127.0.0.1:37878 Closing
+[Thu May  7 21:51:19 2026] 127.0.0.1:37892 Accepted
+[Thu May  7 21:51:19 2026] 127.0.0.1:37892 [200]: GET /api/client/me
+[Thu May  7 21:51:19 2026] 127.0.0.1:37892 Closing
+[Thu May  7 21:51:19 2026] 127.0.0.1:37908 Accepted
+[Thu May  7 21:51:19 2026] 127.0.0.1:37908 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:19 2026] 127.0.0.1:37908 Closing
+[Thu May  7 21:51:19 2026] 127.0.0.1:37920 Accepted
+[Thu May  7 21:51:19 2026] 127.0.0.1:37920 [200]: GET /api/client/notifications
+[Thu May  7 21:51:19 2026] 127.0.0.1:37920 Closing
+[Thu May  7 21:51:24 2026] 127.0.0.1:37924 Accepted
+[Thu May  7 21:51:24 2026] 127.0.0.1:37924 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:24 2026] 127.0.0.1:37924 Closing
+[Thu May  7 21:51:27 2026] 127.0.0.1:33996 Accepted
+[Thu May  7 21:51:27 2026] 127.0.0.1:33996 [200]: GET /api/client/notifications
+[Thu May  7 21:51:27 2026] 127.0.0.1:33996 Closing
+[Thu May  7 21:51:29 2026] 127.0.0.1:34002 Accepted
+[Thu May  7 21:51:29 2026] 127.0.0.1:34002 [200]: GET /api/client/notifications
+[Thu May  7 21:51:29 2026] 127.0.0.1:34002 Closing
+[Thu May  7 21:51:29 2026] 127.0.0.1:34018 Accepted
+[Thu May  7 21:51:29 2026] 127.0.0.1:34018 [200]: GET /api/client/cards
+[Thu May  7 21:51:29 2026] 127.0.0.1:34018 Closing
+[Thu May  7 21:51:29 2026] 127.0.0.1:34028 Accepted
+[Thu May  7 21:51:29 2026] 127.0.0.1:34030 Accepted
+[Thu May  7 21:51:29 2026] 127.0.0.1:34028 [200]: GET /api/client/me
+[Thu May  7 21:51:29 2026] 127.0.0.1:34028 Closing
+[Thu May  7 21:51:29 2026] 127.0.0.1:34030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:29 2026] 127.0.0.1:34030 Closing
+[Thu May  7 21:51:31 2026] 127.0.0.1:34036 Accepted
+[Thu May  7 21:51:31 2026] 127.0.0.1:34036 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:51:31 2026] 127.0.0.1:34036 Closing
+[Thu May  7 21:51:31 2026] 127.0.0.1:34044 Accepted
+[Thu May  7 21:51:31 2026] 127.0.0.1:34044 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:51:31 2026] 127.0.0.1:34044 Closing
+[Thu May  7 21:51:32 2026] 127.0.0.1:34054 Accepted
+[Thu May  7 21:51:32 2026] 127.0.0.1:34054 [200]: GET /api/client/cards
+[Thu May  7 21:51:32 2026] 127.0.0.1:34054 Closing
+[Thu May  7 21:51:34 2026] 127.0.0.1:34060 Accepted
+[Thu May  7 21:51:34 2026] 127.0.0.1:34060 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:34 2026] 127.0.0.1:34060 Closing
+[Thu May  7 21:51:39 2026] 127.0.0.1:41380 Accepted
+[Thu May  7 21:51:39 2026] 127.0.0.1:41380 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:39 2026] 127.0.0.1:41380 Closing
+[Thu May  7 21:51:39 2026] 127.0.0.1:41394 Accepted
+[Thu May  7 21:51:39 2026] 127.0.0.1:41410 Accepted
+[Thu May  7 21:51:39 2026] 127.0.0.1:41394 [200]: GET /api/client/notifications
+[Thu May  7 21:51:39 2026] 127.0.0.1:41394 Closing
+[Thu May  7 21:51:39 2026] 127.0.0.1:41410 [200]: GET /api/client/me
+[Thu May  7 21:51:39 2026] 127.0.0.1:41410 Closing
+[Thu May  7 21:51:44 2026] 127.0.0.1:41416 Accepted
+[Thu May  7 21:51:44 2026] 127.0.0.1:41416 [200]: GET /api/client/cards
+[Thu May  7 21:51:44 2026] 127.0.0.1:41416 Closing
+[Thu May  7 21:51:44 2026] 127.0.0.1:41422 Accepted
+[Thu May  7 21:51:44 2026] 127.0.0.1:41422 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:44 2026] 127.0.0.1:41422 Closing
+[Thu May  7 21:51:49 2026] 127.0.0.1:51582 Accepted
+[Thu May  7 21:51:49 2026] 127.0.0.1:51582 [200]: GET /api/client/notifications
+[Thu May  7 21:51:49 2026] 127.0.0.1:51582 Closing
+[Thu May  7 21:51:49 2026] 127.0.0.1:51590 Accepted
+[Thu May  7 21:51:49 2026] 127.0.0.1:51604 Accepted
+[Thu May  7 21:51:49 2026] 127.0.0.1:51590 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:49 2026] 127.0.0.1:51590 Closing
+[Thu May  7 21:51:49 2026] 127.0.0.1:51604 [200]: GET /api/client/me
+[Thu May  7 21:51:49 2026] 127.0.0.1:51604 Closing
+[Thu May  7 21:51:54 2026] 127.0.0.1:51618 Accepted
+[Thu May  7 21:51:54 2026] 127.0.0.1:51618 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:54 2026] 127.0.0.1:51618 Closing
+[Thu May  7 21:51:59 2026] 127.0.0.1:45988 Accepted
+[Thu May  7 21:51:59 2026] 127.0.0.1:45988 [200]: GET /api/client/notifications
+[Thu May  7 21:51:59 2026] 127.0.0.1:45988 Closing
+[Thu May  7 21:51:59 2026] 127.0.0.1:46000 Accepted
+[Thu May  7 21:51:59 2026] 127.0.0.1:46006 Accepted
+[Thu May  7 21:51:59 2026] 127.0.0.1:46000 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:51:59 2026] 127.0.0.1:46000 Closing
+[Thu May  7 21:51:59 2026] 127.0.0.1:46020 Accepted
+[Thu May  7 21:51:59 2026] 127.0.0.1:46006 [200]: GET /api/client/cards
+[Thu May  7 21:51:59 2026] 127.0.0.1:46006 Closing
+[Thu May  7 21:51:59 2026] 127.0.0.1:46020 [200]: GET /api/client/me
+[Thu May  7 21:51:59 2026] 127.0.0.1:46020 Closing
+[Thu May  7 21:52:01 2026] 127.0.0.1:46034 Accepted
+[Thu May  7 21:52:01 2026] 127.0.0.1:46034 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:52:01 2026] 127.0.0.1:46034 Closing
+[Thu May  7 21:52:01 2026] 127.0.0.1:46048 Accepted
+[Thu May  7 21:52:01 2026] 127.0.0.1:46048 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:52:01 2026] 127.0.0.1:46048 Closing
+[Thu May  7 21:52:04 2026] 127.0.0.1:46064 Accepted
+[Thu May  7 21:52:04 2026] 127.0.0.1:46064 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:04 2026] 127.0.0.1:46064 Closing
+[Thu May  7 21:52:09 2026] 127.0.0.1:33576 Accepted
+[Thu May  7 21:52:09 2026] 127.0.0.1:33576 [200]: GET /api/client/notifications
+[Thu May  7 21:52:09 2026] 127.0.0.1:33576 Closing
+[Thu May  7 21:52:09 2026] 127.0.0.1:33584 Accepted
+[Thu May  7 21:52:09 2026] 127.0.0.1:33590 Accepted
+[Thu May  7 21:52:09 2026] 127.0.0.1:33584 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:09 2026] 127.0.0.1:33584 Closing
+[Thu May  7 21:52:09 2026] 127.0.0.1:33590 [200]: GET /api/client/me
+[Thu May  7 21:52:09 2026] 127.0.0.1:33590 Closing
+[Thu May  7 21:52:14 2026] 127.0.0.1:33596 Accepted
+[Thu May  7 21:52:14 2026] 127.0.0.1:33596 [200]: GET /api/client/cards
+[Thu May  7 21:52:14 2026] 127.0.0.1:33596 Closing
+[Thu May  7 21:52:14 2026] 127.0.0.1:33608 Accepted
+[Thu May  7 21:52:14 2026] 127.0.0.1:33608 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:14 2026] 127.0.0.1:33608 Closing
+[Thu May  7 21:52:19 2026] 127.0.0.1:58042 Accepted
+[Thu May  7 21:52:19 2026] 127.0.0.1:58042 [200]: GET /api/client/me
+[Thu May  7 21:52:19 2026] 127.0.0.1:58042 Closing
+[Thu May  7 21:52:19 2026] 127.0.0.1:58052 Accepted
+[Thu May  7 21:52:19 2026] 127.0.0.1:58064 Accepted
+[Thu May  7 21:52:19 2026] 127.0.0.1:58052 [200]: GET /api/client/notifications
+[Thu May  7 21:52:19 2026] 127.0.0.1:58052 Closing
+[Thu May  7 21:52:19 2026] 127.0.0.1:58064 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:19 2026] 127.0.0.1:58064 Closing
+[Thu May  7 21:52:24 2026] 127.0.0.1:58072 Accepted
+[Thu May  7 21:52:24 2026] 127.0.0.1:58072 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:24 2026] 127.0.0.1:58072 Closing
+[Thu May  7 21:52:27 2026] 127.0.0.1:52842 Accepted
+[Thu May  7 21:52:27 2026] 127.0.0.1:52842 [200]: GET /api/client/notifications
+[Thu May  7 21:52:27 2026] 127.0.0.1:52842 Closing
+[Thu May  7 21:52:27 2026] 127.0.0.1:52856 Accepted
+[Thu May  7 21:52:27 2026] 127.0.0.1:52856 [200]: GET /api/client/cards
+[Thu May  7 21:52:27 2026] 127.0.0.1:52856 Closing
+[Thu May  7 21:52:29 2026] 127.0.0.1:52870 Accepted
+[Thu May  7 21:52:29 2026] 127.0.0.1:52870 [200]: GET /api/client/cards
+[Thu May  7 21:52:29 2026] 127.0.0.1:52870 Closing
+[Thu May  7 21:52:29 2026] 127.0.0.1:52878 Accepted
+[Thu May  7 21:52:29 2026] 127.0.0.1:52894 Accepted
+[Thu May  7 21:52:29 2026] 127.0.0.1:52878 [200]: GET /api/client/me
+[Thu May  7 21:52:29 2026] 127.0.0.1:52878 Closing
+[Thu May  7 21:52:29 2026] 127.0.0.1:52894 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:29 2026] 127.0.0.1:52894 Closing
+[Thu May  7 21:52:29 2026] 127.0.0.1:52896 Accepted
+[Thu May  7 21:52:29 2026] 127.0.0.1:52896 [200]: GET /api/client/notifications
+[Thu May  7 21:52:29 2026] 127.0.0.1:52896 Closing
+[Thu May  7 21:52:31 2026] 127.0.0.1:52898 Accepted
+[Thu May  7 21:52:31 2026] 127.0.0.1:52898 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:52:31 2026] 127.0.0.1:52898 Closing
+[Thu May  7 21:52:31 2026] 127.0.0.1:52912 Accepted
+[Thu May  7 21:52:31 2026] 127.0.0.1:52912 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:52:31 2026] 127.0.0.1:52912 Closing
+[Thu May  7 21:52:34 2026] 127.0.0.1:52926 Accepted
+[Thu May  7 21:52:34 2026] 127.0.0.1:52926 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:34 2026] 127.0.0.1:52926 Closing
+[Thu May  7 21:52:39 2026] 127.0.0.1:35052 Accepted
+[Thu May  7 21:52:39 2026] 127.0.0.1:35052 [200]: GET /api/client/notifications
+[Thu May  7 21:52:39 2026] 127.0.0.1:35052 Closing
+[Thu May  7 21:52:39 2026] 127.0.0.1:35056 Accepted
+[Thu May  7 21:52:39 2026] 127.0.0.1:35056 [200]: GET /api/client/me
+[Thu May  7 21:52:39 2026] 127.0.0.1:35056 Closing
+[Thu May  7 21:52:39 2026] 127.0.0.1:35064 Accepted
+[Thu May  7 21:52:39 2026] 127.0.0.1:35064 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:39 2026] 127.0.0.1:35064 Closing
+[Thu May  7 21:52:44 2026] 127.0.0.1:35068 Accepted
+[Thu May  7 21:52:44 2026] 127.0.0.1:35068 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:44 2026] 127.0.0.1:35068 Closing
+[Thu May  7 21:52:44 2026] 127.0.0.1:35080 Accepted
+[Thu May  7 21:52:44 2026] 127.0.0.1:35080 [200]: GET /api/client/cards
+[Thu May  7 21:52:44 2026] 127.0.0.1:35080 Closing
+[Thu May  7 21:52:49 2026] 127.0.0.1:46262 Accepted
+[Thu May  7 21:52:49 2026] 127.0.0.1:46262 [200]: GET /api/client/notifications
+[Thu May  7 21:52:49 2026] 127.0.0.1:46262 Closing
+[Thu May  7 21:52:49 2026] 127.0.0.1:46272 Accepted
+[Thu May  7 21:52:49 2026] 127.0.0.1:46272 [200]: GET /api/client/me
+[Thu May  7 21:52:49 2026] 127.0.0.1:46272 Closing
+[Thu May  7 21:52:49 2026] 127.0.0.1:46286 Accepted
+[Thu May  7 21:52:49 2026] 127.0.0.1:46286 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:49 2026] 127.0.0.1:46286 Closing
+[Thu May  7 21:52:54 2026] 127.0.0.1:46290 Accepted
+[Thu May  7 21:52:54 2026] 127.0.0.1:46290 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:54 2026] 127.0.0.1:46290 Closing
+[Thu May  7 21:52:59 2026] 127.0.0.1:58284 Accepted
+[Thu May  7 21:52:59 2026] 127.0.0.1:58292 Accepted
+[Thu May  7 21:52:59 2026] 127.0.0.1:58284 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:52:59 2026] 127.0.0.1:58284 Closing
+[Thu May  7 21:52:59 2026] 127.0.0.1:58300 Accepted
+[Thu May  7 21:52:59 2026] 127.0.0.1:58292 [200]: GET /api/client/cards
+[Thu May  7 21:52:59 2026] 127.0.0.1:58292 Closing
+[Thu May  7 21:52:59 2026] 127.0.0.1:58310 Accepted
+[Thu May  7 21:52:59 2026] 127.0.0.1:58300 [200]: GET /api/client/notifications
+[Thu May  7 21:52:59 2026] 127.0.0.1:58300 Closing
+[Thu May  7 21:52:59 2026] 127.0.0.1:58310 [200]: GET /api/client/me
+[Thu May  7 21:52:59 2026] 127.0.0.1:58310 Closing
+[Thu May  7 21:53:01 2026] 127.0.0.1:58316 Accepted
+[Thu May  7 21:53:01 2026] 127.0.0.1:58316 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:53:01 2026] 127.0.0.1:58316 Closing
+[Thu May  7 21:53:01 2026] 127.0.0.1:58330 Accepted
+[Thu May  7 21:53:01 2026] 127.0.0.1:58330 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:53:01 2026] 127.0.0.1:58330 Closing
+[Thu May  7 21:53:04 2026] 127.0.0.1:58342 Accepted
+[Thu May  7 21:53:04 2026] 127.0.0.1:58342 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:04 2026] 127.0.0.1:58342 Closing
+[Thu May  7 21:53:09 2026] 127.0.0.1:46440 Accepted
+[Thu May  7 21:53:09 2026] 127.0.0.1:46440 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:09 2026] 127.0.0.1:46440 Closing
+[Thu May  7 21:53:09 2026] 127.0.0.1:46450 Accepted
+[Thu May  7 21:53:09 2026] 127.0.0.1:46466 Accepted
+[Thu May  7 21:53:09 2026] 127.0.0.1:46450 [200]: GET /api/client/me
+[Thu May  7 21:53:09 2026] 127.0.0.1:46450 Closing
+[Thu May  7 21:53:09 2026] 127.0.0.1:46466 [200]: GET /api/client/notifications
+[Thu May  7 21:53:09 2026] 127.0.0.1:46466 Closing
+[Thu May  7 21:53:14 2026] 127.0.0.1:46476 Accepted
+[Thu May  7 21:53:14 2026] 127.0.0.1:46476 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:14 2026] 127.0.0.1:46476 Closing
+[Thu May  7 21:53:14 2026] 127.0.0.1:46488 Accepted
+[Thu May  7 21:53:14 2026] 127.0.0.1:46488 [200]: GET /api/client/cards
+[Thu May  7 21:53:14 2026] 127.0.0.1:46488 Closing
+[Thu May  7 21:53:19 2026] 127.0.0.1:46658 Accepted
+[Thu May  7 21:53:19 2026] 127.0.0.1:46660 Accepted
+[Thu May  7 21:53:19 2026] 127.0.0.1:46658 [200]: GET /api/client/notifications
+[Thu May  7 21:53:19 2026] 127.0.0.1:46658 Closing
+[Thu May  7 21:53:19 2026] 127.0.0.1:46660 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:19 2026] 127.0.0.1:46660 Closing
+[Thu May  7 21:53:19 2026] 127.0.0.1:46668 Accepted
+[Thu May  7 21:53:19 2026] 127.0.0.1:46668 [200]: GET /api/client/me
+[Thu May  7 21:53:19 2026] 127.0.0.1:46668 Closing
+[Thu May  7 21:53:24 2026] 127.0.0.1:46672 Accepted
+[Thu May  7 21:53:24 2026] 127.0.0.1:46672 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:24 2026] 127.0.0.1:46672 Closing
+[Thu May  7 21:53:27 2026] 127.0.0.1:53650 Accepted
+[Thu May  7 21:53:27 2026] 127.0.0.1:53650 [200]: GET /api/client/notifications
+[Thu May  7 21:53:27 2026] 127.0.0.1:53650 Closing
+[Thu May  7 21:53:27 2026] 127.0.0.1:53666 Accepted
+[Thu May  7 21:53:27 2026] 127.0.0.1:53666 [200]: GET /api/client/cards
+[Thu May  7 21:53:27 2026] 127.0.0.1:53666 Closing
+[Thu May  7 21:53:29 2026] 127.0.0.1:53682 Accepted
+[Thu May  7 21:53:29 2026] 127.0.0.1:53682 [200]: GET /api/client/notifications
+[Thu May  7 21:53:29 2026] 127.0.0.1:53682 Closing
+[Thu May  7 21:53:29 2026] 127.0.0.1:53698 Accepted
+[Thu May  7 21:53:29 2026] 127.0.0.1:53702 Accepted
+[Thu May  7 21:53:29 2026] 127.0.0.1:53698 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:29 2026] 127.0.0.1:53698 Closing
+[Thu May  7 21:53:29 2026] 127.0.0.1:53714 Accepted
+[Thu May  7 21:53:29 2026] 127.0.0.1:53702 [200]: GET /api/client/cards
+[Thu May  7 21:53:29 2026] 127.0.0.1:53702 Closing
+[Thu May  7 21:53:29 2026] 127.0.0.1:53714 [200]: GET /api/client/me
+[Thu May  7 21:53:29 2026] 127.0.0.1:53714 Closing
+[Thu May  7 21:53:31 2026] 127.0.0.1:53720 Accepted
+[Thu May  7 21:53:31 2026] 127.0.0.1:53720 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:53:31 2026] 127.0.0.1:53720 Closing
+[Thu May  7 21:53:31 2026] 127.0.0.1:53730 Accepted
+[Thu May  7 21:53:31 2026] 127.0.0.1:53730 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:53:31 2026] 127.0.0.1:53730 Closing
+[Thu May  7 21:53:34 2026] 127.0.0.1:53736 Accepted
+[Thu May  7 21:53:34 2026] 127.0.0.1:53736 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:34 2026] 127.0.0.1:53736 Closing
+[Thu May  7 21:53:39 2026] 127.0.0.1:45414 Accepted
+[Thu May  7 21:53:39 2026] 127.0.0.1:45422 Accepted
+[Thu May  7 21:53:39 2026] 127.0.0.1:45414 [200]: GET /api/client/notifications
+[Thu May  7 21:53:39 2026] 127.0.0.1:45414 Closing
+[Thu May  7 21:53:39 2026] 127.0.0.1:45422 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:39 2026] 127.0.0.1:45422 Closing
+[Thu May  7 21:53:39 2026] 127.0.0.1:45438 Accepted
+[Thu May  7 21:53:39 2026] 127.0.0.1:45438 [200]: GET /api/client/me
+[Thu May  7 21:53:39 2026] 127.0.0.1:45438 Closing
+[Thu May  7 21:53:44 2026] 127.0.0.1:45450 Accepted
+[Thu May  7 21:53:44 2026] 127.0.0.1:45450 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:44 2026] 127.0.0.1:45450 Closing
+[Thu May  7 21:53:44 2026] 127.0.0.1:45462 Accepted
+[Thu May  7 21:53:44 2026] 127.0.0.1:45462 [200]: GET /api/client/cards
+[Thu May  7 21:53:44 2026] 127.0.0.1:45462 Closing
+[Thu May  7 21:53:49 2026] 127.0.0.1:51556 Accepted
+[Thu May  7 21:53:49 2026] 127.0.0.1:51556 [200]: GET /api/client/notifications
+[Thu May  7 21:53:49 2026] 127.0.0.1:51556 Closing
+[Thu May  7 21:53:49 2026] 127.0.0.1:51568 Accepted
+[Thu May  7 21:53:49 2026] 127.0.0.1:51582 Accepted
+[Thu May  7 21:53:49 2026] 127.0.0.1:51568 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:49 2026] 127.0.0.1:51568 Closing
+[Thu May  7 21:53:49 2026] 127.0.0.1:51582 [200]: GET /api/client/me
+[Thu May  7 21:53:49 2026] 127.0.0.1:51582 Closing
+[Thu May  7 21:53:54 2026] 127.0.0.1:51594 Accepted
+[Thu May  7 21:53:54 2026] 127.0.0.1:51594 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:54 2026] 127.0.0.1:51594 Closing
+[Thu May  7 21:53:59 2026] 127.0.0.1:47936 Accepted
+[Thu May  7 21:53:59 2026] 127.0.0.1:47936 [200]: GET /api/client/cards
+[Thu May  7 21:53:59 2026] 127.0.0.1:47936 Closing
+[Thu May  7 21:53:59 2026] 127.0.0.1:47938 Accepted
+[Thu May  7 21:53:59 2026] 127.0.0.1:47940 Accepted
+[Thu May  7 21:53:59 2026] 127.0.0.1:47938 [200]: GET /api/client/notifications
+[Thu May  7 21:53:59 2026] 127.0.0.1:47938 Closing
+[Thu May  7 21:53:59 2026] 127.0.0.1:47950 Accepted
+[Thu May  7 21:53:59 2026] 127.0.0.1:47940 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:53:59 2026] 127.0.0.1:47940 Closing
+[Thu May  7 21:53:59 2026] 127.0.0.1:47950 [200]: GET /api/client/me
+[Thu May  7 21:53:59 2026] 127.0.0.1:47950 Closing
+[Thu May  7 21:54:01 2026] 127.0.0.1:47966 Accepted
+[Thu May  7 21:54:01 2026] 127.0.0.1:47966 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:54:01 2026] 127.0.0.1:47966 Closing
+[Thu May  7 21:54:01 2026] 127.0.0.1:47968 Accepted
+[Thu May  7 21:54:01 2026] 127.0.0.1:47968 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:54:01 2026] 127.0.0.1:47968 Closing
+[Thu May  7 21:54:04 2026] 127.0.0.1:47970 Accepted
+[Thu May  7 21:54:04 2026] 127.0.0.1:47970 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:04 2026] 127.0.0.1:47970 Closing
+[Thu May  7 21:54:09 2026] 127.0.0.1:49714 Accepted
+[Thu May  7 21:54:09 2026] 127.0.0.1:49726 Accepted
+[Thu May  7 21:54:09 2026] 127.0.0.1:49714 [200]: GET /api/client/notifications
+[Thu May  7 21:54:09 2026] 127.0.0.1:49714 Closing
+[Thu May  7 21:54:09 2026] 127.0.0.1:49726 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:09 2026] 127.0.0.1:49726 Closing
+[Thu May  7 21:54:09 2026] 127.0.0.1:49730 Accepted
+[Thu May  7 21:54:09 2026] 127.0.0.1:49730 [200]: GET /api/client/me
+[Thu May  7 21:54:09 2026] 127.0.0.1:49730 Closing
+[Thu May  7 21:54:14 2026] 127.0.0.1:49732 Accepted
+[Thu May  7 21:54:14 2026] 127.0.0.1:49732 [200]: GET /api/client/cards
+[Thu May  7 21:54:14 2026] 127.0.0.1:49732 Closing
+[Thu May  7 21:54:14 2026] 127.0.0.1:49734 Accepted
+[Thu May  7 21:54:14 2026] 127.0.0.1:49734 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:14 2026] 127.0.0.1:49734 Closing
+[Thu May  7 21:54:19 2026] 127.0.0.1:36462 Accepted
+[Thu May  7 21:54:19 2026] 127.0.0.1:36470 Accepted
+[Thu May  7 21:54:19 2026] 127.0.0.1:36462 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:19 2026] 127.0.0.1:36462 Closing
+[Thu May  7 21:54:19 2026] 127.0.0.1:36484 Accepted
+[Thu May  7 21:54:19 2026] 127.0.0.1:36470 [200]: GET /api/client/notifications
+[Thu May  7 21:54:19 2026] 127.0.0.1:36470 Closing
+[Thu May  7 21:54:19 2026] 127.0.0.1:36484 [200]: GET /api/client/me
+[Thu May  7 21:54:19 2026] 127.0.0.1:36484 Closing
+[Thu May  7 21:54:24 2026] 127.0.0.1:36500 Accepted
+[Thu May  7 21:54:24 2026] 127.0.0.1:36500 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:24 2026] 127.0.0.1:36500 Closing
+[Thu May  7 21:54:27 2026] 127.0.0.1:44320 Accepted
+[Thu May  7 21:54:27 2026] 127.0.0.1:44320 [200]: GET /api/client/notifications
+[Thu May  7 21:54:27 2026] 127.0.0.1:44320 Closing
+[Thu May  7 21:54:27 2026] 127.0.0.1:44326 Accepted
+[Thu May  7 21:54:27 2026] 127.0.0.1:44326 [200]: GET /api/client/cards
+[Thu May  7 21:54:27 2026] 127.0.0.1:44326 Closing
+[Thu May  7 21:54:29 2026] 127.0.0.1:44334 Accepted
+[Thu May  7 21:54:29 2026] 127.0.0.1:44334 [200]: GET /api/client/cards
+[Thu May  7 21:54:29 2026] 127.0.0.1:44334 Closing
+[Thu May  7 21:54:29 2026] 127.0.0.1:44346 Accepted
+[Thu May  7 21:54:29 2026] 127.0.0.1:44362 Accepted
+[Thu May  7 21:54:29 2026] 127.0.0.1:44346 [200]: GET /api/client/me
+[Thu May  7 21:54:29 2026] 127.0.0.1:44346 Closing
+[Thu May  7 21:54:29 2026] 127.0.0.1:44372 Accepted
+[Thu May  7 21:54:29 2026] 127.0.0.1:44362 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:29 2026] 127.0.0.1:44362 Closing
+[Thu May  7 21:54:29 2026] 127.0.0.1:44372 [200]: GET /api/client/notifications
+[Thu May  7 21:54:29 2026] 127.0.0.1:44372 Closing
+[Thu May  7 21:54:31 2026] 127.0.0.1:44380 Accepted
+[Thu May  7 21:54:31 2026] 127.0.0.1:44380 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:54:31 2026] 127.0.0.1:44380 Closing
+[Thu May  7 21:54:31 2026] 127.0.0.1:44388 Accepted
+[Thu May  7 21:54:31 2026] 127.0.0.1:44388 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:54:31 2026] 127.0.0.1:44388 Closing
+[Thu May  7 21:54:34 2026] 127.0.0.1:44402 Accepted
+[Thu May  7 21:54:34 2026] 127.0.0.1:44402 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:34 2026] 127.0.0.1:44402 Closing
+[Thu May  7 21:54:39 2026] 127.0.0.1:54012 Accepted
+[Thu May  7 21:54:39 2026] 127.0.0.1:54012 [200]: GET /api/client/notifications
+[Thu May  7 21:54:39 2026] 127.0.0.1:54012 Closing
+[Thu May  7 21:54:39 2026] 127.0.0.1:54022 Accepted
+[Thu May  7 21:54:39 2026] 127.0.0.1:54022 [200]: GET /api/client/me
+[Thu May  7 21:54:39 2026] 127.0.0.1:54022 Closing
+[Thu May  7 21:54:39 2026] 127.0.0.1:54032 Accepted
+[Thu May  7 21:54:39 2026] 127.0.0.1:54032 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:39 2026] 127.0.0.1:54032 Closing
+[Thu May  7 21:54:44 2026] 127.0.0.1:54038 Accepted
+[Thu May  7 21:54:44 2026] 127.0.0.1:54038 [200]: GET /api/client/cards
+[Thu May  7 21:54:44 2026] 127.0.0.1:54038 Closing
+[Thu May  7 21:54:44 2026] 127.0.0.1:54040 Accepted
+[Thu May  7 21:54:44 2026] 127.0.0.1:54040 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:44 2026] 127.0.0.1:54040 Closing
+[Thu May  7 21:54:49 2026] 127.0.0.1:59838 Accepted
+[Thu May  7 21:54:49 2026] 127.0.0.1:59838 [200]: GET /api/client/me
+[Thu May  7 21:54:49 2026] 127.0.0.1:59838 Closing
+[Thu May  7 21:54:49 2026] 127.0.0.1:59848 Accepted
+[Thu May  7 21:54:49 2026] 127.0.0.1:59848 [200]: GET /api/client/notifications
+[Thu May  7 21:54:49 2026] 127.0.0.1:59848 Closing
+[Thu May  7 21:54:49 2026] 127.0.0.1:59856 Accepted
+[Thu May  7 21:54:49 2026] 127.0.0.1:59856 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:49 2026] 127.0.0.1:59856 Closing
+[Thu May  7 21:54:54 2026] 127.0.0.1:59868 Accepted
+[Thu May  7 21:54:54 2026] 127.0.0.1:59868 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:54 2026] 127.0.0.1:59868 Closing
+[Thu May  7 21:54:59 2026] 127.0.0.1:38814 Accepted
+[Thu May  7 21:54:59 2026] 127.0.0.1:38814 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:54:59 2026] 127.0.0.1:38814 Closing
+[Thu May  7 21:54:59 2026] 127.0.0.1:38824 Accepted
+[Thu May  7 21:54:59 2026] 127.0.0.1:38832 Accepted
+[Thu May  7 21:54:59 2026] 127.0.0.1:38824 [200]: GET /api/client/cards
+[Thu May  7 21:54:59 2026] 127.0.0.1:38824 Closing
+[Thu May  7 21:54:59 2026] 127.0.0.1:38838 Accepted
+[Thu May  7 21:54:59 2026] 127.0.0.1:38832 [200]: GET /api/client/notifications
+[Thu May  7 21:54:59 2026] 127.0.0.1:38832 Closing
+[Thu May  7 21:54:59 2026] 127.0.0.1:38838 [200]: GET /api/client/me
+[Thu May  7 21:54:59 2026] 127.0.0.1:38838 Closing
+[Thu May  7 21:55:01 2026] 127.0.0.1:38850 Accepted
+[Thu May  7 21:55:01 2026] 127.0.0.1:38850 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:55:01 2026] 127.0.0.1:38850 Closing
+[Thu May  7 21:55:01 2026] 127.0.0.1:38854 Accepted
+[Thu May  7 21:55:01 2026] 127.0.0.1:38854 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:55:01 2026] 127.0.0.1:38854 Closing
+[Thu May  7 21:55:04 2026] 127.0.0.1:38858 Accepted
+[Thu May  7 21:55:04 2026] 127.0.0.1:38858 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:04 2026] 127.0.0.1:38858 Closing
+[Thu May  7 21:55:09 2026] 127.0.0.1:60902 Accepted
+[Thu May  7 21:55:09 2026] 127.0.0.1:60908 Accepted
+[Thu May  7 21:55:09 2026] 127.0.0.1:60902 [200]: GET /api/client/notifications
+[Thu May  7 21:55:09 2026] 127.0.0.1:60902 Closing
+[Thu May  7 21:55:09 2026] 127.0.0.1:60908 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:09 2026] 127.0.0.1:60908 Closing
+[Thu May  7 21:55:09 2026] 127.0.0.1:60914 Accepted
+[Thu May  7 21:55:09 2026] 127.0.0.1:60914 [200]: GET /api/client/me
+[Thu May  7 21:55:09 2026] 127.0.0.1:60914 Closing
+[Thu May  7 21:55:14 2026] 127.0.0.1:60926 Accepted
+[Thu May  7 21:55:14 2026] 127.0.0.1:60926 [200]: GET /api/client/cards
+[Thu May  7 21:55:14 2026] 127.0.0.1:60926 Closing
+[Thu May  7 21:55:14 2026] 127.0.0.1:60940 Accepted
+[Thu May  7 21:55:14 2026] 127.0.0.1:60940 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:14 2026] 127.0.0.1:60940 Closing
+[Thu May  7 21:55:19 2026] 127.0.0.1:40960 Accepted
+[Thu May  7 21:55:19 2026] 127.0.0.1:40960 [200]: GET /api/client/notifications
+[Thu May  7 21:55:19 2026] 127.0.0.1:40960 Closing
+[Thu May  7 21:55:19 2026] 127.0.0.1:40976 Accepted
+[Thu May  7 21:55:19 2026] 127.0.0.1:40978 Accepted
+[Thu May  7 21:55:19 2026] 127.0.0.1:40976 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:19 2026] 127.0.0.1:40976 Closing
+[Thu May  7 21:55:19 2026] 127.0.0.1:40978 [200]: GET /api/client/me
+[Thu May  7 21:55:19 2026] 127.0.0.1:40978 Closing
+[Thu May  7 21:55:24 2026] 127.0.0.1:40988 Accepted
+[Thu May  7 21:55:24 2026] 127.0.0.1:40988 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:24 2026] 127.0.0.1:40988 Closing
+[Thu May  7 21:55:27 2026] 127.0.0.1:58906 Accepted
+[Thu May  7 21:55:27 2026] 127.0.0.1:58906 [200]: GET /api/client/notifications
+[Thu May  7 21:55:27 2026] 127.0.0.1:58906 Closing
+[Thu May  7 21:55:27 2026] 127.0.0.1:58918 Accepted
+[Thu May  7 21:55:27 2026] 127.0.0.1:58918 [200]: GET /api/client/cards
+[Thu May  7 21:55:27 2026] 127.0.0.1:58918 Closing
+[Thu May  7 21:55:29 2026] 127.0.0.1:58932 Accepted
+[Thu May  7 21:55:29 2026] 127.0.0.1:58932 [200]: GET /api/client/notifications
+[Thu May  7 21:55:29 2026] 127.0.0.1:58932 Closing
+[Thu May  7 21:55:29 2026] 127.0.0.1:58946 Accepted
+[Thu May  7 21:55:29 2026] 127.0.0.1:58946 [200]: GET /api/client/cards
+[Thu May  7 21:55:29 2026] 127.0.0.1:58946 Closing
+[Thu May  7 21:55:29 2026] 127.0.0.1:58954 Accepted
+[Thu May  7 21:55:29 2026] 127.0.0.1:58960 Accepted
+[Thu May  7 21:55:29 2026] 127.0.0.1:58954 [200]: GET /api/client/me
+[Thu May  7 21:55:29 2026] 127.0.0.1:58954 Closing
+[Thu May  7 21:55:29 2026] 127.0.0.1:58960 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:29 2026] 127.0.0.1:58960 Closing
+[Thu May  7 21:55:31 2026] 127.0.0.1:58966 Accepted
+[Thu May  7 21:55:31 2026] 127.0.0.1:58966 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:55:31 2026] 127.0.0.1:58966 Closing
+[Thu May  7 21:55:31 2026] 127.0.0.1:58970 Accepted
+[Thu May  7 21:55:31 2026] 127.0.0.1:58970 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:55:31 2026] 127.0.0.1:58970 Closing
+[Thu May  7 21:55:34 2026] 127.0.0.1:58974 Accepted
+[Thu May  7 21:55:34 2026] 127.0.0.1:58974 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:34 2026] 127.0.0.1:58974 Closing
+[Thu May  7 21:55:39 2026] 127.0.0.1:36014 Accepted
+[Thu May  7 21:55:39 2026] 127.0.0.1:36014 [200]: GET /api/client/me
+[Thu May  7 21:55:39 2026] 127.0.0.1:36014 Closing
+[Thu May  7 21:55:39 2026] 127.0.0.1:36026 Accepted
+[Thu May  7 21:55:39 2026] 127.0.0.1:36030 Accepted
+[Thu May  7 21:55:39 2026] 127.0.0.1:36026 [200]: GET /api/client/notifications
+[Thu May  7 21:55:39 2026] 127.0.0.1:36026 Closing
+[Thu May  7 21:55:39 2026] 127.0.0.1:36030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:39 2026] 127.0.0.1:36030 Closing
+[Thu May  7 21:55:44 2026] 127.0.0.1:36036 Accepted
+[Thu May  7 21:55:44 2026] 127.0.0.1:36040 Accepted
+[Thu May  7 21:55:44 2026] 127.0.0.1:36036 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:44 2026] 127.0.0.1:36036 Closing
+[Thu May  7 21:55:44 2026] 127.0.0.1:36040 [200]: GET /api/client/cards
+[Thu May  7 21:55:44 2026] 127.0.0.1:36040 Closing
+[Thu May  7 21:55:49 2026] 127.0.0.1:47328 Accepted
+[Thu May  7 21:55:49 2026] 127.0.0.1:47328 [200]: GET /api/client/notifications
+[Thu May  7 21:55:49 2026] 127.0.0.1:47328 Closing
+[Thu May  7 21:55:49 2026] 127.0.0.1:47334 Accepted
+[Thu May  7 21:55:49 2026] 127.0.0.1:47334 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:49 2026] 127.0.0.1:47334 Closing
+[Thu May  7 21:55:49 2026] 127.0.0.1:47342 Accepted
+[Thu May  7 21:55:49 2026] 127.0.0.1:47342 [200]: GET /api/client/me
+[Thu May  7 21:55:49 2026] 127.0.0.1:47342 Closing
+[Thu May  7 21:55:54 2026] 127.0.0.1:47354 Accepted
+[Thu May  7 21:55:54 2026] 127.0.0.1:47354 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:54 2026] 127.0.0.1:47354 Closing
+[Thu May  7 21:55:59 2026] 127.0.0.1:48898 Accepted
+[Thu May  7 21:55:59 2026] 127.0.0.1:48912 Accepted
+[Thu May  7 21:55:59 2026] 127.0.0.1:48898 [200]: GET /api/client/notifications
+[Thu May  7 21:55:59 2026] 127.0.0.1:48898 Closing
+[Thu May  7 21:55:59 2026] 127.0.0.1:48914 Accepted
+[Thu May  7 21:55:59 2026] 127.0.0.1:48912 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:55:59 2026] 127.0.0.1:48912 Closing
+[Thu May  7 21:55:59 2026] 127.0.0.1:48922 Accepted
+[Thu May  7 21:55:59 2026] 127.0.0.1:48914 [200]: GET /api/client/cards
+[Thu May  7 21:55:59 2026] 127.0.0.1:48914 Closing
+[Thu May  7 21:55:59 2026] 127.0.0.1:48922 [200]: GET /api/client/me
+[Thu May  7 21:55:59 2026] 127.0.0.1:48922 Closing
+[Thu May  7 21:56:01 2026] 127.0.0.1:48924 Accepted
+[Thu May  7 21:56:01 2026] 127.0.0.1:48930 Accepted
+[Thu May  7 21:56:01 2026] 127.0.0.1:48924 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:56:01 2026] 127.0.0.1:48924 Closing
+[Thu May  7 21:56:01 2026] 127.0.0.1:48930 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:56:01 2026] 127.0.0.1:48930 Closing
+[Thu May  7 21:56:04 2026] 127.0.0.1:48946 Accepted
+[Thu May  7 21:56:04 2026] 127.0.0.1:48946 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:04 2026] 127.0.0.1:48946 Closing
+[Thu May  7 21:56:09 2026] 127.0.0.1:36088 Accepted
+[Thu May  7 21:56:09 2026] 127.0.0.1:36088 [200]: GET /api/client/notifications
+[Thu May  7 21:56:09 2026] 127.0.0.1:36088 Closing
+[Thu May  7 21:56:09 2026] 127.0.0.1:36098 Accepted
+[Thu May  7 21:56:09 2026] 127.0.0.1:36098 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:09 2026] 127.0.0.1:36098 Closing
+[Thu May  7 21:56:09 2026] 127.0.0.1:36112 Accepted
+[Thu May  7 21:56:09 2026] 127.0.0.1:36112 [200]: GET /api/client/me
+[Thu May  7 21:56:09 2026] 127.0.0.1:36112 Closing
+[Thu May  7 21:56:14 2026] 127.0.0.1:36120 Accepted
+[Thu May  7 21:56:14 2026] 127.0.0.1:36120 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:14 2026] 127.0.0.1:36120 Closing
+[Thu May  7 21:56:14 2026] 127.0.0.1:36124 Accepted
+[Thu May  7 21:56:14 2026] 127.0.0.1:36124 [200]: GET /api/client/cards
+[Thu May  7 21:56:14 2026] 127.0.0.1:36124 Closing
+[Thu May  7 21:56:19 2026] 127.0.0.1:55776 Accepted
+[Thu May  7 21:56:19 2026] 127.0.0.1:55776 [200]: GET /api/client/me
+[Thu May  7 21:56:19 2026] 127.0.0.1:55776 Closing
+[Thu May  7 21:56:19 2026] 127.0.0.1:55778 Accepted
+[Thu May  7 21:56:19 2026] 127.0.0.1:55788 Accepted
+[Thu May  7 21:56:19 2026] 127.0.0.1:55778 [200]: GET /api/client/notifications
+[Thu May  7 21:56:19 2026] 127.0.0.1:55778 Closing
+[Thu May  7 21:56:19 2026] 127.0.0.1:55788 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:19 2026] 127.0.0.1:55788 Closing
+[Thu May  7 21:56:24 2026] 127.0.0.1:55790 Accepted
+[Thu May  7 21:56:24 2026] 127.0.0.1:55790 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:24 2026] 127.0.0.1:55790 Closing
+[Thu May  7 21:56:27 2026] 127.0.0.1:39120 Accepted
+[Thu May  7 21:56:27 2026] 127.0.0.1:39120 [200]: GET /api/client/notifications
+[Thu May  7 21:56:27 2026] 127.0.0.1:39120 Closing
+[Thu May  7 21:56:27 2026] 127.0.0.1:39130 Accepted
+[Thu May  7 21:56:27 2026] 127.0.0.1:39130 [200]: GET /api/client/cards
+[Thu May  7 21:56:27 2026] 127.0.0.1:39130 Closing
+[Thu May  7 21:56:29 2026] 127.0.0.1:39134 Accepted
+[Thu May  7 21:56:29 2026] 127.0.0.1:39134 [200]: GET /api/client/cards
+[Thu May  7 21:56:29 2026] 127.0.0.1:39134 Closing
+[Thu May  7 21:56:29 2026] 127.0.0.1:39146 Accepted
+[Thu May  7 21:56:29 2026] 127.0.0.1:39160 Accepted
+[Thu May  7 21:56:29 2026] 127.0.0.1:39146 [200]: GET /api/client/me
+[Thu May  7 21:56:29 2026] 127.0.0.1:39146 Closing
+[Thu May  7 21:56:29 2026] 127.0.0.1:39176 Accepted
+[Thu May  7 21:56:29 2026] 127.0.0.1:39160 [200]: GET /api/client/notifications
+[Thu May  7 21:56:29 2026] 127.0.0.1:39160 Closing
+[Thu May  7 21:56:29 2026] 127.0.0.1:39176 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:29 2026] 127.0.0.1:39176 Closing
+[Thu May  7 21:56:31 2026] 127.0.0.1:39190 Accepted
+[Thu May  7 21:56:31 2026] 127.0.0.1:39190 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:56:31 2026] 127.0.0.1:39190 Closing
+[Thu May  7 21:56:31 2026] 127.0.0.1:39192 Accepted
+[Thu May  7 21:56:31 2026] 127.0.0.1:39192 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:56:31 2026] 127.0.0.1:39192 Closing
+[Thu May  7 21:56:34 2026] 127.0.0.1:39206 Accepted
+[Thu May  7 21:56:34 2026] 127.0.0.1:39206 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:34 2026] 127.0.0.1:39206 Closing
+[Thu May  7 21:56:39 2026] 127.0.0.1:39528 Accepted
+[Thu May  7 21:56:39 2026] 127.0.0.1:39544 Accepted
+[Thu May  7 21:56:39 2026] 127.0.0.1:39528 [200]: GET /api/client/me
+[Thu May  7 21:56:39 2026] 127.0.0.1:39528 Closing
+[Thu May  7 21:56:39 2026] 127.0.0.1:39550 Accepted
+[Thu May  7 21:56:39 2026] 127.0.0.1:39544 [200]: GET /api/client/notifications
+[Thu May  7 21:56:39 2026] 127.0.0.1:39544 Closing
+[Thu May  7 21:56:39 2026] 127.0.0.1:39550 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:39 2026] 127.0.0.1:39550 Closing
+[Thu May  7 21:56:44 2026] 127.0.0.1:39556 Accepted
+[Thu May  7 21:56:44 2026] 127.0.0.1:39556 [200]: GET /api/client/cards
+[Thu May  7 21:56:44 2026] 127.0.0.1:39556 Closing
+[Thu May  7 21:56:44 2026] 127.0.0.1:39568 Accepted
+[Thu May  7 21:56:44 2026] 127.0.0.1:39568 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:44 2026] 127.0.0.1:39568 Closing
+[Thu May  7 21:56:49 2026] 127.0.0.1:44396 Accepted
+[Thu May  7 21:56:49 2026] 127.0.0.1:44396 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:49 2026] 127.0.0.1:44396 Closing
+[Thu May  7 21:56:49 2026] 127.0.0.1:44404 Accepted
+[Thu May  7 21:56:49 2026] 127.0.0.1:44404 [200]: GET /api/client/me
+[Thu May  7 21:56:49 2026] 127.0.0.1:44404 Closing
+[Thu May  7 21:56:49 2026] 127.0.0.1:44414 Accepted
+[Thu May  7 21:56:49 2026] 127.0.0.1:44414 [200]: GET /api/client/notifications
+[Thu May  7 21:56:49 2026] 127.0.0.1:44414 Closing
+[Thu May  7 21:56:54 2026] 127.0.0.1:44424 Accepted
+[Thu May  7 21:56:54 2026] 127.0.0.1:44424 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:54 2026] 127.0.0.1:44424 Closing
+[Thu May  7 21:56:59 2026] 127.0.0.1:57828 Accepted
+[Thu May  7 21:56:59 2026] 127.0.0.1:57832 Accepted
+[Thu May  7 21:56:59 2026] 127.0.0.1:57828 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:56:59 2026] 127.0.0.1:57828 Closing
+[Thu May  7 21:56:59 2026] 127.0.0.1:57838 Accepted
+[Thu May  7 21:56:59 2026] 127.0.0.1:57832 [200]: GET /api/client/notifications
+[Thu May  7 21:56:59 2026] 127.0.0.1:57832 Closing
+[Thu May  7 21:56:59 2026] 127.0.0.1:57838 [200]: GET /api/client/cards
+[Thu May  7 21:56:59 2026] 127.0.0.1:57838 Closing
+[Thu May  7 21:56:59 2026] 127.0.0.1:57844 Accepted
+[Thu May  7 21:56:59 2026] 127.0.0.1:57844 [200]: GET /api/client/me
+[Thu May  7 21:56:59 2026] 127.0.0.1:57844 Closing
+[Thu May  7 21:57:01 2026] 127.0.0.1:57846 Accepted
+[Thu May  7 21:57:01 2026] 127.0.0.1:57846 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:57:01 2026] 127.0.0.1:57846 Closing
+[Thu May  7 21:57:01 2026] 127.0.0.1:57848 Accepted
+[Thu May  7 21:57:01 2026] 127.0.0.1:57848 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:57:01 2026] 127.0.0.1:57848 Closing
+[Thu May  7 21:57:04 2026] 127.0.0.1:57854 Accepted
+[Thu May  7 21:57:04 2026] 127.0.0.1:57854 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:04 2026] 127.0.0.1:57854 Closing
+[Thu May  7 21:57:09 2026] 127.0.0.1:51030 Accepted
+[Thu May  7 21:57:09 2026] 127.0.0.1:51030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:09 2026] 127.0.0.1:51030 Closing
+[Thu May  7 21:57:09 2026] 127.0.0.1:51042 Accepted
+[Thu May  7 21:57:09 2026] 127.0.0.1:51042 [200]: GET /api/client/me
+[Thu May  7 21:57:09 2026] 127.0.0.1:51042 Closing
+[Thu May  7 21:57:09 2026] 127.0.0.1:51050 Accepted
+[Thu May  7 21:57:09 2026] 127.0.0.1:51050 [200]: GET /api/client/notifications
+[Thu May  7 21:57:09 2026] 127.0.0.1:51050 Closing
+[Thu May  7 21:57:15 2026] 127.0.0.1:51062 Accepted
+[Thu May  7 21:57:15 2026] 127.0.0.1:51062 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:15 2026] 127.0.0.1:51062 Closing
+[Thu May  7 21:57:15 2026] 127.0.0.1:51072 Accepted
+[Thu May  7 21:57:15 2026] 127.0.0.1:51072 [200]: GET /api/client/cards
+[Thu May  7 21:57:15 2026] 127.0.0.1:51072 Closing
+[Thu May  7 21:57:20 2026] 127.0.0.1:60586 Accepted
+[Thu May  7 21:57:20 2026] 127.0.0.1:60586 [200]: GET /api/client/notifications
+[Thu May  7 21:57:20 2026] 127.0.0.1:60586 Closing
+[Thu May  7 21:57:20 2026] 127.0.0.1:60588 Accepted
+[Thu May  7 21:57:20 2026] 127.0.0.1:60588 [200]: GET /api/client/me
+[Thu May  7 21:57:20 2026] 127.0.0.1:60588 Closing
+[Thu May  7 21:57:20 2026] 127.0.0.1:60594 Accepted
+[Thu May  7 21:57:20 2026] 127.0.0.1:60594 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:20 2026] 127.0.0.1:60594 Closing
+[Thu May  7 21:57:25 2026] 127.0.0.1:60604 Accepted
+[Thu May  7 21:57:25 2026] 127.0.0.1:60604 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:25 2026] 127.0.0.1:60604 Closing
+[Thu May  7 21:57:27 2026] 127.0.0.1:38456 Accepted
+[Thu May  7 21:57:27 2026] 127.0.0.1:38456 [200]: GET /api/client/notifications
+[Thu May  7 21:57:27 2026] 127.0.0.1:38456 Closing
+[Thu May  7 21:57:27 2026] 127.0.0.1:38462 Accepted
+[Thu May  7 21:57:27 2026] 127.0.0.1:38462 [200]: GET /api/client/cards
+[Thu May  7 21:57:27 2026] 127.0.0.1:38462 Closing
+[Thu May  7 21:57:29 2026] 127.0.0.1:38466 Accepted
+[Thu May  7 21:57:29 2026] 127.0.0.1:38466 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:29 2026] 127.0.0.1:38466 Closing
+[Thu May  7 21:57:29 2026] 127.0.0.1:38474 Accepted
+[Thu May  7 21:57:29 2026] 127.0.0.1:38474 [200]: GET /api/client/cards
+[Thu May  7 21:57:29 2026] 127.0.0.1:38474 Closing
+[Thu May  7 21:57:29 2026] 127.0.0.1:38488 Accepted
+[Thu May  7 21:57:29 2026] 127.0.0.1:38488 [200]: GET /api/client/notifications
+[Thu May  7 21:57:29 2026] 127.0.0.1:38488 Closing
+[Thu May  7 21:57:29 2026] 127.0.0.1:38502 Accepted
+[Thu May  7 21:57:29 2026] 127.0.0.1:38502 [200]: GET /api/client/me
+[Thu May  7 21:57:29 2026] 127.0.0.1:38502 Closing
+[Thu May  7 21:57:31 2026] 127.0.0.1:38508 Accepted
+[Thu May  7 21:57:31 2026] 127.0.0.1:38508 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:57:31 2026] 127.0.0.1:38508 Closing
+[Thu May  7 21:57:31 2026] 127.0.0.1:38524 Accepted
+[Thu May  7 21:57:31 2026] 127.0.0.1:38524 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:57:31 2026] 127.0.0.1:38524 Closing
+[Thu May  7 21:57:34 2026] 127.0.0.1:38536 Accepted
+[Thu May  7 21:57:34 2026] 127.0.0.1:38536 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:34 2026] 127.0.0.1:38536 Closing
+[Thu May  7 21:57:39 2026] 127.0.0.1:53482 Accepted
+[Thu May  7 21:57:39 2026] 127.0.0.1:53486 Accepted
+[Thu May  7 21:57:39 2026] 127.0.0.1:53482 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:39 2026] 127.0.0.1:53482 Closing
+[Thu May  7 21:57:39 2026] 127.0.0.1:53488 Accepted
+[Thu May  7 21:57:39 2026] 127.0.0.1:53486 [200]: GET /api/client/notifications
+[Thu May  7 21:57:39 2026] 127.0.0.1:53486 Closing
+[Thu May  7 21:57:39 2026] 127.0.0.1:53488 [200]: GET /api/client/me
+[Thu May  7 21:57:39 2026] 127.0.0.1:53488 Closing
+[Thu May  7 21:57:44 2026] 127.0.0.1:53492 Accepted
+[Thu May  7 21:57:44 2026] 127.0.0.1:53492 [200]: GET /api/client/cards
+[Thu May  7 21:57:44 2026] 127.0.0.1:53492 Closing
+[Thu May  7 21:57:44 2026] 127.0.0.1:53498 Accepted
+[Thu May  7 21:57:44 2026] 127.0.0.1:53498 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:44 2026] 127.0.0.1:53498 Closing
+[Thu May  7 21:57:49 2026] 127.0.0.1:57916 Accepted
+[Thu May  7 21:57:49 2026] 127.0.0.1:57920 Accepted
+[Thu May  7 21:57:49 2026] 127.0.0.1:57916 [200]: GET /api/client/me
+[Thu May  7 21:57:49 2026] 127.0.0.1:57916 Closing
+[Thu May  7 21:57:49 2026] 127.0.0.1:57932 Accepted
+[Thu May  7 21:57:49 2026] 127.0.0.1:57920 [200]: GET /api/client/notifications
+[Thu May  7 21:57:49 2026] 127.0.0.1:57920 Closing
+[Thu May  7 21:57:49 2026] 127.0.0.1:57932 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:49 2026] 127.0.0.1:57932 Closing
+[Thu May  7 21:57:54 2026] 127.0.0.1:57946 Accepted
+[Thu May  7 21:57:54 2026] 127.0.0.1:57946 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:54 2026] 127.0.0.1:57946 Closing
+[Thu May  7 21:57:59 2026] 127.0.0.1:57926 Accepted
+[Thu May  7 21:57:59 2026] 127.0.0.1:57934 Accepted
+[Thu May  7 21:57:59 2026] 127.0.0.1:57926 [200]: GET /api/client/cards
+[Thu May  7 21:57:59 2026] 127.0.0.1:57926 Closing
+[Thu May  7 21:57:59 2026] 127.0.0.1:57946 Accepted
+[Thu May  7 21:57:59 2026] 127.0.0.1:57934 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:57:59 2026] 127.0.0.1:57934 Closing
+[Thu May  7 21:57:59 2026] 127.0.0.1:57948 Accepted
+[Thu May  7 21:57:59 2026] 127.0.0.1:57946 [200]: GET /api/client/me
+[Thu May  7 21:57:59 2026] 127.0.0.1:57946 Closing
+[Thu May  7 21:57:59 2026] 127.0.0.1:57948 [200]: GET /api/client/notifications
+[Thu May  7 21:57:59 2026] 127.0.0.1:57948 Closing
+[Thu May  7 21:58:01 2026] 127.0.0.1:57956 Accepted
+[Thu May  7 21:58:01 2026] 127.0.0.1:57966 Accepted
+[Thu May  7 21:58:01 2026] 127.0.0.1:57956 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:58:01 2026] 127.0.0.1:57956 Closing
+[Thu May  7 21:58:01 2026] 127.0.0.1:57966 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:58:01 2026] 127.0.0.1:57966 Closing
+[Thu May  7 21:58:04 2026] 127.0.0.1:57980 Accepted
+[Thu May  7 21:58:04 2026] 127.0.0.1:57980 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:04 2026] 127.0.0.1:57980 Closing
+[Thu May  7 21:58:09 2026] 127.0.0.1:36664 Accepted
+[Thu May  7 21:58:09 2026] 127.0.0.1:36664 [200]: GET /api/client/notifications
+[Thu May  7 21:58:09 2026] 127.0.0.1:36664 Closing
+[Thu May  7 21:58:09 2026] 127.0.0.1:36668 Accepted
+[Thu May  7 21:58:09 2026] 127.0.0.1:36682 Accepted
+[Thu May  7 21:58:09 2026] 127.0.0.1:36668 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:09 2026] 127.0.0.1:36668 Closing
+[Thu May  7 21:58:09 2026] 127.0.0.1:36682 [200]: GET /api/client/me
+[Thu May  7 21:58:09 2026] 127.0.0.1:36682 Closing
+[Thu May  7 21:58:14 2026] 127.0.0.1:36686 Accepted
+[Thu May  7 21:58:14 2026] 127.0.0.1:36690 Accepted
+[Thu May  7 21:58:14 2026] 127.0.0.1:36686 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:14 2026] 127.0.0.1:36686 Closing
+[Thu May  7 21:58:14 2026] 127.0.0.1:36690 [200]: GET /api/client/cards
+[Thu May  7 21:58:14 2026] 127.0.0.1:36690 Closing
+[Thu May  7 21:58:19 2026] 127.0.0.1:51616 Accepted
+[Thu May  7 21:58:19 2026] 127.0.0.1:51632 Accepted
+[Thu May  7 21:58:19 2026] 127.0.0.1:51616 [200]: GET /api/client/notifications
+[Thu May  7 21:58:19 2026] 127.0.0.1:51616 Closing
+[Thu May  7 21:58:19 2026] 127.0.0.1:51632 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:19 2026] 127.0.0.1:51632 Closing
+[Thu May  7 21:58:19 2026] 127.0.0.1:51634 Accepted
+[Thu May  7 21:58:19 2026] 127.0.0.1:51634 [200]: GET /api/client/me
+[Thu May  7 21:58:19 2026] 127.0.0.1:51634 Closing
+[Thu May  7 21:58:24 2026] 127.0.0.1:51642 Accepted
+[Thu May  7 21:58:24 2026] 127.0.0.1:51642 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:24 2026] 127.0.0.1:51642 Closing
+[Thu May  7 21:58:27 2026] 127.0.0.1:51796 Accepted
+[Thu May  7 21:58:27 2026] 127.0.0.1:51810 Accepted
+[Thu May  7 21:58:27 2026] 127.0.0.1:51796 [200]: GET /api/client/cards
+[Thu May  7 21:58:27 2026] 127.0.0.1:51796 Closing
+[Thu May  7 21:58:27 2026] 127.0.0.1:51810 [200]: GET /api/client/notifications
+[Thu May  7 21:58:27 2026] 127.0.0.1:51810 Closing
+[Thu May  7 21:58:29 2026] 127.0.0.1:51822 Accepted
+[Thu May  7 21:58:29 2026] 127.0.0.1:51822 [200]: GET /api/client/cards
+[Thu May  7 21:58:29 2026] 127.0.0.1:51822 Closing
+[Thu May  7 21:58:29 2026] 127.0.0.1:51832 Accepted
+[Thu May  7 21:58:29 2026] 127.0.0.1:51832 [200]: GET /api/client/notifications
+[Thu May  7 21:58:29 2026] 127.0.0.1:51832 Closing
+[Thu May  7 21:58:29 2026] 127.0.0.1:51838 Accepted
+[Thu May  7 21:58:29 2026] 127.0.0.1:51838 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:29 2026] 127.0.0.1:51838 Closing
+[Thu May  7 21:58:29 2026] 127.0.0.1:51852 Accepted
+[Thu May  7 21:58:29 2026] 127.0.0.1:51852 [200]: GET /api/client/me
+[Thu May  7 21:58:29 2026] 127.0.0.1:51852 Closing
+[Thu May  7 21:58:31 2026] 127.0.0.1:51858 Accepted
+[Thu May  7 21:58:31 2026] 127.0.0.1:51870 Accepted
+[Thu May  7 21:58:31 2026] 127.0.0.1:51858 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:58:31 2026] 127.0.0.1:51858 Closing
+[Thu May  7 21:58:31 2026] 127.0.0.1:51870 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:58:31 2026] 127.0.0.1:51870 Closing
+[Thu May  7 21:58:34 2026] 127.0.0.1:51882 Accepted
+[Thu May  7 21:58:34 2026] 127.0.0.1:51882 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:34 2026] 127.0.0.1:51882 Closing
+[Thu May  7 21:58:39 2026] 127.0.0.1:58016 Accepted
+[Thu May  7 21:58:39 2026] 127.0.0.1:58016 [200]: GET /api/client/notifications
+[Thu May  7 21:58:39 2026] 127.0.0.1:58016 Closing
+[Thu May  7 21:58:39 2026] 127.0.0.1:58018 Accepted
+[Thu May  7 21:58:39 2026] 127.0.0.1:58018 [200]: GET /api/client/me
+[Thu May  7 21:58:39 2026] 127.0.0.1:58018 Closing
+[Thu May  7 21:58:39 2026] 127.0.0.1:58030 Accepted
+[Thu May  7 21:58:39 2026] 127.0.0.1:58030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:39 2026] 127.0.0.1:58030 Closing
+[Thu May  7 21:58:44 2026] 127.0.0.1:58032 Accepted
+[Thu May  7 21:58:44 2026] 127.0.0.1:58032 [200]: GET /api/client/cards
+[Thu May  7 21:58:44 2026] 127.0.0.1:58032 Closing
+[Thu May  7 21:58:44 2026] 127.0.0.1:58040 Accepted
+[Thu May  7 21:58:44 2026] 127.0.0.1:58040 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:44 2026] 127.0.0.1:58040 Closing
+[Thu May  7 21:58:49 2026] 127.0.0.1:51622 Accepted
+[Thu May  7 21:58:49 2026] 127.0.0.1:51622 [200]: GET /api/client/notifications
+[Thu May  7 21:58:49 2026] 127.0.0.1:51622 Closing
+[Thu May  7 21:58:49 2026] 127.0.0.1:51636 Accepted
+[Thu May  7 21:58:49 2026] 127.0.0.1:51636 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:49 2026] 127.0.0.1:51636 Closing
+[Thu May  7 21:58:49 2026] 127.0.0.1:51638 Accepted
+[Thu May  7 21:58:49 2026] 127.0.0.1:51638 [200]: GET /api/client/me
+[Thu May  7 21:58:49 2026] 127.0.0.1:51638 Closing
+[Thu May  7 21:58:54 2026] 127.0.0.1:51646 Accepted
+[Thu May  7 21:58:54 2026] 127.0.0.1:51646 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:54 2026] 127.0.0.1:51646 Closing
+[Thu May  7 21:58:59 2026] 127.0.0.1:56192 Accepted
+[Thu May  7 21:58:59 2026] 127.0.0.1:56206 Accepted
+[Thu May  7 21:58:59 2026] 127.0.0.1:56192 [200]: GET /api/client/notifications
+[Thu May  7 21:58:59 2026] 127.0.0.1:56192 Closing
+[Thu May  7 21:58:59 2026] 127.0.0.1:56220 Accepted
+[Thu May  7 21:58:59 2026] 127.0.0.1:56206 [200]: GET /api/client/cards
+[Thu May  7 21:58:59 2026] 127.0.0.1:56206 Closing
+[Thu May  7 21:58:59 2026] 127.0.0.1:56228 Accepted
+[Thu May  7 21:58:59 2026] 127.0.0.1:56220 [200]: GET /api/client/me
+[Thu May  7 21:58:59 2026] 127.0.0.1:56220 Closing
+[Thu May  7 21:58:59 2026] 127.0.0.1:56228 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:58:59 2026] 127.0.0.1:56228 Closing
+[Thu May  7 21:59:01 2026] 127.0.0.1:56234 Accepted
+[Thu May  7 21:59:01 2026] 127.0.0.1:56234 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:59:01 2026] 127.0.0.1:56234 Closing
+[Thu May  7 21:59:01 2026] 127.0.0.1:56240 Accepted
+[Thu May  7 21:59:01 2026] 127.0.0.1:56240 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:59:01 2026] 127.0.0.1:56240 Closing
+[Thu May  7 21:59:04 2026] 127.0.0.1:56242 Accepted
+[Thu May  7 21:59:04 2026] 127.0.0.1:56242 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:04 2026] 127.0.0.1:56242 Closing
+[Thu May  7 21:59:09 2026] 127.0.0.1:60136 Accepted
+[Thu May  7 21:59:09 2026] 127.0.0.1:60136 [200]: GET /api/client/notifications
+[Thu May  7 21:59:09 2026] 127.0.0.1:60136 Closing
+[Thu May  7 21:59:09 2026] 127.0.0.1:60140 Accepted
+[Thu May  7 21:59:09 2026] 127.0.0.1:60140 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:09 2026] 127.0.0.1:60140 Closing
+[Thu May  7 21:59:09 2026] 127.0.0.1:60156 Accepted
+[Thu May  7 21:59:09 2026] 127.0.0.1:60156 [200]: GET /api/client/me
+[Thu May  7 21:59:09 2026] 127.0.0.1:60156 Closing
+[Thu May  7 21:59:14 2026] 127.0.0.1:60164 Accepted
+[Thu May  7 21:59:14 2026] 127.0.0.1:60164 [200]: GET /api/client/cards
+[Thu May  7 21:59:14 2026] 127.0.0.1:60164 Closing
+[Thu May  7 21:59:14 2026] 127.0.0.1:60178 Accepted
+[Thu May  7 21:59:14 2026] 127.0.0.1:60178 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:14 2026] 127.0.0.1:60178 Closing
+[Thu May  7 21:59:19 2026] 127.0.0.1:34512 Accepted
+[Thu May  7 21:59:19 2026] 127.0.0.1:34512 [200]: GET /api/client/notifications
+[Thu May  7 21:59:19 2026] 127.0.0.1:34512 Closing
+[Thu May  7 21:59:19 2026] 127.0.0.1:34514 Accepted
+[Thu May  7 21:59:19 2026] 127.0.0.1:34514 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:19 2026] 127.0.0.1:34514 Closing
+[Thu May  7 21:59:19 2026] 127.0.0.1:34522 Accepted
+[Thu May  7 21:59:19 2026] 127.0.0.1:34522 [200]: GET /api/client/me
+[Thu May  7 21:59:19 2026] 127.0.0.1:34522 Closing
+[Thu May  7 21:59:24 2026] 127.0.0.1:34536 Accepted
+[Thu May  7 21:59:24 2026] 127.0.0.1:34536 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:24 2026] 127.0.0.1:34536 Closing
+[Thu May  7 21:59:27 2026] 127.0.0.1:56084 Accepted
+[Thu May  7 21:59:27 2026] 127.0.0.1:56084 [200]: GET /api/client/notifications
+[Thu May  7 21:59:27 2026] 127.0.0.1:56084 Closing
+[Thu May  7 21:59:27 2026] 127.0.0.1:56098 Accepted
+[Thu May  7 21:59:27 2026] 127.0.0.1:56098 [200]: GET /api/client/cards
+[Thu May  7 21:59:27 2026] 127.0.0.1:56098 Closing
+[Thu May  7 21:59:29 2026] 127.0.0.1:56102 Accepted
+[Thu May  7 21:59:29 2026] 127.0.0.1:56106 Accepted
+[Thu May  7 21:59:29 2026] 127.0.0.1:56102 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:29 2026] 127.0.0.1:56102 Closing
+[Thu May  7 21:59:29 2026] 127.0.0.1:56106 [200]: GET /api/client/me
+[Thu May  7 21:59:29 2026] 127.0.0.1:56106 Closing
+[Thu May  7 21:59:29 2026] 127.0.0.1:56122 Accepted
+[Thu May  7 21:59:29 2026] 127.0.0.1:56132 Accepted
+[Thu May  7 21:59:29 2026] 127.0.0.1:56122 [200]: GET /api/client/notifications
+[Thu May  7 21:59:29 2026] 127.0.0.1:56122 Closing
+[Thu May  7 21:59:29 2026] 127.0.0.1:56132 [200]: GET /api/client/cards
+[Thu May  7 21:59:29 2026] 127.0.0.1:56132 Closing
+[Thu May  7 21:59:31 2026] 127.0.0.1:56142 Accepted
+[Thu May  7 21:59:31 2026] 127.0.0.1:56154 Accepted
+[Thu May  7 21:59:31 2026] 127.0.0.1:56142 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 21:59:31 2026] 127.0.0.1:56142 Closing
+[Thu May  7 21:59:31 2026] 127.0.0.1:56154 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 21:59:31 2026] 127.0.0.1:56154 Closing
+[Thu May  7 21:59:34 2026] 127.0.0.1:56162 Accepted
+[Thu May  7 21:59:34 2026] 127.0.0.1:56162 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:34 2026] 127.0.0.1:56162 Closing
+[Thu May  7 21:59:39 2026] 127.0.0.1:43992 Accepted
+[Thu May  7 21:59:39 2026] 127.0.0.1:44000 Accepted
+[Thu May  7 21:59:39 2026] 127.0.0.1:43992 [200]: GET /api/client/notifications
+[Thu May  7 21:59:39 2026] 127.0.0.1:43992 Closing
+[Thu May  7 21:59:39 2026] 127.0.0.1:44000 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:39 2026] 127.0.0.1:44000 Closing
+[Thu May  7 21:59:39 2026] 127.0.0.1:44008 Accepted
+[Thu May  7 21:59:39 2026] 127.0.0.1:44008 [200]: GET /api/client/me
+[Thu May  7 21:59:39 2026] 127.0.0.1:44008 Closing
+[Thu May  7 21:59:44 2026] 127.0.0.1:44016 Accepted
+[Thu May  7 21:59:44 2026] 127.0.0.1:44016 [200]: GET /api/client/cards
+[Thu May  7 21:59:44 2026] 127.0.0.1:44016 Closing
+[Thu May  7 21:59:44 2026] 127.0.0.1:44030 Accepted
+[Thu May  7 21:59:44 2026] 127.0.0.1:44030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:44 2026] 127.0.0.1:44030 Closing
+[Thu May  7 21:59:49 2026] 127.0.0.1:35420 Accepted
+[Thu May  7 21:59:49 2026] 127.0.0.1:35420 [200]: GET /api/client/notifications
+[Thu May  7 21:59:49 2026] 127.0.0.1:35420 Closing
+[Thu May  7 21:59:49 2026] 127.0.0.1:35436 Accepted
+[Thu May  7 21:59:49 2026] 127.0.0.1:35438 Accepted
+[Thu May  7 21:59:49 2026] 127.0.0.1:35436 [200]: GET /api/client/me
+[Thu May  7 21:59:49 2026] 127.0.0.1:35436 Closing
+[Thu May  7 21:59:49 2026] 127.0.0.1:35438 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:49 2026] 127.0.0.1:35438 Closing
+[Thu May  7 21:59:54 2026] 127.0.0.1:35440 Accepted
+[Thu May  7 21:59:54 2026] 127.0.0.1:35440 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:54 2026] 127.0.0.1:35440 Closing
+[Thu May  7 21:59:59 2026] 127.0.0.1:41444 Accepted
+[Thu May  7 21:59:59 2026] 127.0.0.1:41448 Accepted
+[Thu May  7 21:59:59 2026] 127.0.0.1:41444 [200]: GET /api/client/notifications
+[Thu May  7 21:59:59 2026] 127.0.0.1:41444 Closing
+[Thu May  7 21:59:59 2026] 127.0.0.1:41448 [200]: GET /api/client/messages?limit=1
+[Thu May  7 21:59:59 2026] 127.0.0.1:41448 Closing
+[Thu May  7 21:59:59 2026] 127.0.0.1:41452 Accepted
+[Thu May  7 21:59:59 2026] 127.0.0.1:41452 [200]: GET /api/client/me
+[Thu May  7 21:59:59 2026] 127.0.0.1:41452 Closing
+[Thu May  7 22:00:01 2026] 127.0.0.1:41458 Accepted
+[Thu May  7 22:00:01 2026] 127.0.0.1:41474 Accepted
+[Thu May  7 22:00:01 2026] 127.0.0.1:41458 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:00:01 2026] 127.0.0.1:41458 Closing
+[Thu May  7 22:00:01 2026] 127.0.0.1:41474 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:00:01 2026] 127.0.0.1:41474 Closing
+[Thu May  7 22:00:01 2026] 127.0.0.1:41488 Accepted
+[Thu May  7 22:00:01 2026] 127.0.0.1:41488 [200]: GET /api/client/cards
+[Thu May  7 22:00:01 2026] 127.0.0.1:41488 Closing
+[Thu May  7 22:00:04 2026] 127.0.0.1:41494 Accepted
+[Thu May  7 22:00:04 2026] 127.0.0.1:41494 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:04 2026] 127.0.0.1:41494 Closing
+[Thu May  7 22:00:09 2026] 127.0.0.1:57626 Accepted
+[Thu May  7 22:00:09 2026] 127.0.0.1:57626 [200]: GET /api/client/notifications
+[Thu May  7 22:00:09 2026] 127.0.0.1:57626 Closing
+[Thu May  7 22:00:09 2026] 127.0.0.1:57630 Accepted
+[Thu May  7 22:00:09 2026] 127.0.0.1:57636 Accepted
+[Thu May  7 22:00:09 2026] 127.0.0.1:57630 [200]: GET /api/client/me
+[Thu May  7 22:00:09 2026] 127.0.0.1:57630 Closing
+[Thu May  7 22:00:09 2026] 127.0.0.1:57636 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:09 2026] 127.0.0.1:57636 Closing
+[Thu May  7 22:00:14 2026] 127.0.0.1:57646 Accepted
+[Thu May  7 22:00:14 2026] 127.0.0.1:57646 [200]: GET /api/client/cards
+[Thu May  7 22:00:14 2026] 127.0.0.1:57646 Closing
+[Thu May  7 22:00:14 2026] 127.0.0.1:57650 Accepted
+[Thu May  7 22:00:14 2026] 127.0.0.1:57650 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:14 2026] 127.0.0.1:57650 Closing
+[Thu May  7 22:00:19 2026] 127.0.0.1:52918 Accepted
+[Thu May  7 22:00:19 2026] 127.0.0.1:52932 Accepted
+[Thu May  7 22:00:19 2026] 127.0.0.1:52918 [200]: GET /api/client/me
+[Thu May  7 22:00:19 2026] 127.0.0.1:52918 Closing
+[Thu May  7 22:00:19 2026] 127.0.0.1:52934 Accepted
+[Thu May  7 22:00:19 2026] 127.0.0.1:52932 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:19 2026] 127.0.0.1:52932 Closing
+[Thu May  7 22:00:19 2026] 127.0.0.1:52934 [200]: GET /api/client/notifications
+[Thu May  7 22:00:19 2026] 127.0.0.1:52934 Closing
+[Thu May  7 22:00:24 2026] 127.0.0.1:52940 Accepted
+[Thu May  7 22:00:24 2026] 127.0.0.1:52940 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:24 2026] 127.0.0.1:52940 Closing
+[Thu May  7 22:00:27 2026] 127.0.0.1:52872 Accepted
+[Thu May  7 22:00:27 2026] 127.0.0.1:52878 Accepted
+[Thu May  7 22:00:27 2026] 127.0.0.1:52872 [200]: GET /api/client/notifications
+[Thu May  7 22:00:27 2026] 127.0.0.1:52872 Closing
+[Thu May  7 22:00:27 2026] 127.0.0.1:52878 [200]: GET /api/client/cards
+[Thu May  7 22:00:27 2026] 127.0.0.1:52878 Closing
+[Thu May  7 22:00:29 2026] 127.0.0.1:52892 Accepted
+[Thu May  7 22:00:29 2026] 127.0.0.1:52892 [200]: GET /api/client/notifications
+[Thu May  7 22:00:29 2026] 127.0.0.1:52892 Closing
+[Thu May  7 22:00:29 2026] 127.0.0.1:52908 Accepted
+[Thu May  7 22:00:29 2026] 127.0.0.1:52910 Accepted
+[Thu May  7 22:00:29 2026] 127.0.0.1:52908 [200]: GET /api/client/cards
+[Thu May  7 22:00:29 2026] 127.0.0.1:52908 Closing
+[Thu May  7 22:00:29 2026] 127.0.0.1:52914 Accepted
+[Thu May  7 22:00:29 2026] 127.0.0.1:52910 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:29 2026] 127.0.0.1:52910 Closing
+[Thu May  7 22:00:29 2026] 127.0.0.1:52914 [200]: GET /api/client/me
+[Thu May  7 22:00:29 2026] 127.0.0.1:52914 Closing
+[Thu May  7 22:00:31 2026] 127.0.0.1:52918 Accepted
+[Thu May  7 22:00:31 2026] 127.0.0.1:52918 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:00:31 2026] 127.0.0.1:52918 Closing
+[Thu May  7 22:00:31 2026] 127.0.0.1:52928 Accepted
+[Thu May  7 22:00:31 2026] 127.0.0.1:52928 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:00:31 2026] 127.0.0.1:52928 Closing
+[Thu May  7 22:00:34 2026] 127.0.0.1:52940 Accepted
+[Thu May  7 22:00:34 2026] 127.0.0.1:52940 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:34 2026] 127.0.0.1:52940 Closing
+[Thu May  7 22:00:39 2026] 127.0.0.1:34160 Accepted
+[Thu May  7 22:00:39 2026] 127.0.0.1:34160 [200]: GET /api/client/notifications
+[Thu May  7 22:00:39 2026] 127.0.0.1:34160 Closing
+[Thu May  7 22:00:39 2026] 127.0.0.1:34164 Accepted
+[Thu May  7 22:00:39 2026] 127.0.0.1:34164 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:39 2026] 127.0.0.1:34164 Closing
+[Thu May  7 22:00:39 2026] 127.0.0.1:34166 Accepted
+[Thu May  7 22:00:39 2026] 127.0.0.1:34166 [200]: GET /api/client/me
+[Thu May  7 22:00:39 2026] 127.0.0.1:34166 Closing
+[Thu May  7 22:00:44 2026] 127.0.0.1:34168 Accepted
+[Thu May  7 22:00:44 2026] 127.0.0.1:34168 [200]: GET /api/client/cards
+[Thu May  7 22:00:44 2026] 127.0.0.1:34168 Closing
+[Thu May  7 22:00:44 2026] 127.0.0.1:34174 Accepted
+[Thu May  7 22:00:44 2026] 127.0.0.1:34174 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:44 2026] 127.0.0.1:34174 Closing
+[Thu May  7 22:00:49 2026] 127.0.0.1:48030 Accepted
+[Thu May  7 22:00:49 2026] 127.0.0.1:48030 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:49 2026] 127.0.0.1:48030 Closing
+[Thu May  7 22:00:49 2026] 127.0.0.1:48040 Accepted
+[Thu May  7 22:00:49 2026] 127.0.0.1:48052 Accepted
+[Thu May  7 22:00:49 2026] 127.0.0.1:48040 [200]: GET /api/client/me
+[Thu May  7 22:00:49 2026] 127.0.0.1:48040 Closing
+[Thu May  7 22:00:49 2026] 127.0.0.1:48052 [200]: GET /api/client/notifications
+[Thu May  7 22:00:49 2026] 127.0.0.1:48052 Closing
+[Thu May  7 22:00:54 2026] 127.0.0.1:48066 Accepted
+[Thu May  7 22:00:54 2026] 127.0.0.1:48066 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:54 2026] 127.0.0.1:48066 Closing
+[Thu May  7 22:00:59 2026] 127.0.0.1:39668 Accepted
+[Thu May  7 22:00:59 2026] 127.0.0.1:39668 [200]: GET /api/client/cards
+[Thu May  7 22:00:59 2026] 127.0.0.1:39668 Closing
+[Thu May  7 22:00:59 2026] 127.0.0.1:39672 Accepted
+[Thu May  7 22:00:59 2026] 127.0.0.1:39672 [200]: GET /api/client/notifications
+[Thu May  7 22:00:59 2026] 127.0.0.1:39672 Closing
+[Thu May  7 22:00:59 2026] 127.0.0.1:39686 Accepted
+[Thu May  7 22:00:59 2026] 127.0.0.1:39686 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:00:59 2026] 127.0.0.1:39686 Closing
+[Thu May  7 22:00:59 2026] 127.0.0.1:39690 Accepted
+[Thu May  7 22:00:59 2026] 127.0.0.1:39690 [200]: GET /api/client/me
+[Thu May  7 22:00:59 2026] 127.0.0.1:39690 Closing
+[Thu May  7 22:01:01 2026] 127.0.0.1:39702 Accepted
+[Thu May  7 22:01:01 2026] 127.0.0.1:39702 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:01:01 2026] 127.0.0.1:39702 Closing
+[Thu May  7 22:01:01 2026] 127.0.0.1:39714 Accepted
+[Thu May  7 22:01:01 2026] 127.0.0.1:39714 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:01:01 2026] 127.0.0.1:39714 Closing
+[Thu May  7 22:01:04 2026] 127.0.0.1:39724 Accepted
+[Thu May  7 22:01:04 2026] 127.0.0.1:39724 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:04 2026] 127.0.0.1:39724 Closing
+[Thu May  7 22:01:09 2026] 127.0.0.1:49354 Accepted
+[Thu May  7 22:01:09 2026] 127.0.0.1:49354 [200]: GET /api/client/notifications
+[Thu May  7 22:01:09 2026] 127.0.0.1:49354 Closing
+[Thu May  7 22:01:09 2026] 127.0.0.1:49366 Accepted
+[Thu May  7 22:01:09 2026] 127.0.0.1:49372 Accepted
+[Thu May  7 22:01:09 2026] 127.0.0.1:49366 [200]: GET /api/client/me
+[Thu May  7 22:01:09 2026] 127.0.0.1:49366 Closing
+[Thu May  7 22:01:09 2026] 127.0.0.1:49372 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:09 2026] 127.0.0.1:49372 Closing
+[Thu May  7 22:01:14 2026] 127.0.0.1:49384 Accepted
+[Thu May  7 22:01:14 2026] 127.0.0.1:49384 [200]: GET /api/client/cards
+[Thu May  7 22:01:14 2026] 127.0.0.1:49384 Closing
+[Thu May  7 22:01:14 2026] 127.0.0.1:49400 Accepted
+[Thu May  7 22:01:14 2026] 127.0.0.1:49400 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:14 2026] 127.0.0.1:49400 Closing
+[Thu May  7 22:01:19 2026] 127.0.0.1:46704 Accepted
+[Thu May  7 22:01:19 2026] 127.0.0.1:46704 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:19 2026] 127.0.0.1:46704 Closing
+[Thu May  7 22:01:19 2026] 127.0.0.1:46714 Accepted
+[Thu May  7 22:01:19 2026] 127.0.0.1:46722 Accepted
+[Thu May  7 22:01:19 2026] 127.0.0.1:46714 [200]: GET /api/client/me
+[Thu May  7 22:01:19 2026] 127.0.0.1:46714 Closing
+[Thu May  7 22:01:19 2026] 127.0.0.1:46722 [200]: GET /api/client/notifications
+[Thu May  7 22:01:19 2026] 127.0.0.1:46722 Closing
+[Thu May  7 22:01:24 2026] 127.0.0.1:46724 Accepted
+[Thu May  7 22:01:24 2026] 127.0.0.1:46724 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:24 2026] 127.0.0.1:46724 Closing
+[Thu May  7 22:01:27 2026] 127.0.0.1:40164 Accepted
+[Thu May  7 22:01:27 2026] 127.0.0.1:40164 [200]: GET /api/client/notifications
+[Thu May  7 22:01:27 2026] 127.0.0.1:40164 Closing
+[Thu May  7 22:01:27 2026] 127.0.0.1:40172 Accepted
+[Thu May  7 22:01:27 2026] 127.0.0.1:40172 [200]: GET /api/client/cards
+[Thu May  7 22:01:27 2026] 127.0.0.1:40172 Closing
+[Thu May  7 22:01:29 2026] 127.0.0.1:40188 Accepted
+[Thu May  7 22:01:29 2026] 127.0.0.1:40202 Accepted
+[Thu May  7 22:01:29 2026] 127.0.0.1:40188 [200]: GET /api/client/notifications
+[Thu May  7 22:01:29 2026] 127.0.0.1:40188 Closing
+[Thu May  7 22:01:29 2026] 127.0.0.1:40202 [200]: GET /api/client/cards
+[Thu May  7 22:01:29 2026] 127.0.0.1:40202 Closing
+[Thu May  7 22:01:29 2026] 127.0.0.1:40214 Accepted
+[Thu May  7 22:01:29 2026] 127.0.0.1:40226 Accepted
+[Thu May  7 22:01:29 2026] 127.0.0.1:40214 [200]: GET /api/client/me
+[Thu May  7 22:01:29 2026] 127.0.0.1:40214 Closing
+[Thu May  7 22:01:29 2026] 127.0.0.1:40226 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:29 2026] 127.0.0.1:40226 Closing
+[Thu May  7 22:01:31 2026] 127.0.0.1:40228 Accepted
+[Thu May  7 22:01:31 2026] 127.0.0.1:40234 Accepted
+[Thu May  7 22:01:31 2026] 127.0.0.1:40228 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:01:31 2026] 127.0.0.1:40228 Closing
+[Thu May  7 22:01:31 2026] 127.0.0.1:40234 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:01:31 2026] 127.0.0.1:40234 Closing
+[Thu May  7 22:01:34 2026] 127.0.0.1:40244 Accepted
+[Thu May  7 22:01:34 2026] 127.0.0.1:40244 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:34 2026] 127.0.0.1:40244 Closing
+[Thu May  7 22:01:39 2026] 127.0.0.1:38954 Accepted
+[Thu May  7 22:01:39 2026] 127.0.0.1:38954 [200]: GET /api/client/notifications
+[Thu May  7 22:01:39 2026] 127.0.0.1:38954 Closing
+[Thu May  7 22:01:39 2026] 127.0.0.1:38958 Accepted
+[Thu May  7 22:01:39 2026] 127.0.0.1:38958 [200]: GET /api/client/me
+[Thu May  7 22:01:39 2026] 127.0.0.1:38958 Closing
+[Thu May  7 22:01:39 2026] 127.0.0.1:38966 Accepted
+[Thu May  7 22:01:39 2026] 127.0.0.1:38966 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:39 2026] 127.0.0.1:38966 Closing
+[Thu May  7 22:01:44 2026] 127.0.0.1:38982 Accepted
+[Thu May  7 22:01:44 2026] 127.0.0.1:38982 [200]: GET /api/client/cards
+[Thu May  7 22:01:44 2026] 127.0.0.1:38982 Closing
+[Thu May  7 22:01:44 2026] 127.0.0.1:38988 Accepted
+[Thu May  7 22:01:44 2026] 127.0.0.1:38988 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:44 2026] 127.0.0.1:38988 Closing
+[Thu May  7 22:01:49 2026] 127.0.0.1:40170 Accepted
+[Thu May  7 22:01:49 2026] 127.0.0.1:40182 Accepted
+[Thu May  7 22:01:49 2026] 127.0.0.1:40170 [200]: GET /api/client/notifications
+[Thu May  7 22:01:49 2026] 127.0.0.1:40170 Closing
+[Thu May  7 22:01:49 2026] 127.0.0.1:40182 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:49 2026] 127.0.0.1:40182 Closing
+[Thu May  7 22:01:49 2026] 127.0.0.1:40194 Accepted
+[Thu May  7 22:01:49 2026] 127.0.0.1:40194 [200]: GET /api/client/me
+[Thu May  7 22:01:49 2026] 127.0.0.1:40194 Closing
+[Thu May  7 22:01:54 2026] 127.0.0.1:40210 Accepted
+[Thu May  7 22:01:54 2026] 127.0.0.1:40210 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:54 2026] 127.0.0.1:40210 Closing
+[Thu May  7 22:01:59 2026] 127.0.0.1:50354 Accepted
+[Thu May  7 22:01:59 2026] 127.0.0.1:50354 [200]: GET /api/client/me
+[Thu May  7 22:01:59 2026] 127.0.0.1:50354 Closing
+[Thu May  7 22:01:59 2026] 127.0.0.1:50362 Accepted
+[Thu May  7 22:01:59 2026] 127.0.0.1:50374 Accepted
+[Thu May  7 22:01:59 2026] 127.0.0.1:50362 [200]: GET /api/client/cards
+[Thu May  7 22:01:59 2026] 127.0.0.1:50362 Closing
+[Thu May  7 22:01:59 2026] 127.0.0.1:50376 Accepted
+[Thu May  7 22:01:59 2026] 127.0.0.1:50374 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:01:59 2026] 127.0.0.1:50374 Closing
+[Thu May  7 22:01:59 2026] 127.0.0.1:50376 [200]: GET /api/client/notifications
+[Thu May  7 22:01:59 2026] 127.0.0.1:50376 Closing
+[Thu May  7 22:02:01 2026] 127.0.0.1:50392 Accepted
+[Thu May  7 22:02:01 2026] 127.0.0.1:50392 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:02:01 2026] 127.0.0.1:50392 Closing
+[Thu May  7 22:02:01 2026] 127.0.0.1:50404 Accepted
+[Thu May  7 22:02:01 2026] 127.0.0.1:50404 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:02:01 2026] 127.0.0.1:50404 Closing
+[Thu May  7 22:02:04 2026] 127.0.0.1:50412 Accepted
+[Thu May  7 22:02:04 2026] 127.0.0.1:50412 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:04 2026] 127.0.0.1:50412 Closing
+[Thu May  7 22:02:09 2026] 127.0.0.1:60856 Accepted
+[Thu May  7 22:02:09 2026] 127.0.0.1:60870 Accepted
+[Thu May  7 22:02:09 2026] 127.0.0.1:60856 [200]: GET /api/client/notifications
+[Thu May  7 22:02:09 2026] 127.0.0.1:60856 Closing
+[Thu May  7 22:02:09 2026] 127.0.0.1:60882 Accepted
+[Thu May  7 22:02:09 2026] 127.0.0.1:60870 [200]: GET /api/client/me
+[Thu May  7 22:02:09 2026] 127.0.0.1:60870 Closing
+[Thu May  7 22:02:09 2026] 127.0.0.1:60882 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:09 2026] 127.0.0.1:60882 Closing
+[Thu May  7 22:02:14 2026] 127.0.0.1:60888 Accepted
+[Thu May  7 22:02:14 2026] 127.0.0.1:60904 Accepted
+[Thu May  7 22:02:14 2026] 127.0.0.1:60888 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:14 2026] 127.0.0.1:60888 Closing
+[Thu May  7 22:02:14 2026] 127.0.0.1:60904 [200]: GET /api/client/cards
+[Thu May  7 22:02:14 2026] 127.0.0.1:60904 Closing
+[Thu May  7 22:02:19 2026] 127.0.0.1:39954 Accepted
+[Thu May  7 22:02:19 2026] 127.0.0.1:39954 [200]: GET /api/client/notifications
+[Thu May  7 22:02:19 2026] 127.0.0.1:39954 Closing
+[Thu May  7 22:02:19 2026] 127.0.0.1:39960 Accepted
+[Thu May  7 22:02:19 2026] 127.0.0.1:39960 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:19 2026] 127.0.0.1:39960 Closing
+[Thu May  7 22:02:19 2026] 127.0.0.1:39966 Accepted
+[Thu May  7 22:02:19 2026] 127.0.0.1:39966 [200]: GET /api/client/me
+[Thu May  7 22:02:19 2026] 127.0.0.1:39966 Closing
+[Thu May  7 22:02:24 2026] 127.0.0.1:39974 Accepted
+[Thu May  7 22:02:24 2026] 127.0.0.1:39974 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:24 2026] 127.0.0.1:39974 Closing
+[Thu May  7 22:02:27 2026] 127.0.0.1:32814 Accepted
+[Thu May  7 22:02:27 2026] 127.0.0.1:32814 [200]: GET /api/client/notifications
+[Thu May  7 22:02:27 2026] 127.0.0.1:32814 Closing
+[Thu May  7 22:02:27 2026] 127.0.0.1:32822 Accepted
+[Thu May  7 22:02:27 2026] 127.0.0.1:32822 [200]: GET /api/client/cards
+[Thu May  7 22:02:27 2026] 127.0.0.1:32822 Closing
+[Thu May  7 22:02:29 2026] 127.0.0.1:32826 Accepted
+[Thu May  7 22:02:29 2026] 127.0.0.1:32840 Accepted
+[Thu May  7 22:02:29 2026] 127.0.0.1:32856 Accepted
+[Thu May  7 22:02:29 2026] 127.0.0.1:32826 [200]: GET /api/client/me
+[Thu May  7 22:02:29 2026] 127.0.0.1:32826 Closing
+[Thu May  7 22:02:29 2026] 127.0.0.1:32870 Accepted
+[Thu May  7 22:02:29 2026] 127.0.0.1:32840 [200]: GET /api/client/cards
+[Thu May  7 22:02:29 2026] 127.0.0.1:32840 Closing
+[Thu May  7 22:02:29 2026] 127.0.0.1:32856 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:29 2026] 127.0.0.1:32856 Closing
+[Thu May  7 22:02:29 2026] 127.0.0.1:32870 [200]: GET /api/client/notifications
+[Thu May  7 22:02:29 2026] 127.0.0.1:32870 Closing
+[Thu May  7 22:02:31 2026] 127.0.0.1:32874 Accepted
+[Thu May  7 22:02:31 2026] 127.0.0.1:32874 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:02:31 2026] 127.0.0.1:32874 Closing
+[Thu May  7 22:02:31 2026] 127.0.0.1:32882 Accepted
+[Thu May  7 22:02:31 2026] 127.0.0.1:32882 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:02:31 2026] 127.0.0.1:32882 Closing
+[Thu May  7 22:02:34 2026] 127.0.0.1:32888 Accepted
+[Thu May  7 22:02:34 2026] 127.0.0.1:32888 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:34 2026] 127.0.0.1:32888 Closing
+[Thu May  7 22:02:39 2026] 127.0.0.1:43682 Accepted
+[Thu May  7 22:02:39 2026] 127.0.0.1:43690 Accepted
+[Thu May  7 22:02:39 2026] 127.0.0.1:43682 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:39 2026] 127.0.0.1:43682 Closing
+[Thu May  7 22:02:39 2026] 127.0.0.1:43690 [200]: GET /api/client/me
+[Thu May  7 22:02:39 2026] 127.0.0.1:43690 Closing
+[Thu May  7 22:02:39 2026] 127.0.0.1:43694 Accepted
+[Thu May  7 22:02:39 2026] 127.0.0.1:43694 [200]: GET /api/client/notifications
+[Thu May  7 22:02:39 2026] 127.0.0.1:43694 Closing
+[Thu May  7 22:02:44 2026] 127.0.0.1:43696 Accepted
+[Thu May  7 22:02:44 2026] 127.0.0.1:43710 Accepted
+[Thu May  7 22:02:44 2026] 127.0.0.1:43696 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:44 2026] 127.0.0.1:43696 Closing
+[Thu May  7 22:02:44 2026] 127.0.0.1:43710 [200]: GET /api/client/cards
+[Thu May  7 22:02:44 2026] 127.0.0.1:43710 Closing
+[Thu May  7 22:02:49 2026] 127.0.0.1:41918 Accepted
+[Thu May  7 22:02:49 2026] 127.0.0.1:41918 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:49 2026] 127.0.0.1:41918 Closing
+[Thu May  7 22:02:49 2026] 127.0.0.1:41922 Accepted
+[Thu May  7 22:02:49 2026] 127.0.0.1:41922 [200]: GET /api/client/me
+[Thu May  7 22:02:49 2026] 127.0.0.1:41922 Closing
+[Thu May  7 22:02:49 2026] 127.0.0.1:41930 Accepted
+[Thu May  7 22:02:49 2026] 127.0.0.1:41930 [200]: GET /api/client/notifications
+[Thu May  7 22:02:49 2026] 127.0.0.1:41930 Closing
+[Thu May  7 22:02:54 2026] 127.0.0.1:41940 Accepted
+[Thu May  7 22:02:54 2026] 127.0.0.1:41940 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:54 2026] 127.0.0.1:41940 Closing
+[Thu May  7 22:02:59 2026] 127.0.0.1:52952 Accepted
+[Thu May  7 22:02:59 2026] 127.0.0.1:52952 [200]: GET /api/client/notifications
+[Thu May  7 22:02:59 2026] 127.0.0.1:52952 Closing
+[Thu May  7 22:02:59 2026] 127.0.0.1:52958 Accepted
+[Thu May  7 22:02:59 2026] 127.0.0.1:52964 Accepted
+[Thu May  7 22:02:59 2026] 127.0.0.1:52958 [200]: GET /api/client/cards
+[Thu May  7 22:02:59 2026] 127.0.0.1:52958 Closing
+[Thu May  7 22:02:59 2026] 127.0.0.1:52970 Accepted
+[Thu May  7 22:02:59 2026] 127.0.0.1:52964 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:02:59 2026] 127.0.0.1:52964 Closing
+[Thu May  7 22:02:59 2026] 127.0.0.1:52970 [200]: GET /api/client/me
+[Thu May  7 22:02:59 2026] 127.0.0.1:52970 Closing
+[Thu May  7 22:03:01 2026] 127.0.0.1:52978 Accepted
+[Thu May  7 22:03:01 2026] 127.0.0.1:52978 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:03:01 2026] 127.0.0.1:52978 Closing
+[Thu May  7 22:03:01 2026] 127.0.0.1:52994 Accepted
+[Thu May  7 22:03:01 2026] 127.0.0.1:52994 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:03:01 2026] 127.0.0.1:52994 Closing
+[Thu May  7 22:03:04 2026] 127.0.0.1:53002 Accepted
+[Thu May  7 22:03:04 2026] 127.0.0.1:53002 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:04 2026] 127.0.0.1:53002 Closing
+[Thu May  7 22:03:09 2026] 127.0.0.1:57408 Accepted
+[Thu May  7 22:03:09 2026] 127.0.0.1:57408 [200]: GET /api/client/notifications
+[Thu May  7 22:03:09 2026] 127.0.0.1:57408 Closing
+[Thu May  7 22:03:09 2026] 127.0.0.1:57422 Accepted
+[Thu May  7 22:03:09 2026] 127.0.0.1:57422 [200]: GET /api/client/me
+[Thu May  7 22:03:09 2026] 127.0.0.1:57422 Closing
+[Thu May  7 22:03:09 2026] 127.0.0.1:57432 Accepted
+[Thu May  7 22:03:09 2026] 127.0.0.1:57432 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:09 2026] 127.0.0.1:57432 Closing
+[Thu May  7 22:03:14 2026] 127.0.0.1:57434 Accepted
+[Thu May  7 22:03:14 2026] 127.0.0.1:57440 Accepted
+[Thu May  7 22:03:14 2026] 127.0.0.1:57434 [200]: GET /api/client/cards
+[Thu May  7 22:03:14 2026] 127.0.0.1:57434 Closing
+[Thu May  7 22:03:14 2026] 127.0.0.1:57440 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:14 2026] 127.0.0.1:57440 Closing
+[Thu May  7 22:03:19 2026] 127.0.0.1:50856 Accepted
+[Thu May  7 22:03:19 2026] 127.0.0.1:50856 [200]: GET /api/client/notifications
+[Thu May  7 22:03:19 2026] 127.0.0.1:50856 Closing
+[Thu May  7 22:03:19 2026] 127.0.0.1:50872 Accepted
+[Thu May  7 22:03:19 2026] 127.0.0.1:50884 Accepted
+[Thu May  7 22:03:19 2026] 127.0.0.1:50872 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:19 2026] 127.0.0.1:50872 Closing
+[Thu May  7 22:03:19 2026] 127.0.0.1:50884 [200]: GET /api/client/me
+[Thu May  7 22:03:19 2026] 127.0.0.1:50884 Closing
+[Thu May  7 22:03:24 2026] 127.0.0.1:50896 Accepted
+[Thu May  7 22:03:24 2026] 127.0.0.1:50896 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:24 2026] 127.0.0.1:50896 Closing
+[Thu May  7 22:03:27 2026] 127.0.0.1:48114 Accepted
+[Thu May  7 22:03:27 2026] 127.0.0.1:48114 [200]: GET /api/client/notifications
+[Thu May  7 22:03:27 2026] 127.0.0.1:48114 Closing
+[Thu May  7 22:03:27 2026] 127.0.0.1:48116 Accepted
+[Thu May  7 22:03:27 2026] 127.0.0.1:48116 [200]: GET /api/client/cards
+[Thu May  7 22:03:27 2026] 127.0.0.1:48116 Closing
+[Thu May  7 22:03:29 2026] 127.0.0.1:48124 Accepted
+[Thu May  7 22:03:29 2026] 127.0.0.1:48124 [200]: GET /api/client/me
+[Thu May  7 22:03:29 2026] 127.0.0.1:48124 Closing
+[Thu May  7 22:03:29 2026] 127.0.0.1:48136 Accepted
+[Thu May  7 22:03:29 2026] 127.0.0.1:48146 Accepted
+[Thu May  7 22:03:29 2026] 127.0.0.1:48136 [200]: GET /api/client/notifications
+[Thu May  7 22:03:29 2026] 127.0.0.1:48136 Closing
+[Thu May  7 22:03:29 2026] 127.0.0.1:48146 [200]: GET /api/client/cards
+[Thu May  7 22:03:29 2026] 127.0.0.1:48146 Closing
+[Thu May  7 22:03:29 2026] 127.0.0.1:48154 Accepted
+[Thu May  7 22:03:29 2026] 127.0.0.1:48154 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:29 2026] 127.0.0.1:48154 Closing
+[Thu May  7 22:03:31 2026] 127.0.0.1:48170 Accepted
+[Thu May  7 22:03:31 2026] 127.0.0.1:48170 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:03:31 2026] 127.0.0.1:48170 Closing
+[Thu May  7 22:03:31 2026] 127.0.0.1:48184 Accepted
+[Thu May  7 22:03:31 2026] 127.0.0.1:48184 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:03:31 2026] 127.0.0.1:48184 Closing
+[Thu May  7 22:03:34 2026] 127.0.0.1:48198 Accepted
+[Thu May  7 22:03:34 2026] 127.0.0.1:48198 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:34 2026] 127.0.0.1:48198 Closing
+[Thu May  7 22:03:39 2026] 127.0.0.1:59232 Accepted
+[Thu May  7 22:03:39 2026] 127.0.0.1:59232 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:39 2026] 127.0.0.1:59232 Closing
+[Thu May  7 22:03:39 2026] 127.0.0.1:59236 Accepted
+[Thu May  7 22:03:39 2026] 127.0.0.1:59236 [200]: GET /api/client/notifications
+[Thu May  7 22:03:39 2026] 127.0.0.1:59236 Closing
+[Thu May  7 22:03:39 2026] 127.0.0.1:59238 Accepted
+[Thu May  7 22:03:39 2026] 127.0.0.1:59238 [200]: GET /api/client/me
+[Thu May  7 22:03:39 2026] 127.0.0.1:59238 Closing
+[Thu May  7 22:03:44 2026] 127.0.0.1:59250 Accepted
+[Thu May  7 22:03:44 2026] 127.0.0.1:59254 Accepted
+[Thu May  7 22:03:44 2026] 127.0.0.1:59250 [200]: GET /api/client/cards
+[Thu May  7 22:03:44 2026] 127.0.0.1:59250 Closing
+[Thu May  7 22:03:44 2026] 127.0.0.1:59254 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:44 2026] 127.0.0.1:59254 Closing
+[Thu May  7 22:03:49 2026] 127.0.0.1:59508 Accepted
+[Thu May  7 22:03:49 2026] 127.0.0.1:59508 [200]: GET /api/client/notifications
+[Thu May  7 22:03:49 2026] 127.0.0.1:59508 Closing
+[Thu May  7 22:03:49 2026] 127.0.0.1:59514 Accepted
+[Thu May  7 22:03:49 2026] 127.0.0.1:59530 Accepted
+[Thu May  7 22:03:49 2026] 127.0.0.1:59514 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:49 2026] 127.0.0.1:59514 Closing
+[Thu May  7 22:03:49 2026] 127.0.0.1:59530 [200]: GET /api/client/me
+[Thu May  7 22:03:49 2026] 127.0.0.1:59530 Closing
+[Thu May  7 22:03:54 2026] 127.0.0.1:59534 Accepted
+[Thu May  7 22:03:54 2026] 127.0.0.1:59534 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:54 2026] 127.0.0.1:59534 Closing
+[Thu May  7 22:03:59 2026] 127.0.0.1:35316 Accepted
+[Thu May  7 22:03:59 2026] 127.0.0.1:35320 Accepted
+[Thu May  7 22:03:59 2026] 127.0.0.1:35316 [200]: GET /api/client/cards
+[Thu May  7 22:03:59 2026] 127.0.0.1:35316 Closing
+[Thu May  7 22:03:59 2026] 127.0.0.1:35322 Accepted
+[Thu May  7 22:03:59 2026] 127.0.0.1:35322 [200]: GET /api/client/notifications
+[Thu May  7 22:03:59 2026] 127.0.0.1:35322 Closing
+[Thu May  7 22:03:59 2026] 127.0.0.1:35320 [200]: GET /api/client/me
+[Thu May  7 22:03:59 2026] 127.0.0.1:35320 Closing
+[Thu May  7 22:03:59 2026] 127.0.0.1:35338 Accepted
+[Thu May  7 22:03:59 2026] 127.0.0.1:35338 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:03:59 2026] 127.0.0.1:35338 Closing
+[Thu May  7 22:04:01 2026] 127.0.0.1:35348 Accepted
+[Thu May  7 22:04:01 2026] 127.0.0.1:35348 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:04:01 2026] 127.0.0.1:35348 Closing
+[Thu May  7 22:04:01 2026] 127.0.0.1:35350 Accepted
+[Thu May  7 22:04:01 2026] 127.0.0.1:35350 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:04:01 2026] 127.0.0.1:35350 Closing
+[Thu May  7 22:04:04 2026] 127.0.0.1:35366 Accepted
+[Thu May  7 22:04:04 2026] 127.0.0.1:35366 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:04 2026] 127.0.0.1:35366 Closing
+[Thu May  7 22:04:09 2026] 127.0.0.1:39912 Accepted
+[Thu May  7 22:04:09 2026] 127.0.0.1:39912 [200]: GET /api/client/notifications
+[Thu May  7 22:04:09 2026] 127.0.0.1:39912 Closing
+[Thu May  7 22:04:09 2026] 127.0.0.1:39922 Accepted
+[Thu May  7 22:04:09 2026] 127.0.0.1:39928 Accepted
+[Thu May  7 22:04:09 2026] 127.0.0.1:39922 [200]: GET /api/client/me
+[Thu May  7 22:04:09 2026] 127.0.0.1:39922 Closing
+[Thu May  7 22:04:09 2026] 127.0.0.1:39928 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:09 2026] 127.0.0.1:39928 Closing
+[Thu May  7 22:04:14 2026] 127.0.0.1:39932 Accepted
+[Thu May  7 22:04:14 2026] 127.0.0.1:39932 [200]: GET /api/client/cards
+[Thu May  7 22:04:14 2026] 127.0.0.1:39932 Closing
+[Thu May  7 22:04:14 2026] 127.0.0.1:39942 Accepted
+[Thu May  7 22:04:14 2026] 127.0.0.1:39942 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:14 2026] 127.0.0.1:39942 Closing
+[Thu May  7 22:04:19 2026] 127.0.0.1:32776 Accepted
+[Thu May  7 22:04:19 2026] 127.0.0.1:32776 [200]: GET /api/client/me
+[Thu May  7 22:04:19 2026] 127.0.0.1:32776 Closing
+[Thu May  7 22:04:19 2026] 127.0.0.1:32792 Accepted
+[Thu May  7 22:04:19 2026] 127.0.0.1:32792 [200]: GET /api/client/notifications
+[Thu May  7 22:04:19 2026] 127.0.0.1:32792 Closing
+[Thu May  7 22:04:19 2026] 127.0.0.1:32794 Accepted
+[Thu May  7 22:04:19 2026] 127.0.0.1:32794 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:19 2026] 127.0.0.1:32794 Closing
+[Thu May  7 22:04:24 2026] 127.0.0.1:32808 Accepted
+[Thu May  7 22:04:24 2026] 127.0.0.1:32808 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:24 2026] 127.0.0.1:32808 Closing
+[Thu May  7 22:04:27 2026] 127.0.0.1:60950 Accepted
+[Thu May  7 22:04:27 2026] 127.0.0.1:60950 [200]: GET /api/client/notifications
+[Thu May  7 22:04:27 2026] 127.0.0.1:60950 Closing
+[Thu May  7 22:04:27 2026] 127.0.0.1:60958 Accepted
+[Thu May  7 22:04:27 2026] 127.0.0.1:60958 [200]: GET /api/client/cards
+[Thu May  7 22:04:27 2026] 127.0.0.1:60958 Closing
+[Thu May  7 22:04:29 2026] 127.0.0.1:60968 Accepted
+[Thu May  7 22:04:29 2026] 127.0.0.1:60968 [200]: GET /api/client/notifications
+[Thu May  7 22:04:29 2026] 127.0.0.1:60968 Closing
+[Thu May  7 22:04:29 2026] 127.0.0.1:60972 Accepted
+[Thu May  7 22:04:29 2026] 127.0.0.1:60974 Accepted
+[Thu May  7 22:04:29 2026] 127.0.0.1:60972 [200]: GET /api/client/me
+[Thu May  7 22:04:29 2026] 127.0.0.1:60972 Closing
+[Thu May  7 22:04:29 2026] 127.0.0.1:60974 [200]: GET /api/client/cards
+[Thu May  7 22:04:29 2026] 127.0.0.1:60974 Closing
+[Thu May  7 22:04:29 2026] 127.0.0.1:60982 Accepted
+[Thu May  7 22:04:29 2026] 127.0.0.1:60982 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:29 2026] 127.0.0.1:60982 Closing
+[Thu May  7 22:04:31 2026] 127.0.0.1:60984 Accepted
+[Thu May  7 22:04:31 2026] 127.0.0.1:60984 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:04:31 2026] 127.0.0.1:60984 Closing
+[Thu May  7 22:04:31 2026] 127.0.0.1:60986 Accepted
+[Thu May  7 22:04:31 2026] 127.0.0.1:60986 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:04:31 2026] 127.0.0.1:60986 Closing
+[Thu May  7 22:04:34 2026] 127.0.0.1:60996 Accepted
+[Thu May  7 22:04:34 2026] 127.0.0.1:60996 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:34 2026] 127.0.0.1:60996 Closing
+[Thu May  7 22:04:39 2026] 127.0.0.1:52776 Accepted
+[Thu May  7 22:04:39 2026] 127.0.0.1:52776 [200]: GET /api/client/notifications
+[Thu May  7 22:04:39 2026] 127.0.0.1:52776 Closing
+[Thu May  7 22:04:39 2026] 127.0.0.1:52788 Accepted
+[Thu May  7 22:04:39 2026] 127.0.0.1:52788 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:39 2026] 127.0.0.1:52788 Closing
+[Thu May  7 22:04:39 2026] 127.0.0.1:52790 Accepted
+[Thu May  7 22:04:39 2026] 127.0.0.1:52790 [200]: GET /api/client/me
+[Thu May  7 22:04:39 2026] 127.0.0.1:52790 Closing
+[Thu May  7 22:04:44 2026] 127.0.0.1:52806 Accepted
+[Thu May  7 22:04:44 2026] 127.0.0.1:52810 Accepted
+[Thu May  7 22:04:44 2026] 127.0.0.1:52806 [200]: GET /api/client/cards
+[Thu May  7 22:04:44 2026] 127.0.0.1:52806 Closing
+[Thu May  7 22:04:44 2026] 127.0.0.1:52810 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:44 2026] 127.0.0.1:52810 Closing
+[Thu May  7 22:04:49 2026] 127.0.0.1:48642 Accepted
+[Thu May  7 22:04:49 2026] 127.0.0.1:48642 [200]: GET /api/client/notifications
+[Thu May  7 22:04:49 2026] 127.0.0.1:48642 Closing
+[Thu May  7 22:04:49 2026] 127.0.0.1:48658 Accepted
+[Thu May  7 22:04:49 2026] 127.0.0.1:48666 Accepted
+[Thu May  7 22:04:49 2026] 127.0.0.1:48658 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:49 2026] 127.0.0.1:48658 Closing
+[Thu May  7 22:04:49 2026] 127.0.0.1:48666 [200]: GET /api/client/me
+[Thu May  7 22:04:49 2026] 127.0.0.1:48666 Closing
+[Thu May  7 22:04:54 2026] 127.0.0.1:48682 Accepted
+[Thu May  7 22:04:54 2026] 127.0.0.1:48682 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:54 2026] 127.0.0.1:48682 Closing
+[Thu May  7 22:04:59 2026] 127.0.0.1:37036 Accepted
+[Thu May  7 22:04:59 2026] 127.0.0.1:37036 [200]: GET /api/client/notifications
+[Thu May  7 22:04:59 2026] 127.0.0.1:37036 Closing
+[Thu May  7 22:04:59 2026] 127.0.0.1:37044 Accepted
+[Thu May  7 22:04:59 2026] 127.0.0.1:37044 [200]: GET /api/client/cards
+[Thu May  7 22:04:59 2026] 127.0.0.1:37044 Closing
+[Thu May  7 22:04:59 2026] 127.0.0.1:37060 Accepted
+[Thu May  7 22:04:59 2026] 127.0.0.1:37068 Accepted
+[Thu May  7 22:04:59 2026] 127.0.0.1:37060 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:04:59 2026] 127.0.0.1:37060 Closing
+[Thu May  7 22:04:59 2026] 127.0.0.1:37068 [200]: GET /api/client/me
+[Thu May  7 22:04:59 2026] 127.0.0.1:37068 Closing
+[Thu May  7 22:05:01 2026] 127.0.0.1:37080 Accepted
+[Thu May  7 22:05:01 2026] 127.0.0.1:37094 Accepted
+[Thu May  7 22:05:01 2026] 127.0.0.1:37080 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:05:01 2026] 127.0.0.1:37080 Closing
+[Thu May  7 22:05:01 2026] 127.0.0.1:37094 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:05:01 2026] 127.0.0.1:37094 Closing
+[Thu May  7 22:05:04 2026] 127.0.0.1:37108 Accepted
+[Thu May  7 22:05:04 2026] 127.0.0.1:37108 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:04 2026] 127.0.0.1:37108 Closing
+[Thu May  7 22:05:09 2026] 127.0.0.1:53888 Accepted
+[Thu May  7 22:05:09 2026] 127.0.0.1:53888 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:09 2026] 127.0.0.1:53888 Closing
+[Thu May  7 22:05:09 2026] 127.0.0.1:53896 Accepted
+[Thu May  7 22:05:09 2026] 127.0.0.1:53896 [200]: GET /api/client/me
+[Thu May  7 22:05:09 2026] 127.0.0.1:53896 Closing
+[Thu May  7 22:05:09 2026] 127.0.0.1:53900 Accepted
+[Thu May  7 22:05:09 2026] 127.0.0.1:53900 [200]: GET /api/client/notifications
+[Thu May  7 22:05:09 2026] 127.0.0.1:53900 Closing
+[Thu May  7 22:05:14 2026] 127.0.0.1:53906 Accepted
+[Thu May  7 22:05:14 2026] 127.0.0.1:53906 [200]: GET /api/client/cards
+[Thu May  7 22:05:14 2026] 127.0.0.1:53906 Closing
+[Thu May  7 22:05:14 2026] 127.0.0.1:53920 Accepted
+[Thu May  7 22:05:14 2026] 127.0.0.1:53920 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:14 2026] 127.0.0.1:53920 Closing
+[Thu May  7 22:05:19 2026] 127.0.0.1:52998 Accepted
+[Thu May  7 22:05:19 2026] 127.0.0.1:53004 Accepted
+[Thu May  7 22:05:19 2026] 127.0.0.1:52998 [200]: GET /api/client/me
+[Thu May  7 22:05:19 2026] 127.0.0.1:52998 Closing
+[Thu May  7 22:05:19 2026] 127.0.0.1:53004 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:19 2026] 127.0.0.1:53004 Closing
+[Thu May  7 22:05:19 2026] 127.0.0.1:53016 Accepted
+[Thu May  7 22:05:19 2026] 127.0.0.1:53016 [200]: GET /api/client/notifications
+[Thu May  7 22:05:19 2026] 127.0.0.1:53016 Closing
+[Thu May  7 22:05:24 2026] 127.0.0.1:53018 Accepted
+[Thu May  7 22:05:24 2026] 127.0.0.1:53018 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:24 2026] 127.0.0.1:53018 Closing
+[Thu May  7 22:05:27 2026] 127.0.0.1:54114 Accepted
+[Thu May  7 22:05:27 2026] 127.0.0.1:54114 [200]: GET /api/client/notifications
+[Thu May  7 22:05:27 2026] 127.0.0.1:54114 Closing
+[Thu May  7 22:05:27 2026] 127.0.0.1:54118 Accepted
+[Thu May  7 22:05:27 2026] 127.0.0.1:54118 [200]: GET /api/client/cards
+[Thu May  7 22:05:27 2026] 127.0.0.1:54118 Closing
+[Thu May  7 22:05:29 2026] 127.0.0.1:54132 Accepted
+[Thu May  7 22:05:29 2026] 127.0.0.1:54132 [200]: GET /api/client/cards
+[Thu May  7 22:05:29 2026] 127.0.0.1:54132 Closing
+[Thu May  7 22:05:29 2026] 127.0.0.1:54134 Accepted
+[Thu May  7 22:05:29 2026] 127.0.0.1:54136 Accepted
+[Thu May  7 22:05:29 2026] 127.0.0.1:54134 [200]: GET /api/client/notifications
+[Thu May  7 22:05:29 2026] 127.0.0.1:54134 Closing
+[Thu May  7 22:05:29 2026] 127.0.0.1:54136 [200]: GET /api/client/me
+[Thu May  7 22:05:29 2026] 127.0.0.1:54136 Closing
+[Thu May  7 22:05:29 2026] 127.0.0.1:54140 Accepted
+[Thu May  7 22:05:29 2026] 127.0.0.1:54140 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:29 2026] 127.0.0.1:54140 Closing
+[Thu May  7 22:05:31 2026] 127.0.0.1:54156 Accepted
+[Thu May  7 22:05:31 2026] 127.0.0.1:54156 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:05:31 2026] 127.0.0.1:54156 Closing
+[Thu May  7 22:05:31 2026] 127.0.0.1:54168 Accepted
+[Thu May  7 22:05:31 2026] 127.0.0.1:54168 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:05:31 2026] 127.0.0.1:54168 Closing
+[Thu May  7 22:05:34 2026] 127.0.0.1:54180 Accepted
+[Thu May  7 22:05:34 2026] 127.0.0.1:54180 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:34 2026] 127.0.0.1:54180 Closing
+[Thu May  7 22:05:39 2026] 127.0.0.1:33128 Accepted
+[Thu May  7 22:05:39 2026] 127.0.0.1:33128 [200]: GET /api/client/me
+[Thu May  7 22:05:39 2026] 127.0.0.1:33128 Closing
+[Thu May  7 22:05:39 2026] 127.0.0.1:33144 Accepted
+[Thu May  7 22:05:39 2026] 127.0.0.1:33150 Accepted
+[Thu May  7 22:05:39 2026] 127.0.0.1:33144 [200]: GET /api/client/notifications
+[Thu May  7 22:05:39 2026] 127.0.0.1:33144 Closing
+[Thu May  7 22:05:39 2026] 127.0.0.1:33150 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:39 2026] 127.0.0.1:33150 Closing
+[Thu May  7 22:05:44 2026] 127.0.0.1:33154 Accepted
+[Thu May  7 22:05:44 2026] 127.0.0.1:33154 [200]: GET /api/client/cards
+[Thu May  7 22:05:44 2026] 127.0.0.1:33154 Closing
+[Thu May  7 22:05:44 2026] 127.0.0.1:33164 Accepted
+[Thu May  7 22:05:44 2026] 127.0.0.1:33164 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:44 2026] 127.0.0.1:33164 Closing
+[Thu May  7 22:05:49 2026] 127.0.0.1:35812 Accepted
+[Thu May  7 22:05:49 2026] 127.0.0.1:35812 [200]: GET /api/client/notifications
+[Thu May  7 22:05:49 2026] 127.0.0.1:35812 Closing
+[Thu May  7 22:05:49 2026] 127.0.0.1:35822 Accepted
+[Thu May  7 22:05:49 2026] 127.0.0.1:35828 Accepted
+[Thu May  7 22:05:49 2026] 127.0.0.1:35822 [200]: GET /api/client/me
+[Thu May  7 22:05:49 2026] 127.0.0.1:35822 Closing
+[Thu May  7 22:05:49 2026] 127.0.0.1:35828 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:49 2026] 127.0.0.1:35828 Closing
+[Thu May  7 22:05:54 2026] 127.0.0.1:35840 Accepted
+[Thu May  7 22:05:54 2026] 127.0.0.1:35840 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:54 2026] 127.0.0.1:35840 Closing
+[Thu May  7 22:05:59 2026] 127.0.0.1:34932 Accepted
+[Thu May  7 22:05:59 2026] 127.0.0.1:34932 [200]: GET /api/client/cards
+[Thu May  7 22:05:59 2026] 127.0.0.1:34932 Closing
+[Thu May  7 22:05:59 2026] 127.0.0.1:34934 Accepted
+[Thu May  7 22:05:59 2026] 127.0.0.1:34934 [200]: GET /api/client/notifications
+[Thu May  7 22:05:59 2026] 127.0.0.1:34934 Closing
+[Thu May  7 22:05:59 2026] 127.0.0.1:34948 Accepted
+[Thu May  7 22:05:59 2026] 127.0.0.1:34948 [200]: GET /api/client/me
+[Thu May  7 22:05:59 2026] 127.0.0.1:34948 Closing
+[Thu May  7 22:05:59 2026] 127.0.0.1:34960 Accepted
+[Thu May  7 22:05:59 2026] 127.0.0.1:34960 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:05:59 2026] 127.0.0.1:34960 Closing
+[Thu May  7 22:06:01 2026] 127.0.0.1:34964 Accepted
+[Thu May  7 22:06:01 2026] 127.0.0.1:34964 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:06:01 2026] 127.0.0.1:34964 Closing
+[Thu May  7 22:06:01 2026] 127.0.0.1:34974 Accepted
+[Thu May  7 22:06:01 2026] 127.0.0.1:34974 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:06:01 2026] 127.0.0.1:34974 Closing
+[Thu May  7 22:06:04 2026] 127.0.0.1:34980 Accepted
+[Thu May  7 22:06:04 2026] 127.0.0.1:34980 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:04 2026] 127.0.0.1:34980 Closing
+[Thu May  7 22:06:09 2026] 127.0.0.1:37230 Accepted
+[Thu May  7 22:06:09 2026] 127.0.0.1:37230 [200]: GET /api/client/notifications
+[Thu May  7 22:06:09 2026] 127.0.0.1:37230 Closing
+[Thu May  7 22:06:09 2026] 127.0.0.1:37240 Accepted
+[Thu May  7 22:06:09 2026] 127.0.0.1:37240 [200]: GET /api/client/me
+[Thu May  7 22:06:09 2026] 127.0.0.1:37240 Closing
+[Thu May  7 22:06:09 2026] 127.0.0.1:37244 Accepted
+[Thu May  7 22:06:09 2026] 127.0.0.1:37244 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:09 2026] 127.0.0.1:37244 Closing
+[Thu May  7 22:06:14 2026] 127.0.0.1:37250 Accepted
+[Thu May  7 22:06:14 2026] 127.0.0.1:37250 [200]: GET /api/client/cards
+[Thu May  7 22:06:14 2026] 127.0.0.1:37250 Closing
+[Thu May  7 22:06:14 2026] 127.0.0.1:37264 Accepted
+[Thu May  7 22:06:14 2026] 127.0.0.1:37264 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:14 2026] 127.0.0.1:37264 Closing
+[Thu May  7 22:06:19 2026] 127.0.0.1:45404 Accepted
+[Thu May  7 22:06:19 2026] 127.0.0.1:45418 Accepted
+[Thu May  7 22:06:19 2026] 127.0.0.1:45404 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:19 2026] 127.0.0.1:45404 Closing
+[Thu May  7 22:06:19 2026] 127.0.0.1:45424 Accepted
+[Thu May  7 22:06:19 2026] 127.0.0.1:45418 [200]: GET /api/client/notifications
+[Thu May  7 22:06:19 2026] 127.0.0.1:45418 Closing
+[Thu May  7 22:06:19 2026] 127.0.0.1:45424 [200]: GET /api/client/me
+[Thu May  7 22:06:19 2026] 127.0.0.1:45424 Closing
+[Thu May  7 22:06:24 2026] 127.0.0.1:45430 Accepted
+[Thu May  7 22:06:24 2026] 127.0.0.1:45430 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:24 2026] 127.0.0.1:45430 Closing
+[Thu May  7 22:06:27 2026] 127.0.0.1:59738 Accepted
+[Thu May  7 22:06:27 2026] 127.0.0.1:59738 [200]: GET /api/client/notifications
+[Thu May  7 22:06:27 2026] 127.0.0.1:59738 Closing
+[Thu May  7 22:06:27 2026] 127.0.0.1:59752 Accepted
+[Thu May  7 22:06:27 2026] 127.0.0.1:59752 [200]: GET /api/client/cards
+[Thu May  7 22:06:27 2026] 127.0.0.1:59752 Closing
+[Thu May  7 22:06:29 2026] 127.0.0.1:59762 Accepted
+[Thu May  7 22:06:29 2026] 127.0.0.1:59762 [200]: GET /api/client/cards
+[Thu May  7 22:06:29 2026] 127.0.0.1:59762 Closing
+[Thu May  7 22:06:29 2026] 127.0.0.1:59770 Accepted
+[Thu May  7 22:06:29 2026] 127.0.0.1:59770 [200]: GET /api/client/notifications
+[Thu May  7 22:06:29 2026] 127.0.0.1:59770 Closing
+[Thu May  7 22:06:29 2026] 127.0.0.1:59786 Accepted
+[Thu May  7 22:06:29 2026] 127.0.0.1:59786 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:29 2026] 127.0.0.1:59786 Closing
+[Thu May  7 22:06:29 2026] 127.0.0.1:59796 Accepted
+[Thu May  7 22:06:29 2026] 127.0.0.1:59796 [200]: GET /api/client/me
+[Thu May  7 22:06:29 2026] 127.0.0.1:59796 Closing
+[Thu May  7 22:06:31 2026] 127.0.0.1:59808 Accepted
+[Thu May  7 22:06:31 2026] 127.0.0.1:59808 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:06:31 2026] 127.0.0.1:59808 Closing
+[Thu May  7 22:06:31 2026] 127.0.0.1:59822 Accepted
+[Thu May  7 22:06:31 2026] 127.0.0.1:59822 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:06:31 2026] 127.0.0.1:59822 Closing
+[Thu May  7 22:06:34 2026] 127.0.0.1:59838 Accepted
+[Thu May  7 22:06:34 2026] 127.0.0.1:59838 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:34 2026] 127.0.0.1:59838 Closing
+[Thu May  7 22:06:39 2026] 127.0.0.1:36684 Accepted
+[Thu May  7 22:06:39 2026] 127.0.0.1:36684 [200]: GET /api/client/notifications
+[Thu May  7 22:06:39 2026] 127.0.0.1:36684 Closing
+[Thu May  7 22:06:39 2026] 127.0.0.1:36698 Accepted
+[Thu May  7 22:06:39 2026] 127.0.0.1:36698 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:39 2026] 127.0.0.1:36698 Closing
+[Thu May  7 22:06:39 2026] 127.0.0.1:36702 Accepted
+[Thu May  7 22:06:39 2026] 127.0.0.1:36702 [200]: GET /api/client/me
+[Thu May  7 22:06:39 2026] 127.0.0.1:36702 Closing
+[Thu May  7 22:06:44 2026] 127.0.0.1:36708 Accepted
+[Thu May  7 22:06:44 2026] 127.0.0.1:36716 Accepted
+[Thu May  7 22:06:44 2026] 127.0.0.1:36708 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:44 2026] 127.0.0.1:36708 Closing
+[Thu May  7 22:06:44 2026] 127.0.0.1:36716 [200]: GET /api/client/cards
+[Thu May  7 22:06:44 2026] 127.0.0.1:36716 Closing
+[Thu May  7 22:06:49 2026] 127.0.0.1:56578 Accepted
+[Thu May  7 22:06:49 2026] 127.0.0.1:56594 Accepted
+[Thu May  7 22:06:49 2026] 127.0.0.1:56578 [200]: GET /api/client/notifications
+[Thu May  7 22:06:49 2026] 127.0.0.1:56578 Closing
+[Thu May  7 22:06:49 2026] 127.0.0.1:56594 [200]: GET /api/client/me
+[Thu May  7 22:06:49 2026] 127.0.0.1:56594 Closing
+[Thu May  7 22:06:49 2026] 127.0.0.1:56604 Accepted
+[Thu May  7 22:06:49 2026] 127.0.0.1:56604 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:49 2026] 127.0.0.1:56604 Closing
+[Thu May  7 22:06:54 2026] 127.0.0.1:56614 Accepted
+[Thu May  7 22:06:54 2026] 127.0.0.1:56614 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:54 2026] 127.0.0.1:56614 Closing
+[Thu May  7 22:06:59 2026] 127.0.0.1:40542 Accepted
+[Thu May  7 22:06:59 2026] 127.0.0.1:40542 [200]: GET /api/client/notifications
+[Thu May  7 22:06:59 2026] 127.0.0.1:40542 Closing
+[Thu May  7 22:06:59 2026] 127.0.0.1:40548 Accepted
+[Thu May  7 22:06:59 2026] 127.0.0.1:40560 Accepted
+[Thu May  7 22:06:59 2026] 127.0.0.1:40548 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:06:59 2026] 127.0.0.1:40548 Closing
+[Thu May  7 22:06:59 2026] 127.0.0.1:40568 Accepted
+[Thu May  7 22:06:59 2026] 127.0.0.1:40560 [200]: GET /api/client/me
+[Thu May  7 22:06:59 2026] 127.0.0.1:40560 Closing
+[Thu May  7 22:06:59 2026] 127.0.0.1:40568 [200]: GET /api/client/cards
+[Thu May  7 22:06:59 2026] 127.0.0.1:40568 Closing
+[Thu May  7 22:07:01 2026] 127.0.0.1:40582 Accepted
+[Thu May  7 22:07:01 2026] 127.0.0.1:40588 Accepted
+[Thu May  7 22:07:01 2026] 127.0.0.1:40582 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:07:01 2026] 127.0.0.1:40582 Closing
+[Thu May  7 22:07:01 2026] 127.0.0.1:40588 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:07:01 2026] 127.0.0.1:40588 Closing
+[Thu May  7 22:07:04 2026] 127.0.0.1:40604 Accepted
+[Thu May  7 22:07:04 2026] 127.0.0.1:40604 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:04 2026] 127.0.0.1:40604 Closing
+[Thu May  7 22:07:09 2026] 127.0.0.1:38942 Accepted
+[Thu May  7 22:07:09 2026] 127.0.0.1:38942 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:09 2026] 127.0.0.1:38942 Closing
+[Thu May  7 22:07:09 2026] 127.0.0.1:38946 Accepted
+[Thu May  7 22:07:09 2026] 127.0.0.1:38958 Accepted
+[Thu May  7 22:07:09 2026] 127.0.0.1:38946 [200]: GET /api/client/notifications
+[Thu May  7 22:07:09 2026] 127.0.0.1:38946 Closing
+[Thu May  7 22:07:09 2026] 127.0.0.1:38958 [200]: GET /api/client/me
+[Thu May  7 22:07:09 2026] 127.0.0.1:38958 Closing
+[Thu May  7 22:07:14 2026] 127.0.0.1:38972 Accepted
+[Thu May  7 22:07:14 2026] 127.0.0.1:38972 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:14 2026] 127.0.0.1:38972 Closing
+[Thu May  7 22:07:14 2026] 127.0.0.1:38988 Accepted
+[Thu May  7 22:07:14 2026] 127.0.0.1:38988 [200]: GET /api/client/cards
+[Thu May  7 22:07:14 2026] 127.0.0.1:38988 Closing
+[Thu May  7 22:07:19 2026] 127.0.0.1:52854 Accepted
+[Thu May  7 22:07:19 2026] 127.0.0.1:52854 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:19 2026] 127.0.0.1:52854 Closing
+[Thu May  7 22:07:19 2026] 127.0.0.1:52860 Accepted
+[Thu May  7 22:07:19 2026] 127.0.0.1:52870 Accepted
+[Thu May  7 22:07:19 2026] 127.0.0.1:52860 [200]: GET /api/client/me
+[Thu May  7 22:07:19 2026] 127.0.0.1:52860 Closing
+[Thu May  7 22:07:19 2026] 127.0.0.1:52870 [200]: GET /api/client/notifications
+[Thu May  7 22:07:19 2026] 127.0.0.1:52870 Closing
+[Thu May  7 22:07:24 2026] 127.0.0.1:52872 Accepted
+[Thu May  7 22:07:24 2026] 127.0.0.1:52872 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:24 2026] 127.0.0.1:52872 Closing
+[Thu May  7 22:07:27 2026] 127.0.0.1:39182 Accepted
+[Thu May  7 22:07:27 2026] 127.0.0.1:39182 [200]: GET /api/client/cards
+[Thu May  7 22:07:27 2026] 127.0.0.1:39182 Closing
+[Thu May  7 22:07:27 2026] 127.0.0.1:39186 Accepted
+[Thu May  7 22:07:27 2026] 127.0.0.1:39186 [200]: GET /api/client/notifications
+[Thu May  7 22:07:27 2026] 127.0.0.1:39186 Closing
+[Thu May  7 22:07:29 2026] 127.0.0.1:39198 Accepted
+[Thu May  7 22:07:29 2026] 127.0.0.1:39198 [200]: GET /api/client/notifications
+[Thu May  7 22:07:29 2026] 127.0.0.1:39198 Closing
+[Thu May  7 22:07:29 2026] 127.0.0.1:39210 Accepted
+[Thu May  7 22:07:29 2026] 127.0.0.1:39226 Accepted
+[Thu May  7 22:07:29 2026] 127.0.0.1:39210 [200]: GET /api/client/me
+[Thu May  7 22:07:29 2026] 127.0.0.1:39210 Closing
+[Thu May  7 22:07:29 2026] 127.0.0.1:39242 Accepted
+[Thu May  7 22:07:29 2026] 127.0.0.1:39226 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:29 2026] 127.0.0.1:39226 Closing
+[Thu May  7 22:07:29 2026] 127.0.0.1:39242 [200]: GET /api/client/cards
+[Thu May  7 22:07:29 2026] 127.0.0.1:39242 Closing
+[Thu May  7 22:07:31 2026] 127.0.0.1:39250 Accepted
+[Thu May  7 22:07:31 2026] 127.0.0.1:39250 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:07:31 2026] 127.0.0.1:39250 Closing
+[Thu May  7 22:07:31 2026] 127.0.0.1:39262 Accepted
+[Thu May  7 22:07:31 2026] 127.0.0.1:39262 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:07:31 2026] 127.0.0.1:39262 Closing
+[Thu May  7 22:07:34 2026] 127.0.0.1:39264 Accepted
+[Thu May  7 22:07:34 2026] 127.0.0.1:39264 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:34 2026] 127.0.0.1:39264 Closing
+[Thu May  7 22:07:39 2026] 127.0.0.1:53238 Accepted
+[Thu May  7 22:07:39 2026] 127.0.0.1:53238 [200]: GET /api/client/notifications
+[Thu May  7 22:07:39 2026] 127.0.0.1:53238 Closing
+[Thu May  7 22:07:39 2026] 127.0.0.1:53246 Accepted
+[Thu May  7 22:07:39 2026] 127.0.0.1:53246 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:39 2026] 127.0.0.1:53246 Closing
+[Thu May  7 22:07:39 2026] 127.0.0.1:53250 Accepted
+[Thu May  7 22:07:39 2026] 127.0.0.1:53250 [200]: GET /api/client/me
+[Thu May  7 22:07:39 2026] 127.0.0.1:53250 Closing
+[Thu May  7 22:07:44 2026] 127.0.0.1:53260 Accepted
+[Thu May  7 22:07:44 2026] 127.0.0.1:53260 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:44 2026] 127.0.0.1:53260 Closing
+[Thu May  7 22:07:44 2026] 127.0.0.1:53272 Accepted
+[Thu May  7 22:07:44 2026] 127.0.0.1:53272 [200]: GET /api/client/cards
+[Thu May  7 22:07:44 2026] 127.0.0.1:53272 Closing
+[Thu May  7 22:07:49 2026] 127.0.0.1:47074 Accepted
+[Thu May  7 22:07:49 2026] 127.0.0.1:47074 [200]: GET /api/client/notifications
+[Thu May  7 22:07:49 2026] 127.0.0.1:47074 Closing
+[Thu May  7 22:07:49 2026] 127.0.0.1:47078 Accepted
+[Thu May  7 22:07:49 2026] 127.0.0.1:47078 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:49 2026] 127.0.0.1:47078 Closing
+[Thu May  7 22:07:49 2026] 127.0.0.1:47084 Accepted
+[Thu May  7 22:07:49 2026] 127.0.0.1:47084 [200]: GET /api/client/me
+[Thu May  7 22:07:49 2026] 127.0.0.1:47084 Closing
+[Thu May  7 22:07:54 2026] 127.0.0.1:47100 Accepted
+[Thu May  7 22:07:54 2026] 127.0.0.1:47100 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:54 2026] 127.0.0.1:47100 Closing
+[Thu May  7 22:07:59 2026] 127.0.0.1:56686 Accepted
+[Thu May  7 22:07:59 2026] 127.0.0.1:56686 [200]: GET /api/client/notifications
+[Thu May  7 22:07:59 2026] 127.0.0.1:56686 Closing
+[Thu May  7 22:07:59 2026] 127.0.0.1:56694 Accepted
+[Thu May  7 22:07:59 2026] 127.0.0.1:56710 Accepted
+[Thu May  7 22:07:59 2026] 127.0.0.1:56694 [200]: GET /api/client/cards
+[Thu May  7 22:07:59 2026] 127.0.0.1:56694 Closing
+[Thu May  7 22:07:59 2026] 127.0.0.1:56720 Accepted
+[Thu May  7 22:07:59 2026] 127.0.0.1:56710 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:07:59 2026] 127.0.0.1:56710 Closing
+[Thu May  7 22:07:59 2026] 127.0.0.1:56720 [200]: GET /api/client/me
+[Thu May  7 22:07:59 2026] 127.0.0.1:56720 Closing
+[Thu May  7 22:08:01 2026] 127.0.0.1:56726 Accepted
+[Thu May  7 22:08:01 2026] 127.0.0.1:56726 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:08:01 2026] 127.0.0.1:56726 Closing
+[Thu May  7 22:08:01 2026] 127.0.0.1:56736 Accepted
+[Thu May  7 22:08:01 2026] 127.0.0.1:56736 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:08:01 2026] 127.0.0.1:56736 Closing
+[Thu May  7 22:08:04 2026] 127.0.0.1:56746 Accepted
+[Thu May  7 22:08:04 2026] 127.0.0.1:56746 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:04 2026] 127.0.0.1:56746 Closing
+[Thu May  7 22:08:09 2026] 127.0.0.1:43070 Accepted
+[Thu May  7 22:08:09 2026] 127.0.0.1:43070 [200]: GET /api/client/me
+[Thu May  7 22:08:09 2026] 127.0.0.1:43070 Closing
+[Thu May  7 22:08:09 2026] 127.0.0.1:43074 Accepted
+[Thu May  7 22:08:09 2026] 127.0.0.1:43090 Accepted
+[Thu May  7 22:08:09 2026] 127.0.0.1:43074 [200]: GET /api/client/notifications
+[Thu May  7 22:08:09 2026] 127.0.0.1:43074 Closing
+[Thu May  7 22:08:09 2026] 127.0.0.1:43090 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:09 2026] 127.0.0.1:43090 Closing
+[Thu May  7 22:08:14 2026] 127.0.0.1:43094 Accepted
+[Thu May  7 22:08:14 2026] 127.0.0.1:43094 [200]: GET /api/client/cards
+[Thu May  7 22:08:14 2026] 127.0.0.1:43094 Closing
+[Thu May  7 22:08:14 2026] 127.0.0.1:43096 Accepted
+[Thu May  7 22:08:14 2026] 127.0.0.1:43096 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:14 2026] 127.0.0.1:43096 Closing
+[Thu May  7 22:08:19 2026] 127.0.0.1:35562 Accepted
+[Thu May  7 22:08:19 2026] 127.0.0.1:35562 [200]: GET /api/client/notifications
+[Thu May  7 22:08:19 2026] 127.0.0.1:35562 Closing
+[Thu May  7 22:08:19 2026] 127.0.0.1:35576 Accepted
+[Thu May  7 22:08:19 2026] 127.0.0.1:35576 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:19 2026] 127.0.0.1:35576 Closing
+[Thu May  7 22:08:19 2026] 127.0.0.1:35582 Accepted
+[Thu May  7 22:08:19 2026] 127.0.0.1:35582 [200]: GET /api/client/me
+[Thu May  7 22:08:19 2026] 127.0.0.1:35582 Closing
+[Thu May  7 22:08:24 2026] 127.0.0.1:35594 Accepted
+[Thu May  7 22:08:24 2026] 127.0.0.1:35594 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:24 2026] 127.0.0.1:35594 Closing
+[Thu May  7 22:08:27 2026] 127.0.0.1:55594 Accepted
+[Thu May  7 22:08:27 2026] 127.0.0.1:55600 Accepted
+[Thu May  7 22:08:27 2026] 127.0.0.1:55594 [200]: GET /api/client/cards
+[Thu May  7 22:08:27 2026] 127.0.0.1:55594 Closing
+[Thu May  7 22:08:27 2026] 127.0.0.1:55600 [200]: GET /api/client/notifications
+[Thu May  7 22:08:27 2026] 127.0.0.1:55600 Closing
+[Thu May  7 22:08:29 2026] 127.0.0.1:55602 Accepted
+[Thu May  7 22:08:29 2026] 127.0.0.1:55606 Accepted
+[Thu May  7 22:08:29 2026] 127.0.0.1:55602 [200]: GET /api/client/notifications
+[Thu May  7 22:08:29 2026] 127.0.0.1:55602 Closing
+[Thu May  7 22:08:29 2026] 127.0.0.1:55608 Accepted
+[Thu May  7 22:08:29 2026] 127.0.0.1:55606 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:29 2026] 127.0.0.1:55606 Closing
+[Thu May  7 22:08:29 2026] 127.0.0.1:55624 Accepted
+[Thu May  7 22:08:29 2026] 127.0.0.1:55608 [200]: GET /api/client/cards
+[Thu May  7 22:08:29 2026] 127.0.0.1:55608 Closing
+[Thu May  7 22:08:29 2026] 127.0.0.1:55624 [200]: GET /api/client/me
+[Thu May  7 22:08:29 2026] 127.0.0.1:55624 Closing
+[Thu May  7 22:08:31 2026] 127.0.0.1:55626 Accepted
+[Thu May  7 22:08:31 2026] 127.0.0.1:55626 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:08:31 2026] 127.0.0.1:55626 Closing
+[Thu May  7 22:08:31 2026] 127.0.0.1:55632 Accepted
+[Thu May  7 22:08:31 2026] 127.0.0.1:55632 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:08:31 2026] 127.0.0.1:55632 Closing
+[Thu May  7 22:08:34 2026] 127.0.0.1:55642 Accepted
+[Thu May  7 22:08:34 2026] 127.0.0.1:55642 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:34 2026] 127.0.0.1:55642 Closing
+[Thu May  7 22:08:39 2026] 127.0.0.1:42508 Accepted
+[Thu May  7 22:08:39 2026] 127.0.0.1:42508 [200]: GET /api/client/me
+[Thu May  7 22:08:39 2026] 127.0.0.1:42508 Closing
+[Thu May  7 22:08:39 2026] 127.0.0.1:42516 Accepted
+[Thu May  7 22:08:39 2026] 127.0.0.1:42524 Accepted
+[Thu May  7 22:08:39 2026] 127.0.0.1:42516 [200]: GET /api/client/notifications
+[Thu May  7 22:08:39 2026] 127.0.0.1:42516 Closing
+[Thu May  7 22:08:39 2026] 127.0.0.1:42524 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:39 2026] 127.0.0.1:42524 Closing
+[Thu May  7 22:08:44 2026] 127.0.0.1:42536 Accepted
+[Thu May  7 22:08:44 2026] 127.0.0.1:42540 Accepted
+[Thu May  7 22:08:44 2026] 127.0.0.1:42536 [200]: GET /api/client/cards
+[Thu May  7 22:08:44 2026] 127.0.0.1:42536 Closing
+[Thu May  7 22:08:44 2026] 127.0.0.1:42540 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:44 2026] 127.0.0.1:42540 Closing
+[Thu May  7 22:08:49 2026] 127.0.0.1:38794 Accepted
+[Thu May  7 22:08:49 2026] 127.0.0.1:38802 Accepted
+[Thu May  7 22:08:49 2026] 127.0.0.1:38794 [200]: GET /api/client/notifications
+[Thu May  7 22:08:49 2026] 127.0.0.1:38794 Closing
+[Thu May  7 22:08:49 2026] 127.0.0.1:38802 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:49 2026] 127.0.0.1:38802 Closing
+[Thu May  7 22:08:49 2026] 127.0.0.1:38806 Accepted
+[Thu May  7 22:08:49 2026] 127.0.0.1:38806 [200]: GET /api/client/me
+[Thu May  7 22:08:49 2026] 127.0.0.1:38806 Closing
+[Thu May  7 22:08:54 2026] 127.0.0.1:38812 Accepted
+[Thu May  7 22:08:54 2026] 127.0.0.1:38812 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:54 2026] 127.0.0.1:38812 Closing
+[Thu May  7 22:08:59 2026] 127.0.0.1:57184 Accepted
+[Thu May  7 22:08:59 2026] 127.0.0.1:57194 Accepted
+[Thu May  7 22:08:59 2026] 127.0.0.1:57184 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:08:59 2026] 127.0.0.1:57184 Closing
+[Thu May  7 22:08:59 2026] 127.0.0.1:57194 [200]: GET /api/client/cards
+[Thu May  7 22:08:59 2026] 127.0.0.1:57194 Closing
+[Thu May  7 22:08:59 2026] 127.0.0.1:57198 Accepted
+[Thu May  7 22:08:59 2026] 127.0.0.1:57210 Accepted
+[Thu May  7 22:08:59 2026] 127.0.0.1:57198 [200]: GET /api/client/me
+[Thu May  7 22:08:59 2026] 127.0.0.1:57198 Closing
+[Thu May  7 22:08:59 2026] 127.0.0.1:57210 [200]: GET /api/client/notifications
+[Thu May  7 22:08:59 2026] 127.0.0.1:57210 Closing
+[Thu May  7 22:09:01 2026] 127.0.0.1:57220 Accepted
+[Thu May  7 22:09:01 2026] 127.0.0.1:57220 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:09:01 2026] 127.0.0.1:57220 Closing
+[Thu May  7 22:09:01 2026] 127.0.0.1:57236 Accepted
+[Thu May  7 22:09:01 2026] 127.0.0.1:57236 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:09:01 2026] 127.0.0.1:57236 Closing
+[Thu May  7 22:09:04 2026] 127.0.0.1:57250 Accepted
+[Thu May  7 22:09:04 2026] 127.0.0.1:57250 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:04 2026] 127.0.0.1:57250 Closing
+[Thu May  7 22:09:09 2026] 127.0.0.1:55044 Accepted
+[Thu May  7 22:09:09 2026] 127.0.0.1:55044 [200]: GET /api/client/notifications
+[Thu May  7 22:09:09 2026] 127.0.0.1:55044 Closing
+[Thu May  7 22:09:09 2026] 127.0.0.1:55046 Accepted
+[Thu May  7 22:09:09 2026] 127.0.0.1:55046 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:09 2026] 127.0.0.1:55046 Closing
+[Thu May  7 22:09:09 2026] 127.0.0.1:55054 Accepted
+[Thu May  7 22:09:09 2026] 127.0.0.1:55054 [200]: GET /api/client/me
+[Thu May  7 22:09:09 2026] 127.0.0.1:55054 Closing
+[Thu May  7 22:09:14 2026] 127.0.0.1:55056 Accepted
+[Thu May  7 22:09:14 2026] 127.0.0.1:55056 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:14 2026] 127.0.0.1:55056 Closing
+[Thu May  7 22:09:15 2026] 127.0.0.1:55068 Accepted
+[Thu May  7 22:09:15 2026] 127.0.0.1:55068 [200]: GET /api/client/cards
+[Thu May  7 22:09:15 2026] 127.0.0.1:55068 Closing
+[Thu May  7 22:09:19 2026] 127.0.0.1:54096 Accepted
+[Thu May  7 22:09:19 2026] 127.0.0.1:54102 Accepted
+[Thu May  7 22:09:19 2026] 127.0.0.1:54096 [200]: GET /api/client/me
+[Thu May  7 22:09:19 2026] 127.0.0.1:54096 Closing
+[Thu May  7 22:09:19 2026] 127.0.0.1:54102 [200]: GET /api/client/notifications
+[Thu May  7 22:09:19 2026] 127.0.0.1:54102 Closing
+[Thu May  7 22:09:19 2026] 127.0.0.1:54116 Accepted
+[Thu May  7 22:09:19 2026] 127.0.0.1:54116 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:19 2026] 127.0.0.1:54116 Closing
+[Thu May  7 22:09:24 2026] 127.0.0.1:54128 Accepted
+[Thu May  7 22:09:24 2026] 127.0.0.1:54128 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:24 2026] 127.0.0.1:54128 Closing
+[Thu May  7 22:09:27 2026] 127.0.0.1:56642 Accepted
+[Thu May  7 22:09:27 2026] 127.0.0.1:56644 Accepted
+[Thu May  7 22:09:27 2026] 127.0.0.1:56642 [200]: GET /api/client/notifications
+[Thu May  7 22:09:27 2026] 127.0.0.1:56642 Closing
+[Thu May  7 22:09:27 2026] 127.0.0.1:56644 [200]: GET /api/client/cards
+[Thu May  7 22:09:27 2026] 127.0.0.1:56644 Closing
+[Thu May  7 22:09:29 2026] 127.0.0.1:56658 Accepted
+[Thu May  7 22:09:29 2026] 127.0.0.1:56668 Accepted
+[Thu May  7 22:09:29 2026] 127.0.0.1:56672 Accepted
+[Thu May  7 22:09:29 2026] 127.0.0.1:56658 [200]: GET /api/client/notifications
+[Thu May  7 22:09:29 2026] 127.0.0.1:56658 Closing
+[Thu May  7 22:09:29 2026] 127.0.0.1:56686 Accepted
+[Thu May  7 22:09:29 2026] 127.0.0.1:56668 [200]: GET /api/client/me
+[Thu May  7 22:09:29 2026] 127.0.0.1:56668 Closing
+[Thu May  7 22:09:29 2026] 127.0.0.1:56672 [200]: GET /api/client/cards
+[Thu May  7 22:09:29 2026] 127.0.0.1:56672 Closing
+[Thu May  7 22:09:29 2026] 127.0.0.1:56686 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:29 2026] 127.0.0.1:56686 Closing
+[Thu May  7 22:09:31 2026] 127.0.0.1:56694 Accepted
+[Thu May  7 22:09:31 2026] 127.0.0.1:56694 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:09:31 2026] 127.0.0.1:56694 Closing
+[Thu May  7 22:09:31 2026] 127.0.0.1:56704 Accepted
+[Thu May  7 22:09:31 2026] 127.0.0.1:56704 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:09:31 2026] 127.0.0.1:56704 Closing
+[Thu May  7 22:09:34 2026] 127.0.0.1:56708 Accepted
+[Thu May  7 22:09:34 2026] 127.0.0.1:56708 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:34 2026] 127.0.0.1:56708 Closing
+[Thu May  7 22:09:39 2026] 127.0.0.1:58384 Accepted
+[Thu May  7 22:09:39 2026] 127.0.0.1:58384 [200]: GET /api/client/notifications
+[Thu May  7 22:09:39 2026] 127.0.0.1:58384 Closing
+[Thu May  7 22:09:39 2026] 127.0.0.1:58398 Accepted
+[Thu May  7 22:09:39 2026] 127.0.0.1:58398 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:39 2026] 127.0.0.1:58398 Closing
+[Thu May  7 22:09:39 2026] 127.0.0.1:58400 Accepted
+[Thu May  7 22:09:39 2026] 127.0.0.1:58400 [200]: GET /api/client/me
+[Thu May  7 22:09:39 2026] 127.0.0.1:58400 Closing
+[Thu May  7 22:09:44 2026] 127.0.0.1:58406 Accepted
+[Thu May  7 22:09:44 2026] 127.0.0.1:58406 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:44 2026] 127.0.0.1:58406 Closing
+[Thu May  7 22:09:44 2026] 127.0.0.1:58412 Accepted
+[Thu May  7 22:09:44 2026] 127.0.0.1:58412 [200]: GET /api/client/cards
+[Thu May  7 22:09:44 2026] 127.0.0.1:58412 Closing
+[Thu May  7 22:09:49 2026] 127.0.0.1:50972 Accepted
+[Thu May  7 22:09:49 2026] 127.0.0.1:50972 [200]: GET /api/client/notifications
+[Thu May  7 22:09:49 2026] 127.0.0.1:50972 Closing
+[Thu May  7 22:09:49 2026] 127.0.0.1:50982 Accepted
+[Thu May  7 22:09:49 2026] 127.0.0.1:50982 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:49 2026] 127.0.0.1:50982 Closing
+[Thu May  7 22:09:49 2026] 127.0.0.1:50984 Accepted
+[Thu May  7 22:09:49 2026] 127.0.0.1:50984 [200]: GET /api/client/me
+[Thu May  7 22:09:49 2026] 127.0.0.1:50984 Closing
+[Thu May  7 22:09:54 2026] 127.0.0.1:50996 Accepted
+[Thu May  7 22:09:54 2026] 127.0.0.1:50996 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:54 2026] 127.0.0.1:50996 Closing
+[Thu May  7 22:09:59 2026] 127.0.0.1:53606 Accepted
+[Thu May  7 22:09:59 2026] 127.0.0.1:53606 [200]: GET /api/client/cards
+[Thu May  7 22:09:59 2026] 127.0.0.1:53606 Closing
+[Thu May  7 22:09:59 2026] 127.0.0.1:53620 Accepted
+[Thu May  7 22:09:59 2026] 127.0.0.1:53628 Accepted
+[Thu May  7 22:09:59 2026] 127.0.0.1:53634 Accepted
+[Thu May  7 22:09:59 2026] 127.0.0.1:53620 [200]: GET /api/client/me
+[Thu May  7 22:09:59 2026] 127.0.0.1:53620 Closing
+[Thu May  7 22:09:59 2026] 127.0.0.1:53628 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:09:59 2026] 127.0.0.1:53628 Closing
+[Thu May  7 22:09:59 2026] 127.0.0.1:53634 [200]: GET /api/client/notifications
+[Thu May  7 22:09:59 2026] 127.0.0.1:53634 Closing
+[Thu May  7 22:10:01 2026] 127.0.0.1:53646 Accepted
+[Thu May  7 22:10:01 2026] 127.0.0.1:53646 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:10:01 2026] 127.0.0.1:53646 Closing
+[Thu May  7 22:10:01 2026] 127.0.0.1:53648 Accepted
+[Thu May  7 22:10:01 2026] 127.0.0.1:53648 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:10:01 2026] 127.0.0.1:53648 Closing
+[Thu May  7 22:10:04 2026] 127.0.0.1:53652 Accepted
+[Thu May  7 22:10:04 2026] 127.0.0.1:53652 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:04 2026] 127.0.0.1:53652 Closing
+[Thu May  7 22:10:09 2026] 127.0.0.1:43364 Accepted
+[Thu May  7 22:10:09 2026] 127.0.0.1:43370 Accepted
+[Thu May  7 22:10:09 2026] 127.0.0.1:43364 [200]: GET /api/client/notifications
+[Thu May  7 22:10:09 2026] 127.0.0.1:43364 Closing
+[Thu May  7 22:10:09 2026] 127.0.0.1:43372 Accepted
+[Thu May  7 22:10:09 2026] 127.0.0.1:43370 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:09 2026] 127.0.0.1:43370 Closing
+[Thu May  7 22:10:09 2026] 127.0.0.1:43372 [200]: GET /api/client/me
+[Thu May  7 22:10:09 2026] 127.0.0.1:43372 Closing
+[Thu May  7 22:10:14 2026] 127.0.0.1:43380 Accepted
+[Thu May  7 22:10:14 2026] 127.0.0.1:43380 [200]: GET /api/client/cards
+[Thu May  7 22:10:14 2026] 127.0.0.1:43380 Closing
+[Thu May  7 22:10:14 2026] 127.0.0.1:43388 Accepted
+[Thu May  7 22:10:14 2026] 127.0.0.1:43388 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:14 2026] 127.0.0.1:43388 Closing
+[Thu May  7 22:10:19 2026] 127.0.0.1:47708 Accepted
+[Thu May  7 22:10:19 2026] 127.0.0.1:47708 [200]: GET /api/client/notifications
+[Thu May  7 22:10:19 2026] 127.0.0.1:47708 Closing
+[Thu May  7 22:10:19 2026] 127.0.0.1:47724 Accepted
+[Thu May  7 22:10:19 2026] 127.0.0.1:47724 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:19 2026] 127.0.0.1:47724 Closing
+[Thu May  7 22:10:19 2026] 127.0.0.1:47726 Accepted
+[Thu May  7 22:10:19 2026] 127.0.0.1:47726 [200]: GET /api/client/me
+[Thu May  7 22:10:19 2026] 127.0.0.1:47726 Closing
+[Thu May  7 22:10:24 2026] 127.0.0.1:47730 Accepted
+[Thu May  7 22:10:24 2026] 127.0.0.1:47730 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:24 2026] 127.0.0.1:47730 Closing
+[Thu May  7 22:10:27 2026] 127.0.0.1:56148 Accepted
+[Thu May  7 22:10:27 2026] 127.0.0.1:56148 [200]: GET /api/client/notifications
+[Thu May  7 22:10:27 2026] 127.0.0.1:56148 Closing
+[Thu May  7 22:10:27 2026] 127.0.0.1:56158 Accepted
+[Thu May  7 22:10:27 2026] 127.0.0.1:56158 [200]: GET /api/client/cards
+[Thu May  7 22:10:27 2026] 127.0.0.1:56158 Closing
+[Thu May  7 22:10:29 2026] 127.0.0.1:56162 Accepted
+[Thu May  7 22:10:29 2026] 127.0.0.1:56162 [200]: GET /api/client/me
+[Thu May  7 22:10:29 2026] 127.0.0.1:56162 Closing
+[Thu May  7 22:10:29 2026] 127.0.0.1:56176 Accepted
+[Thu May  7 22:10:29 2026] 127.0.0.1:56182 Accepted
+[Thu May  7 22:10:29 2026] 127.0.0.1:56176 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:29 2026] 127.0.0.1:56176 Closing
+[Thu May  7 22:10:29 2026] 127.0.0.1:56186 Accepted
+[Thu May  7 22:10:29 2026] 127.0.0.1:56182 [200]: GET /api/client/notifications
+[Thu May  7 22:10:29 2026] 127.0.0.1:56182 Closing
+[Thu May  7 22:10:29 2026] 127.0.0.1:56186 [200]: GET /api/client/cards
+[Thu May  7 22:10:29 2026] 127.0.0.1:56186 Closing
+[Thu May  7 22:10:31 2026] 127.0.0.1:56192 Accepted
+[Thu May  7 22:10:31 2026] 127.0.0.1:56192 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:10:31 2026] 127.0.0.1:56192 Closing
+[Thu May  7 22:10:31 2026] 127.0.0.1:56208 Accepted
+[Thu May  7 22:10:31 2026] 127.0.0.1:56208 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:10:31 2026] 127.0.0.1:56208 Closing
+[Thu May  7 22:10:34 2026] 127.0.0.1:56212 Accepted
+[Thu May  7 22:10:34 2026] 127.0.0.1:56212 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:34 2026] 127.0.0.1:56212 Closing
+[Thu May  7 22:10:39 2026] 127.0.0.1:50372 Accepted
+[Thu May  7 22:10:39 2026] 127.0.0.1:50372 [200]: GET /api/client/notifications
+[Thu May  7 22:10:39 2026] 127.0.0.1:50372 Closing
+[Thu May  7 22:10:39 2026] 127.0.0.1:50376 Accepted
+[Thu May  7 22:10:39 2026] 127.0.0.1:50376 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:39 2026] 127.0.0.1:50376 Closing
+[Thu May  7 22:10:39 2026] 127.0.0.1:50388 Accepted
+[Thu May  7 22:10:39 2026] 127.0.0.1:50388 [200]: GET /api/client/me
+[Thu May  7 22:10:39 2026] 127.0.0.1:50388 Closing
+[Thu May  7 22:10:44 2026] 127.0.0.1:50394 Accepted
+[Thu May  7 22:10:44 2026] 127.0.0.1:50394 [200]: GET /api/client/cards
+[Thu May  7 22:10:44 2026] 127.0.0.1:50394 Closing
+[Thu May  7 22:10:44 2026] 127.0.0.1:50398 Accepted
+[Thu May  7 22:10:44 2026] 127.0.0.1:50398 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:44 2026] 127.0.0.1:50398 Closing
+[Thu May  7 22:10:49 2026] 127.0.0.1:48386 Accepted
+[Thu May  7 22:10:49 2026] 127.0.0.1:48388 Accepted
+[Thu May  7 22:10:49 2026] 127.0.0.1:48386 [200]: GET /api/client/me
+[Thu May  7 22:10:49 2026] 127.0.0.1:48386 Closing
+[Thu May  7 22:10:49 2026] 127.0.0.1:48394 Accepted
+[Thu May  7 22:10:49 2026] 127.0.0.1:48388 [200]: GET /api/client/notifications
+[Thu May  7 22:10:49 2026] 127.0.0.1:48388 Closing
+[Thu May  7 22:10:49 2026] 127.0.0.1:48394 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:49 2026] 127.0.0.1:48394 Closing
+[Thu May  7 22:10:54 2026] 127.0.0.1:48406 Accepted
+[Thu May  7 22:10:54 2026] 127.0.0.1:48406 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:54 2026] 127.0.0.1:48406 Closing
+[Thu May  7 22:10:59 2026] 127.0.0.1:33600 Accepted
+[Thu May  7 22:10:59 2026] 127.0.0.1:33600 [200]: GET /api/client/me
+[Thu May  7 22:10:59 2026] 127.0.0.1:33600 Closing
+[Thu May  7 22:10:59 2026] 127.0.0.1:33616 Accepted
+[Thu May  7 22:10:59 2026] 127.0.0.1:33624 Accepted
+[Thu May  7 22:10:59 2026] 127.0.0.1:33616 [200]: GET /api/client/cards
+[Thu May  7 22:10:59 2026] 127.0.0.1:33616 Closing
+[Thu May  7 22:10:59 2026] 127.0.0.1:33630 Accepted
+[Thu May  7 22:10:59 2026] 127.0.0.1:33624 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:10:59 2026] 127.0.0.1:33624 Closing
+[Thu May  7 22:10:59 2026] 127.0.0.1:33630 [200]: GET /api/client/notifications
+[Thu May  7 22:10:59 2026] 127.0.0.1:33630 Closing
+[Thu May  7 22:11:01 2026] 127.0.0.1:33638 Accepted
+[Thu May  7 22:11:01 2026] 127.0.0.1:33638 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:11:01 2026] 127.0.0.1:33638 Closing
+[Thu May  7 22:11:01 2026] 127.0.0.1:33644 Accepted
+[Thu May  7 22:11:01 2026] 127.0.0.1:33644 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:11:01 2026] 127.0.0.1:33644 Closing
+[Thu May  7 22:11:04 2026] 127.0.0.1:33652 Accepted
+[Thu May  7 22:11:04 2026] 127.0.0.1:33652 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:04 2026] 127.0.0.1:33652 Closing
+[Thu May  7 22:11:10 2026] 127.0.0.1:47104 Accepted
+[Thu May  7 22:11:10 2026] 127.0.0.1:47104 [200]: GET /api/client/me
+[Thu May  7 22:11:10 2026] 127.0.0.1:47104 Closing
+[Thu May  7 22:11:10 2026] 127.0.0.1:47108 Accepted
+[Thu May  7 22:11:10 2026] 127.0.0.1:47108 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:10 2026] 127.0.0.1:47108 Closing
+[Thu May  7 22:11:10 2026] 127.0.0.1:47124 Accepted
+[Thu May  7 22:11:10 2026] 127.0.0.1:47124 [200]: GET /api/client/notifications
+[Thu May  7 22:11:10 2026] 127.0.0.1:47124 Closing
+[Thu May  7 22:11:15 2026] 127.0.0.1:47126 Accepted
+[Thu May  7 22:11:15 2026] 127.0.0.1:47126 [200]: GET /api/client/cards
+[Thu May  7 22:11:15 2026] 127.0.0.1:47126 Closing
+[Thu May  7 22:11:15 2026] 127.0.0.1:47128 Accepted
+[Thu May  7 22:11:15 2026] 127.0.0.1:47128 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:15 2026] 127.0.0.1:47128 Closing
+[Thu May  7 22:11:19 2026] 127.0.0.1:57258 Accepted
+[Thu May  7 22:11:19 2026] 127.0.0.1:57258 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:19 2026] 127.0.0.1:57258 Closing
+[Thu May  7 22:11:19 2026] 127.0.0.1:57264 Accepted
+[Thu May  7 22:11:19 2026] 127.0.0.1:57264 [200]: GET /api/client/notifications
+[Thu May  7 22:11:19 2026] 127.0.0.1:57264 Closing
+[Thu May  7 22:11:19 2026] 127.0.0.1:57276 Accepted
+[Thu May  7 22:11:19 2026] 127.0.0.1:57276 [200]: GET /api/client/me
+[Thu May  7 22:11:19 2026] 127.0.0.1:57276 Closing
+[Thu May  7 22:11:24 2026] 127.0.0.1:57280 Accepted
+[Thu May  7 22:11:24 2026] 127.0.0.1:57280 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:24 2026] 127.0.0.1:57280 Closing
+[Thu May  7 22:11:27 2026] 127.0.0.1:57274 Accepted
+[Thu May  7 22:11:27 2026] 127.0.0.1:57274 [200]: GET /api/client/cards
+[Thu May  7 22:11:27 2026] 127.0.0.1:57274 Closing
+[Thu May  7 22:11:27 2026] 127.0.0.1:57286 Accepted
+[Thu May  7 22:11:27 2026] 127.0.0.1:57286 [200]: GET /api/client/notifications
+[Thu May  7 22:11:27 2026] 127.0.0.1:57286 Closing
+[Thu May  7 22:11:29 2026] 127.0.0.1:57300 Accepted
+[Thu May  7 22:11:29 2026] 127.0.0.1:57300 [200]: GET /api/client/notifications
+[Thu May  7 22:11:29 2026] 127.0.0.1:57300 Closing
+[Thu May  7 22:11:29 2026] 127.0.0.1:57304 Accepted
+[Thu May  7 22:11:29 2026] 127.0.0.1:57304 [200]: GET /api/client/cards
+[Thu May  7 22:11:29 2026] 127.0.0.1:57304 Closing
+[Thu May  7 22:11:29 2026] 127.0.0.1:57310 Accepted
+[Thu May  7 22:11:29 2026] 127.0.0.1:57310 [200]: GET /api/client/messages?limit=1
+[Thu May  7 22:11:29 2026] 127.0.0.1:57310 Closing
+[Thu May  7 22:11:29 2026] 127.0.0.1:57320 Accepted
+[Thu May  7 22:11:29 2026] 127.0.0.1:57320 [200]: GET /api/client/me
+[Thu May  7 22:11:29 2026] 127.0.0.1:57320 Closing
+[Thu May  7 22:11:31 2026] 127.0.0.1:57326 Accepted
+[Thu May  7 22:11:31 2026] 127.0.0.1:57326 [200]: GET /api/admin/notifications?limit=1&only_unread=1
+[Thu May  7 22:11:31 2026] 127.0.0.1:57326 Closing
+[Thu May  7 22:11:31 2026] 127.0.0.1:57340 Accepted
+[Thu May  7 22:11:31 2026] 127.0.0.1:57340 [200]: GET /api/admin/messages/unread_counts
+[Thu May  7 22:11:31 2026] 127.0.0.1:57340 Closing
